@@ -34,3 +34,8 @@
 1. **I piccioni di Skinner e il tuo portafoglio: quando la fortuna sembra bravura** – l'esperimento del 1948 e il pensiero magico di chi investe.
 2. **1.816 siti truffa oscurati dalla Consob: i controlli da fare prima di dare soldi a una piattaforma** – autorizzazione, prospetto, vip finti creati con l'IA.
 3. **Se la banca fallisce, cosa ti rimborsano? 100.000 €, 20.000 € e quello che nessuno copre** – FITD, Fondo Nazionale di Garanzia e perdite di mercato (dettagli da verificare prima di pubblicare).
+
+## 28/11/2026 – Formazione n. 6 (Shiller, mercati efficienti)
+1. **Grafico vero o inventato? Indovina quale di questi 4 è la borsa** – quiz con passeggiate casuali generate al computer e un indice reale, poi la spiegazione di Shiller (formato «indovina prima di scorrere»).
+2. **Il 74-89% di chi fa trading con i CFD perde soldi. Lo dice l'ESMA (e lo trovi scritto sul sito del tuo broker)** – CFD, leva, protezione dal saldo negativo e dove trovare la percentuale.
+3. **Reuters è nata con i piccioni viaggiatori. Oggi una notizia entra nel prezzo in pochi minuti** – perché il consiglio del giornale o dell'influencer arriva tardi.

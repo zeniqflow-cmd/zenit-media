@@ -5,3 +5,4 @@ BLOCCATO 2026-11-22
 2026-11-25 | OYC-ECON252-08-L04 | Robert Shiller - Portfolio Diversification and Supporting Financial Institutions (CAPM Model) | 10/10 | https://claude.ai/artifact/X2syugBHhetDoxAs67SoCM
 2026-11-26 | OYC-ECON252-08-L12 | Robert Shiller - Real Estate Finance and Its Vulnerability to Crisis | 10/10 | https://claude.ai/artifact/FJvMgCWjUGPnpFqphkg4yN
 2026-11-27 | OYC-ECON252-08-L08 | Robert Shiller - Human Foibles, Fraud, Manipulation, and Regulation | 10/10 | https://claude.ai/artifact/1dGRbeJpyt3mSe5DDjZEPw
+2026-11-28 | OYC-ECON252-08-L06 | Robert Shiller - Efficient Markets vs. Excess Volatility | 10/10 | https://claude.ai/artifact/FSH1j5kdBx8oGQEjL1QiqN
