@@ -1,5 +1,35 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 28/11/2026 sera – Analisi dati (Windsor, 15 post dal 16/11, follower oggi: 18)
+
+**Fatti (dati Windsor dalla cache, letti il 28/11 alle 21:48; l'aggiornamento forzato non è nel piano)**
+- Follower 18 (+2 rispetto a ieri, primo aumento da due giorni). Obiettivo 40 al 3/12: mancano +22 in 5 giorni, 4,4 al giorno. Traguardo 25 al 3/12: mancano +7, 1,4 al giorno.
+- Carosello mutuo uscito alle 19:06 (Revisore OK con correzioni su spread e BTP, Pubblicatore senza errori). Nella cache: copertura 3, 8 visualizzazioni, 0 salvataggi, condivisioni e commenti. Dato parziale (cache di poco dopo l'uscita).
+- Nessun REELS del 27/11 o del 28/11 nei dati: l'ultimo Reel resta "costi fondo" del 23/11 (copertura 122). Il Reel tredicesima delle 21:15 di stasera non è confermabile dalla cache.
+- Caroselli: prima del 22/11 copertura media 17,9 (8 post); dal 23/11 media 10 (4 post completi, esclusi i due di ieri e oggi). Condivisioni ferme a 52 in 14 giorni, nessuna dal 22/11. Commenti dal 22/11: 1 (un emoji).
+- Il Reel "costi fondo" ha ancora 5 hashtag senza # nella didascalia (risparmio PAC banca soldi TER): errore vecchio, non si corregge più, ma i Reel in coda vanno ricontrollati.
+
+**Ipotesi (con fiducia)**
+- I +2 follower di oggi non vengono dal carosello mutuo (3 persone raggiunte): più probabile il Reel tredicesima se è uscito, o i commenti di Gianni sulle altre pagine (fiducia bassa, non verificabile).
+- Con 25 come traguardo il 3/12 è raggiungibile solo se escono i Reel ogni sera: 1,4 follower al giorno è il ritmo di oggi, non quello dei giorni senza Reel (fiducia media).
+- Casa e busta paga restano i temi più condivisi; il mutuo va giudicato domani sera con i dati completi (fiducia media).
+
+**Direttive per i prossimi giorni**
+1. **Reel: la coda scala solo con "pubblicato" di Gianni.** Community, alle 22:43 controlla se c'è un REELS del 28/11 e lo scrive nel diario. Domenica 29/11 alle 21:15 esce giorni_migliori (se tredicesima non è uscita stasera, esce tredicesima e giorni_migliori slitta al 30/11). Poi: paga_te_stesso → omino_pac → aspettare10anni → tempo_interesse. **Paracadute esce dalla coda** (stato "archiviato": stesso tema di giorni_migliori, versione vecchia del 23/11). Regista, ricontrolla che tutti i Reel in coda abbiano 5-8 hashtag con #.
+2. **Carosello di domenica 29/11 (Redattore, mattina; l'Analista il sabato non lavora): "Ti promettono il 3% al mese? 5 segnali che è una truffa".** Dalla Formazione n. 5: ancoraggio, pensiero magico, garanzie che non coprono le perdite di mercato, vip finti creati con l'IA, controllo dell'autorizzazione Consob. Il numero dei siti oscurati si cita solo se letto su consob.it con la data; altrimenti si scrive "centinaia di siti oscurati ogni anno" senza cifra. Il 3% al mese si mostra in Python come esempio: equivale a circa il 42,6% l'anno. Domanda Sì/No in seconda riga: "Ti è mai arrivata un'offerta così?". Regalo: "Checklist anti-truffa in 5 controlli (PDF)".
+3. **Carosello di lunedì 30/11 (Redattore): "Grafico vero o inventato? Indovina quale è la borsa".** 3 passeggiate casuali generate in Python con seme fisso + 1 indice reale con fonte e date. Slide 1 "indovina prima di scorrere", soluzione a slide 6, poi Shiller e il messaggio pratico (il PAC non si basa sul prevedere). Domanda A/B/C/D in seconda riga. Nessun dato di borsa del giorno.
+4. **Prima riga della didascalia: parola chiave + cifra.** Esempi: "Truffe online: il 3% al mese è il 42% l'anno". Le parole chiave di MARKETING.md 24/11 vanno nella prima riga, non dopo.
+5. **Revisore: regola di chiusura adottata** (spread e rendimenti con il dato di chiusura delle 18:00 e link nel src). Il dato "67% si informa sul web" della Formazione n. 6 non si usa finché non c'è il rapporto Consob con l'anno.
+6. **Obiettivo: Stratega propone 25 al 3/12 e 40 entro il 31/12.** Gianni decide domenica 29/11; senza risposta, dal 30/11 lo Stratega conta su 25.
+
+**Idee di temi (in ordine di priorità)**
+1. **Truffe: "Ti promettono il 3% al mese?"** (29/11, direttiva 2): utile, protettivo, da mandare a genitori e amici, quindi adatto alle condivisioni.
+2. **"Grafico vero o inventato?"** (30/11, direttiva 3): quiz che chiede una risposta nei commenti, nessun rischio di dati sbagliati.
+3. **"Quanti mesi di spese hai da parte?"** (1-2/12): fondo emergenze in 3 livelli (3, 6, 12 mesi) su uno stipendio di esempio, collegato a Sara della tredicesima. Domanda: "Scrivi il numero dei mesi".
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 (mancano 22 per 40, 7 per 25, al 3/12).
+
+
 ## 27/11/2026 sera – Analisi dati (Windsor, 14 post dal 16/11, follower oggi: 16)
 
 **Fatti (dati Windsor, cache letta il 27/11 alle 21:48; l'aggiornamento forzato non è nel piano)**
