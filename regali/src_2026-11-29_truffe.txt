@@ -1,0 +1,47 @@
+Checklist anti-truffa in 5 controlli
+Il regalo del post "Ti promettono il 3% al mese?": cinque controlli da fare prima di dare soldi a una piattaforma, a un "mentor" o a un gruppo di investimento.
+
+## Prima di tutto: fai il conto
+- Il 3% al mese, con l'interesse composto, è il 42,6% l'anno (1,03 elevato a 12, meno 1).
+- 1.000 € al 3% al mese: 1.426 € dopo 1 anno, 5.892 € dopo 5 anni, 34.711 € dopo 10 anni, circa 41,8 milioni dopo 30 anni. È un esempio matematico, non un rendimento possibile.
+- Per confronto: il BTP a 10 anni rendeva circa il 4,3% lordo l'anno il 27/11/2026 (4,32% alle 14:30, Milano Finanza). Al 4,3% l'anno, 1.000 € diventano circa 1.524 € in 10 anni.
+- Regola pratica: se il rendimento promesso è molte volte quello di un titolo di Stato, chiediti chi si prende il rischio. Di solito sei tu.
+
+## Controllo 1: l'ancora
+- Ti hanno mostrato prima cifre enormi ("+300% in un anno", screenshot di vincite)? Serve a farti sembrare "prudente" una promessa che non lo è.
+- Riporta il numero alla realtà: confrontalo con il rendimento di un BTP o di un conto deposito, non con l'ultimo screenshot che hai visto.
+
+## Controllo 2: la garanzia
+- "Rendimento garantito" e "zero rischi" nella stessa frase sono un segnale d'allarme: rendimento alto e rischio zero insieme non esistono.
+- Le tutele pubbliche coprono casi precisi. Esempio: i depositi in banca sono tutelati fino a 100.000 € per depositante e per banca se la banca fallisce (Fondo Interbancario di Tutela dei Depositi).
+- Nessuna tutela pubblica copre le perdite di un investimento dovute all'andamento del mercato o a una piattaforma abusiva.
+
+## Controllo 3: la fretta
+- "Ultimi posti", "offerta valida fino a stasera", "entra nel gruppo VIP": la fretta serve a non farti controllare.
+- Gruppi WhatsApp o Telegram con un "mentor" gentile e tanti membri entusiasti: i membri possono essere finti o pagati.
+- Pochi mesi di guadagni mostrati come prova sono fortuna o fantasia, non un metodo (è il "pensiero magico").
+- Regola delle 24 ore: non firmare e non versare niente il giorno stesso. Parlane con una persona di fiducia.
+
+## Controllo 4: il vip
+- Video, interviste o articoli in cui un volto noto "consiglia" una piattaforma possono essere creati con l'intelligenza artificiale (deepfake).
+- Un personaggio famoso che ti vende un investimento in una pubblicità sui social è quasi sempre un falso. Cerca la notizia su fonti ufficiali o sui canali della persona.
+- L'Autorità bancaria europea (EBA) ha dedicato a questo tema la guida "Online financial frauds and scams in an AI world" (2026).
+
+## Controllo 5: l'autorizzazione
+- La Consob invita a verificare "che l'operatore tramite cui si investe sia autorizzato" e che sia stato pubblicato il prospetto informativo o il white paper (comunicato del 23/10/2026).
+- Cerca il nome esatto della società e del sito su consob.it, nella sezione "Occhio alle truffe!" e negli elenchi degli intermediari autorizzati.
+- Dal luglio 2019 la Consob ha oscurato oltre 1.850 siti abusivi (1.853 al comunicato del 23/10/2026).
+- Se non trovi l'autorizzazione, non investire. Se ti chiedono soldi per "sbloccare" i guadagni (tasse, commissioni, spese di prelievo), fermati: non versare altro.
+
+## Se pensi di esserci cascato
+- Smetti subito di versare denaro e non installare programmi di accesso remoto sul tuo computer o telefono.
+- Conserva messaggi, ricevute dei bonifici e indirizzi dei siti.
+- Contatta subito la tua banca e segnala il caso alla Polizia Postale e alla Consob.
+- Diffida di chi ti contatta promettendo di "recuperare" i soldi persi a pagamento: spesso è una seconda truffa.
+
+## La checklist in 30 secondi
+- Ho fatto il conto del rendimento annuo?
+- Mi hanno promesso garanzie o zero rischi?
+- Mi stanno mettendo fretta?
+- C'è un vip o un "mentor" che non posso verificare?
+- Ho trovato l'autorizzazione su consob.it?

@@ -39,3 +39,8 @@
 1. **Grafico vero o inventato? Indovina quale di questi 4 è la borsa** – quiz con passeggiate casuali generate al computer e un indice reale, poi la spiegazione di Shiller (formato «indovina prima di scorrere»).
 2. **Il 74-89% di chi fa trading con i CFD perde soldi. Lo dice l'ESMA (e lo trovi scritto sul sito del tuo broker)** – CFD, leva, protezione dal saldo negativo e dove trovare la percentuale.
 3. **Reuters è nata con i piccioni viaggiatori. Oggi una notizia entra nel prezzo in pochi minuti** – perché il consiglio del giornale o dell'influencer arriva tardi.
+
+## 29/11/2026 – Redattore (fonti: Consob, Teleborsa, ricerche web; Gmail non disponibile)
+1. **1.000 € al 3% al mese: tra 30 anni 41,8 milioni. Perché nessuno te li darà** – la "prova del composto" per smontare qualsiasi promessa mensile (riusabile anche come Reel con contatore).
+2. **Consob: 17 siti oscurati in un solo comunicato, 10 su cripto (Teleborsa 5/11/2026)** – le cripto-attività come nuova porta delle truffe: white paper MiCA, cosa controllare prima di comprare un token.
+3. **Manovra 2027 e giovani: cosa cambia davvero in busta paga** – le misure per under 30-36 (aumenti tassati, cedolare secca, prima casa) da verificare sul testo approvato prima di pubblicare.
