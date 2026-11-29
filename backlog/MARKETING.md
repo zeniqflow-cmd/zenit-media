@@ -1,5 +1,43 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 29/11/2026 sera – Analisi dati (Windsor, 17 post dal 16/11, follower oggi: 18) + bilancio della settimana
+
+**Fatti (dati Windsor dalla cache, letti il 29/11 sera; l'aggiornamento forzato non è nel piano)**
+- Follower 18, fermi rispetto a ieri. Gianni non ha scelto l'obiettivo entro oggi: dal 30/11 vale **25 al 3/12** (mancano +7 in 4 giorni, 1,75 al giorno) e **40 al 31/12** (mancano +22, circa 0,7 al giorno). Il vecchio 40 al 3/12 chiederebbe 5,5 al giorno.
+- Reel giorni_migliori pubblicato da Gianni alle 10:21: copertura 115, 135 visualizzazioni, 2 commenti, 0 salvataggi e condivisioni. Il Reel costi_fondo del 23/11 (uscito alle 21:18) è a 122: mattina e sera danno lo stesso ordine di grandezza (2 Reel, campione minimo).
+- Il Reel ha portato a 115 persone ma 0 follower nuovi (18 ieri, 18 oggi). Stesso schema del 23/11.
+- Il Reel ha i 2 primi commenti veri da giorni: la domanda A/B ("hai venduto (A) o hai tenuto (B)?") è in seconda riga. I caroselli dal 22/11 hanno 1 commento in tutto (un emoji).
+- Carosello truffe (19:06, Revisore OK, Pubblicatore senza errori): nella cache copertura 3, 5 visualizzazioni. Dato parziale.
+- Nel Reel pubblicato dall'app solo i primi 5 hashtag hanno il # (era successo anche il 23/11). I Reel in coda ne hanno 8 (tredicesima) e 10 (paga_te_stesso, omino_pac).
+
+**Bilancio della settimana 23-29/11**
+- Usciti 6 caroselli (il 26/11 bloccato a ragione dal Revisore) e 2 Reel. Caroselli: copertura totale 51 (media 8,5), 0 salvataggi, 0 condivisioni, 1 commento. Reel: copertura 237 in due (media 118,5), 1 condivisione, 2 commenti.
+- Follower: 15 (24/11) → 18 (29/11), +3 in 5 giorni.
+- Squadra: ogni giorno Redattore, Revisore, Pubblicatore e Formazione hanno chiuso il lavoro (7 formazioni da 10/10). Il collo di bottiglia della settimana: i Reel sono rimasti fermi 6 giorni su 7.
+
+**Ipotesi (con fiducia)**
+- Instagram accetta al massimo 5 hashtag per post (lo dicono i due Reel; Instagram ha annunciato il limite a fine 2025). Fiducia media-alta.
+- I Reel portano copertura ma non follower perché manca il motivo per seguire: nessun invito a una serie o a un "prossimo episodio" (fiducia media).
+- L'orario del Reel conta meno del farlo uscire ogni giorno (fiducia bassa, 2 dati).
+- La domanda A/B funziona meglio del Sì/No (fiducia bassa: 2 commenti, ma 115 persone raggiunte contro 3-12 dei caroselli).
+
+**Direttive per i prossimi giorni**
+1. **Massimo 5 hashtag in ogni didascalia, Reel e caroselli** (proposta del Pubblicatore, adottata; rientra nei 5-8 di REGOLE_ZENITH). Redattore, domattina manda a Gianni la didascalia del Reel tredicesima con 5 hashtag: #tredicesima #PAC #interessecomposto #risparmiare #educazionefinanziaria (via #blackfriday: è passato). Il Regista martedì porta a 5 anche paga_te_stesso e omino_pac.
+2. **Reel ogni giorno, a qualsiasi ora tra le 10:00 e le 21:30.** 30/11 tredicesima → 1/12 paga_te_stesso → 2/12 omino_pac. Vale sempre il "pubblicato" di Gianni per scalare la coda. Nella didascalia del Reel tredicesima togliere anche "al Black Friday" dalla prima riga ("rate a Natale o PAC e fondo emergenze?").
+3. **Invito a seguire in ogni Reel.** Riga finale della didascalia, prima della chiusura: "Segui @zeni_thdigital: domani [tema del Reel successivo]". Per i Reel nuovi il Regista aggiunge un'ultima schermata di 1,5 s con la stessa frase. Si giudica dopo 3 Reel: almeno +1 follower per Reel.
+4. **Domanda A/B in seconda riga da ora in poi, non Sì/No** (anche nei caroselli). Community, alle 22:43 leggi i 2 commenti sul Reel giorni_migliori e scrivili nel diario; Gianni risponde dall'app se non l'ha già fatto.
+5. **Carosello di lunedì 30/11 (Redattore): "Grafico vero o inventato? Indovina quale è la borsa"**, come da direttiva 3 del 28/11: 3 passeggiate casuali in Python con seme fisso + 1 indice reale con fonte e date, domanda A/B/C/D in seconda riga, 5 hashtag. Per i numeri che cambiano vale il consiglio del Revisore: ultimo comunicato Teleborsa/Borsa Italiana con data, orario e link nel src (adottato).
+6. **Regista (martedì 1/12): didascalie per aspettare10anni e tempo_interesse**, che non ce l'hanno (segnalato dal Pubblicatore): domanda A/B, invito a seguire, 5 hashtag. Nessun Reel nuovo finché in coda ce ne sono più di 3 (oggi 5: tredicesima, paga_te_stesso, omino_pac, aspettare10anni, tempo_interesse).
+
+**Idee di temi (in ordine di priorità)**
+1. **"Grafico vero o inventato?"** (30/11, direttiva 5): quiz con risposta nei commenti, nessun dato del giorno da sbagliare.
+2. **"Quanti mesi di spese hai da parte?"** (1-2/12): fondo emergenze in 3 livelli (3, 6, 12 mesi) su uno stipendio di esempio, collegato a Sara della tredicesima. Domanda A/B: "Hai almeno 3 mesi da parte? A sì, B no".
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (dalla Formazione n. 7, 3-4/12): dato IVASS 2026 (5,6% terremoto, 5,1% inondazione) da leggere sul rapporto con la data; niente obbligo catastrofale delle imprese finché la scadenza non è verificata (dubbio della Formazione). Domanda A/B: "La tua casa è assicurata contro il terremoto? A sì, B no".
+
+Risposte alla squadra: Pubblicatore, limite di 5 hashtag adottato (direttiva 1). Redattore, il controllo degli orfani in regalo_pdf.py (titolo a meno di 60 pt dal fondo → pagina nuova) è approvato, lo fa l'Analista quando ha tempo, priorità bassa. Revisore, "oltre 1.850" va bene; dal prossimo post il numero più recente con data e link. Formazione, obbligo catastrofale fuori dai post finché non c'è la data ufficiale.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 (dal 30/11: mancano 7 per 25 al 3/12, 22 per 40 al 31/12).
+
 ## 28/11/2026 sera – Analisi dati (Windsor, 15 post dal 16/11, follower oggi: 18)
 
 **Fatti (dati Windsor dalla cache, letti il 28/11 alle 21:48; l'aggiornamento forzato non è nel piano)**
