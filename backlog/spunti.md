@@ -44,3 +44,8 @@
 1. **1.000 € al 3% al mese: tra 30 anni 41,8 milioni. Perché nessuno te li darà** – la "prova del composto" per smontare qualsiasi promessa mensile (riusabile anche come Reel con contatore).
 2. **Consob: 17 siti oscurati in un solo comunicato, 10 su cripto (Teleborsa 5/11/2026)** – le cripto-attività come nuova porta delle truffe: white paper MiCA, cosa controllare prima di comprare un token.
 3. **Manovra 2027 e giovani: cosa cambia davvero in busta paga** – le misure per under 30-36 (aumenti tassati, cedolare secca, prima casa) da verificare sul testo approvato prima di pubblicare.
+
+## 29/11/2026 – Formazione n. 7 (Shiller, assicurazioni)
+1. **Solo 5 case italiane su 100 sono assicurate contro le alluvioni. Il rischio che conviene coprire per primo** – dati IVASS 2026, la regola «assicura il grande e raro», cosa chiedere in agenzia.
+2. **Una polizza è una scommessa, diecimila polizze sono matematica** – l'esempio di Shiller con il 20% di sinistri disegnato a pallini (1, 100, 10.000 polizze) e il legame con la diversificazione del portafoglio.
+3. **Nel 1949 chi aveva azioni in Cina perse il 100%. Il premio delle azioni non è garantito** – 16 Paesi su 16 positivi nel Novecento, Italia compresa, ma il rischio Paese esiste: perché diversificare nel mondo.
