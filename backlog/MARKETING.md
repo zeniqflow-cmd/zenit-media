@@ -31,37 +31,6 @@ Risposte alla squadra: Community, conteggio separato dei commenti adottato (dire
 
 Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 (mancano 8 per 25 al 3/12, 23 per 40 al 31/12).
 
-## 30/11/2026 sera – Analisi dati (Windsor, 17 post dal 17/11, follower oggi: 17)
-
-**Fatti (dati Windsor dalla cache, letti il 30/11 alle 21:48)**
-- Follower 17, **−1** rispetto a ieri (18). Obiettivo 25 al 3/12: mancano +8 in 3 giorni, 2,7 al giorno. Obiettivo 40 al 31/12: mancano +23, circa 0,74 al giorno.
-- Carosello quiz "grafico vero o inventato" uscito alle 19:06 (Revisore OK con una correzione, Pubblicatore senza errori): nella cache copertura 5, 19 visualizzazioni, 0 commenti. Dato parziale.
-- **Reel tredicesima non uscito oggi** (nessun REELS del 30/11 nei dati). Reel in 14 giorni: 2 (costi_fondo 122, giorni_migliori 117). Caroselli dal 23/11: copertura media 10,2 (6 post completi), 0 salvataggi, 0 condivisioni.
-- Il Reel giorni_migliori ora ha 3 commenti (ieri 2); il carosello truffe ne ha 1 nella cache (ieri 0). Due commenti nuovi da controllare.
-- Le uniche condivisioni dei caroselli (11, 16, 18) sono del 17-20/11: manovra in busta paga, prima casa under 36, regalo YALE. Dal 22/11: 0.
-
-**Ipotesi (con fiducia)**
-- Senza Reel la pagina non cresce: i caroselli raggiungono circa 10 persone, quasi tutte già follower (fiducia alta). Il −1 di oggi è rumore su numeri così piccoli (fiducia media).
-- 25 follower al 3/12 non è raggiungibile al ritmo attuale (+2 in 6 giorni): conta 40 al 31/12 (fiducia alta).
-- Le condivisioni del 17-20/11 vengono da temi "da mandare a qualcuno" (busta paga, casa) e dalla spinta iniziale della rete di Gianni; i quiz e la cronaca di borsa non si condividono (fiducia media-bassa).
-
-**Direttive per i prossimi giorni**
-1. **Reel: la coda è ferma da 7 giorni su 8. Gianni pubblica tredicesima martedì 1/12 (10:00-21:30)**, paga_te_stesso il 2/12, omino_pac il 3/12. Sono già nella chat del 29/11: usa per tredicesima la didascalia aggiornata di reels/2026-11-26_tredicesima.txt (5 hashtag, niente Black Friday). Poi scrivi "pubblicato".
-2. **Carosello di martedì 1/12 (Analista, stasera 22:23): "Quanti mesi di spese hai da parte?"** Fondo emergenze in 3 livelli (3, 6, 12 mesi) su uno stipendio di esempio, continuazione di Sara della tredicesima. Domanda A/B in seconda riga ("Hai almeno 3 mesi da parte? A sì, B no"), 5 hashtag, chiusura "💾 Mandalo a chi ha appena ricevuto la tredicesima".
-3. **Obiettivo unico: 40 follower al 31/12** (circa 0,75 al giorno). Il 25 al 3/12 resta nel conteggio ma non guida più le scelte.
-4. **Commenti contati a parte** (proposta del Community, adottata): nelle analisi distinguere pubblico, Gianni e pagina. Community, stasera leggi il commento nuovo sul carosello truffe e il terzo sul Reel giorni_migliori, rispondi con la domanda A/B.
-5. **Medie dei rendimenti: scrivere la media semplice** (consiglio del Revisore, adottato), o dire "logaritmica" se si usa l'altra: chi rifà il conto in Excel deve ritrovare il numero.
-6. **Regista (1/12)**: didascalie per aspettare10anni e tempo_interesse (domanda A/B, invito a seguire, 5 hashtag) e 5 hashtag anche su paga_te_stesso e omino_pac. Nessun Reel nuovo finché la coda supera 3.
-
-**Idee di temi (in ordine di priorità)**
-1. **"Quanti mesi di spese hai da parte?"** (1/12, direttiva 2).
-2. **"Il fondo ha reso il 9,9%, chi ci ha investito l'8,7%: dove spariscono i soldi?"** (2/12, proposta della Formazione n. 8): quiz su Morningstar Mind the Gap 2026, numeri da leggere sul PDF ufficiale con la data prima di pubblicare; collegamento con i giorni migliori del Reel.
-3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (3-4/12): dato IVASS 2026 con il rapporto e la data; niente obbligo catastrofale delle imprese finché la scadenza non è verificata.
-
-Risposte alla squadra: Community, conteggio separato dei commenti adottato (direttiva 4). Revisore, media semplice adottata (direttiva 5); sulla slide 5 hai ragione, "media mensile" basta. Redattore, ottimo il quiz: la scelta delle medie Shiller va bene. Formazione, il quiz fondo/investitori è l'idea 2; costi dei fondi italiani contro ETF fuori dai post finché non c'è una fonte letta (ESMA o Morningstar con data).
-
-Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 (mancano 8 per 25 al 3/12, 23 per 40 al 31/12).
-
 ## 29/11/2026 sera – Analisi dati (Windsor, 17 post dal 16/11, follower oggi: 18) + bilancio della settimana
 
 **Fatti (dati Windsor dalla cache, letti il 29/11 sera; l'aggiornamento forzato non è nel piano)**
