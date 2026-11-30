@@ -1,0 +1,21 @@
+Grafico di borsa vero o inventato? 3 su 4 li ha creati il computer 🧘
+👇 Quale è la borsa vera: A, B, C o D? Scrivi la lettera prima di guardare la slide 5.
+
+🎁 Commenta ZEN e ti mando in privato il regalo: "Le 5 trappole dei grafici di borsa (PDF)".
+
+Il gioco viene da Robert Shiller, premio Nobel, che lo fa ai suoi studenti di Yale: mette accanto un indice vero e delle "passeggiate casuali" create al computer. Distinguerli è difficilissimo.
+
+Come ho fatto i 3 grafici finti: ogni mese il computer estrae un rendimento a caso, in media +0,34% con oscillazioni tipiche di ±3,7%, come la borsa americana dal 2000 al 2019. Niente notizie, niente crisi: solo caso. Eppure compaiono rialzi, crolli e "tendenze".
+
+Cosa insegna:
+1. Le "figure" che vedi in un grafico possono nascere dal caso.
+2. I prezzi passati dicono pochissimo su quelli futuri (la forma debole dell'efficienza dei mercati).
+3. Il PAC non prova a indovinare: compra un po' ogni mese, anche nei crolli. Esempio storico sullo stesso indice: 100 $ al mese da gennaio 2000 a dicembre 2019 (24.000 $ versati) valevano circa 54.400 $ alla fine, nonostante due crolli del 44% e del 51%. Calcolo sul solo prezzo, senza dividendi, cambio, costi e tasse: il passato non garantisce il futuro.
+
+💾 Salva il quiz e mandalo all'amico che "legge i grafici".
+
+Fonti: dati di Robert Shiller sull'S&P 500 (media mensile dei prezzi, gennaio 2000 - dicembre 2019), raccolti su github.com/datasets/s-and-p-500; R. Shiller, Yale ECON 252 (2008), lezione 6 "Efficient Markets vs. Excess Volatility". Grafici A, B e D: simulazione in Python con seme fisso.
+
+Esempio didattico. Non è consulenza finanziaria.
+
+#borsa #sp500 #PAC #investire #educazionefinanziaria

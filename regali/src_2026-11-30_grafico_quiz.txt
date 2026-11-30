@@ -1,0 +1,39 @@
+Le 5 trappole dei grafici di borsa
+Il regalo del quiz "Grafico vero o inventato?": la soluzione spiegata e cinque errori da evitare quando guardi un grafico prima di investire.
+
+## La soluzione del quiz
+- Il grafico vero è il C: l'indice S&P 500 dal gennaio 2000 al dicembre 2019 (media mensile dei prezzi, dati di Robert Shiller). Partendo da 100, alla fine valeva circa 223.
+- A, B e D sono passeggiate casuali: ogni mese il computer estrae un rendimento a caso, in media +0,34% con oscillazioni tipiche di ±3,7%, gli stessi valori dell'S&P 500 in quei 20 anni. Simulazione in Python con seme fisso 5, 13 e 7.
+- Nel grafico vero ci sono due crolli: circa −44% dall'agosto 2000 al febbraio 2003 e circa −51% dall'ottobre 2007 al marzo 2009 (calcolati sulle medie mensili; sui prezzi giornalieri i cali sono stati ancora più ampi).
+
+## Trappola 1: vedere figure nel caso
+- Anche i grafici fatti di sole estrazioni casuali mostrano "rialzi", "supporti" e "crolli". Robert Shiller lo mostra ai suoi studenti di Yale con lo stesso gioco.
+- La forma debole dell'efficienza dei mercati (Harry Roberts, 1967) dice che i prezzi passati sono già nel prezzo di oggi e servono pochissimo a prevedere quelli futuri.
+- Domanda da farti: questa "figura" la vedrei anche in un grafico inventato?
+
+## Trappola 2: scegliere inizio e fine
+- Stesso indice, due racconti opposti. Dall'agosto 2000 al marzo 2009 l'S&P 500 perde circa il 49%. Dal marzo 2009 al dicembre 2019 sale di circa il 320% (medie mensili, solo prezzo).
+- Chi ti mostra un grafico ha scelto da dove parte e dove finisce. Chiedi sempre: e su 20 anni?
+
+## Trappola 3: il prezzo senza i dividendi
+- Molti grafici mostrano solo il prezzo. Ma chi possiede l'indice riceve anche i dividendi, che nel lungo periodo pesano molto.
+- In più, i grafici non mostrano costi, tasse e cambio euro/dollaro, che per un investitore italiano contano.
+- Prima di confrontare due grafici, controlla che misurino la stessa cosa.
+
+## Trappola 4: la scala che inganna
+- Su molti decenni una scala normale (lineare) schiaccia i primi anni e fa sembrare enormi le crisi recenti. Una scala logaritmica mostra le variazioni in percentuale.
+- Un calo di 1.000 punti oggi pesa molto meno, in percentuale, di un calo di 1.000 punti quando l'indice valeva la metà.
+
+## Trappola 5: il senno di poi
+- Un grafico che sale lo vedi dopo che è salito. Nel 2009 pochi avevano il coraggio di comprare.
+- Gli indici di oggi contengono le aziende che ce l'hanno fatta: quelle fallite sono uscite dall'indice (selezione dei sopravvissuti).
+
+## Cosa fare allora
+- Non serve indovinare il prossimo movimento. Un piano di accumulo (PAC) compra un po' ogni mese, anche durante i crolli.
+- Esempio storico sullo stesso grafico C: 100 $ al mese da gennaio 2000 a dicembre 2019 sono 24.000 $ versati, che alla fine valevano circa 54.400 $. Calcolo sul solo prezzo, senza dividendi, cambio, costi e tasse. Un periodo passato non garantisce i risultati futuri.
+- Tre regole semplici: diversifica su molti titoli e Paesi, tieni bassi i costi, scegli un orizzonte lungo e un fondo emergenze separato, così non sei costretto a vendere nei crolli.
+
+## Fonti
+- Dati di Robert Shiller sull'S&P 500 (media mensile dei prezzi), raccolti su github.com/datasets/s-and-p-500, scaricati il 30/11/2026.
+- R. Shiller, Yale ECON 252 "Financial Markets" (2008), lezione 6 "Efficient Markets vs. Excess Volatility".
+- Calcoli e simulazioni in Python (tools/build_2026-11-30_grafico_quiz.py).

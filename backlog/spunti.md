@@ -49,3 +49,8 @@
 1. **Solo 5 case italiane su 100 sono assicurate contro le alluvioni. Il rischio che conviene coprire per primo** – dati IVASS 2026, la regola «assicura il grande e raro», cosa chiedere in agenzia.
 2. **Una polizza è una scommessa, diecimila polizze sono matematica** – l'esempio di Shiller con il 20% di sinistri disegnato a pallini (1, 100, 10.000 polizze) e il legame con la diversificazione del portafoglio.
 3. **Nel 1949 chi aveva azioni in Cina perse il 100%. Il premio delle azioni non è garantito** – 16 Paesi su 16 positivi nel Novecento, Italia compresa, ma il rischio Paese esiste: perché diversificare nel mondo.
+
+## 30/11/2026 – Redattore (fonti: dati Shiller S&P 500, ricerche web; Gmail da ricollegare, newsletter non lette)
+1. **Stesso indice, due storie: −49% o +320%? Dipende da dove parte il grafico** – S&P 500 agosto 2000 → marzo 2009 contro marzo 2009 → dicembre 2019 (medie mensili Shiller, solo prezzo, ricalcolato in Python): la trappola dell'inizio e della fine scelti apposta.
+2. **Manovra 2027 e under 36: aumenti tassati all'1% e cedolare secca, quanto vale in busta paga** – esempio su uno stipendio da 1.500 € netti; le misure vanno lette sul testo approvato (ItaliaOggi, Sky TG24, Money.it di novembre 2026) prima di pubblicare.
+3. **Gennaio 2000: tutto in una volta o un po' ogni mese?** – confronto storico tra versamento unico e PAC sull'S&P 500 nel "decennio perduto" (2000-2009), con dati Shiller e ipotesi dichiarate (senza dividendi, cambio, costi e tasse).

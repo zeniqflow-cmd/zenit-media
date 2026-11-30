@@ -1,0 +1,8 @@
+01: Slide blu notte. Titolo "Uno solo di questi grafici è la borsa vera. Gli altri 3 li ha inventati il computer. Indovina prima di scorrere." Sotto, quattro piccoli grafici a linea su sfondo bianco, etichettati A, B, C e D, senza scale.
+02: Grafici A e B in grande. A scende, resta basso a lungo e poi sale con forza alla fine; B sale quasi sempre, con oscillazioni ampie negli ultimi anni.
+03: Grafici C e D in grande. C scende due volte e poi sale in modo regolare fino al massimo finale; D crolla all'inizio e poi oscilla in basso. In fondo: "Hai deciso? Scrivi la lettera nei commenti prima di scorrere."
+04: "Tre grafici fatti solo di caso": ogni mese il computer estrae un rendimento a caso, in media +0,34% con oscillazioni tipiche di ±3,7%, come la borsa americana dal 2000 al 2019. Riquadro: "Rendimento del mese = media + estrazione a caso. Rialzi e crolli nascono da soli."
+05: Soluzione: "Era il C: l'S&P 500 dal 2000 al 2019". Il grafico C con due punti rossi sui minimi, −44% e −51%. Testo: due crolli veri, dalla bolla internet e dalla crisi del 2008; alla fine 100 era diventato 223.
+06: "Il caso crea finte tendenze": a Yale Shiller fa lo stesso gioco; forma debole dell'efficienza (Harry Roberts, 1967). Riquadro: "Se il finto sembra vero, le figure nel grafico non bastano a prevedere."
+07: "Senza indovinare: un po' ogni mese". Riquadro: 100 $ al mese per 240 mesi, versati 24.000 $, valore finale circa 54.400 $, nonostante il −44% e il −51%. Nota: solo prezzo, senza dividendi, cambio, costi e tasse.
+08: Slide blu notte: "La borsa non si indovina. Si attraversa." Regalo "Le 5 trappole dei grafici di borsa" (PDF). Pulsanti: "Commenta ZEN per il regalo" e "Salva e segui @zeni_thdigital".

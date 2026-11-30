@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 30/11/2026 | Grafico vero o inventato? Uno solo di questi 4 è la borsa vera | [Le 5 trappole dei grafici di borsa (PDF)](2026-11-30_grafico_quiz.pdf) |
 | 29/11/2026 | Ti promettono il 3% al mese? È il 42,6% l'anno. 5 segnali che è una truffa | [Checklist anti-truffa in 5 controlli (PDF)](2026-11-29_truffe.pdf) |
 | 28/11/2026 | Dopo 5 anni di mutuo hai pagato 60.075 €. Quanto debito hai tolto? | [Leggi il tuo piano di ammortamento (PDF)](2026-11-28_mutuo.pdf) |
 | 26/11/2026 | Reel: Stessa tredicesima, due destini | [Il PAC della tredicesima: quanto può diventare (PDF)](2026-11-26_tredicesima_reel.pdf) |
