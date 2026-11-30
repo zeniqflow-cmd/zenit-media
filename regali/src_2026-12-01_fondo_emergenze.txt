@@ -1,0 +1,44 @@
+Il tuo fondo emergenze in 3 livelli
+La scheda per calcolare quanto tenere da parte, dove metterlo e quando fermarsi. Materiale di @zeni_thdigital, dicembre 2026.
+
+## 1. A cosa serve (e a cosa no)
+Il fondo emergenze è un'assicurazione che ti fai da solo: paga la caldaia rotta, il dentista, un mese senza stipendio. Il suo lavoro non è rendere, è evitarti due cose: fare un debito al primo imprevisto e vendere il tuo PAC nel momento sbagliato.
+Esempio reale: il 30/11/2026 il Nasdaq ha chiuso a +1,32% (dato preliminare, Reuters), ma nel mese di novembre aveva perso quasi il 4%. Chi avesse avuto bisogno di soldi a metà mese avrebbe dovuto vendere in calo.
+
+## 2. Calcola le tue spese mensili vere
+Apri l'estratto conto degli ultimi 3 mesi e somma solo le spese che continueresti a pagare anche in emergenza:
+- Casa: affitto o rata del mutuo, condominio, bollette.
+- Vita: spesa alimentare, trasporti, telefono, assicurazioni.
+- Impegni fissi: rate, scuola, spese mediche ricorrenti.
+Dividi il totale per 3. Questo è il tuo numero di partenza (S). Esclusi: viaggi, cene fuori, abbonamenti che taglieresti subito.
+
+## 3. Scegli il livello
+- Livello 1, 3 mesi (3 × S): contratto stabile, nessuno a carico, nessun debito importante.
+- Livello 2, 6 mesi (6 × S): famiglia o figli, mutuo, un solo stipendio in casa.
+- Livello 3, 12 mesi (12 × S): partita IVA, lavoro a termine, entrate che cambiano molto da un mese all'altro.
+Esempio con S = 1.500 €: 4.500 €, 9.000 €, 18.000 €. È una regola pratica, non una legge: se sei in dubbio tra due livelli, parti dal più basso e poi sali.
+
+## 4. Riempilo a rate
+Mesi necessari = (obiettivo − quello che hai già) ÷ quanto metti da parte ogni mese.
+Esempio: obiettivo 9.000 €, metti 300 € al mese partendo da zero: 30 mesi. Con la tredicesima o un rimborso fiscale ci arrivi prima.
+Finché il fondo non è pieno, i nuovi risparmi vanno prima lì. Se hai debiti costosi (carte revolving, prestiti con tassi alti), valuta prima di ridurre quelli.
+
+## 5. Dove tenerlo
+- Primo mese di spese: sul conto corrente, disponibile subito.
+- Il resto: dove lo ritiri in pochi giorni e lontano dalla borsa, per esempio un conto deposito svincolabile (controlla i tempi di svincolo e il tasso in caso di ritiro anticipato) o titoli di Stato brevi come i BOT.
+- Esempio: all'asta dell'11/11/2026 il BOT a 12 mesi ha reso il 3,207% (rendimento medio ponderato, Teleborsa). Sui titoli di Stato la tassa è del 12,5%: circa 2,8% netto. Se lo vendi prima della scadenza, il prezzo può essere diverso da quello di acquisto.
+- Da evitare per il fondo: azioni, ETF azionari, criptovalute, conti vincolati che non puoi sbloccare.
+
+## 6. Perché non deve essere troppo grande
+A ottobre 2026 l'inflazione in Italia era al 5,5% annuo (Istat, dato definitivo del 17/11), spinta soprattutto dall'energia. Esempio ipotetico: se i prezzi salissero del 5,5% in un anno, 9.000 € fermi a zero interessi comprerebbero come circa 8.531 € di oggi, cioè 469 € di potere d'acquisto in meno.
+Quello che supera il tuo livello non è più "sicurezza": sono soldi che possono lavorare per obiettivi lontani, per esempio con un PAC su ETF diversificati, accettando che il valore oscilli.
+
+## 7. La tua scheda
+- Spese mensili vere (S): ______ €
+- Livello scelto: 3 / 6 / 12 mesi, obiettivo: ______ €
+- Già da parte: ______ €   Mancano: ______ €
+- Quanto metto ogni mese: ______ €   Mesi per arrivarci: ______
+- Dove tengo il primo mese: ______   Dove tengo il resto: ______
+- Ricontrollo il fondo ogni anno (o quando cambiano lavoro, casa, famiglia).
+
+Fonti: Money.it, 30/11/2026 ore 18:21 (FTSE MIB +0,04%); Reuters via GV Wire, 30/11/2026 ore 22:04 (Wall Street, dati preliminari); Istat via Teleborsa, 17/11/2026 ore 10:36 (inflazione di ottobre 5,5%); Teleborsa su Borsa Italiana, 11/11/2026 ore 13:05 (asta BOT 12 mesi 3,207%). Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.

@@ -24,9 +24,10 @@ c.setFont("R",12); c.setFillColorRGB(0.8,0.83,0.88)
 for l in simpleSplit(L[1],"R",12,W-2*M): c.drawString(M,y-4,l); y-=16
 y=H-250
 for raw in L[2:]:
-    if y<80: c.showPage(); page_bg(); y=H-70
     if not raw.strip(): y-=8; continue
+    if y<80: c.showPage(); page_bg(); y=H-70
     if raw.startswith("## "):
+        if y<140: c.showPage(); page_bg(); y=H-70  # niente titoli orfani a fondo pagina (proposta Redattore 29/11, approvata dallo Stratega)
         y-=10; c.setFillColorRGB(*GOLD); c.rect(M,y-4,4,20,fill=1,stroke=0); c.setFillColorRGB(*NAVY); c.setFont("B",15); c.drawString(M+14,y,raw[3:]); y-=26; continue
     bullet=raw.startswith("- "); t=raw[2:] if bullet else raw
     c.setFillColorRGB(*NAVY); c.setFont("R",11.5)
