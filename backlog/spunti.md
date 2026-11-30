@@ -54,3 +54,8 @@
 1. **Stesso indice, due storie: −49% o +320%? Dipende da dove parte il grafico** – S&P 500 agosto 2000 → marzo 2009 contro marzo 2009 → dicembre 2019 (medie mensili Shiller, solo prezzo, ricalcolato in Python): la trappola dell'inizio e della fine scelti apposta.
 2. **Manovra 2027 e under 36: aumenti tassati all'1% e cedolare secca, quanto vale in busta paga** – esempio su uno stipendio da 1.500 € netti; le misure vanno lette sul testo approvato (ItaliaOggi, Sky TG24, Money.it di novembre 2026) prima di pubblicare.
 3. **Gennaio 2000: tutto in una volta o un po' ogni mese?** – confronto storico tra versamento unico e PAC sull'S&P 500 nel "decennio perduto" (2000-2009), con dati Shiller e ipotesi dichiarate (senza dividendi, cambio, costi e tasse).
+
+## 30/11/2026 – Formazione n. 8 (Swensen, asset allocation)
+1. **Il fondo guadagnava, gli investitori hanno perso il 72%. Come è possibile?** – i dieci migliori fondi Internet 1997-2002: rendimento del fondo contro rendimento di chi ci è entrato, con il dato Morningstar «Mind the Gap 2026» (1,2 punti l'anno persi, dati Usa).
+2. **Il 90% del risultato dipende da una sola scelta (e non è il fondo)** – asset allocation con tre portafogli di esempio e i tre strumenti di Swensen: allocazione, timing, selezione (attenzione: il 90% di Ibbotson riguarda la variabilità, non il rendimento finale).
+3. **1 dollaro del 1925 è diventato 3.077 in borsa. Ma nel 1932 ne restavano 10 centesimi** – il premio delle azioni e perché il rischio va dimensionato per riuscire a non vendere.

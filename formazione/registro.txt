@@ -7,3 +7,4 @@ BLOCCATO 2026-11-22
 2026-11-27 | OYC-ECON252-08-L08 | Robert Shiller - Human Foibles, Fraud, Manipulation, and Regulation | 10/10 | https://claude.ai/artifact/1dGRbeJpyt3mSe5DDjZEPw
 2026-11-28 | OYC-ECON252-08-L06 | Robert Shiller - Efficient Markets vs. Excess Volatility | 10/10 | https://claude.ai/artifact/FSH1j5kdBx8oGQEjL1QiqN
 2026-11-29 | OYC-ECON252-08-L05 | Robert Shiller - Insurance: The Archetypal Risk Management Institution | 10/10 | https://claude.ai/artifact/EwcRXbWEpxJorN8NUUm29e
+2026-11-30 | OYC-ECON252-08-L09 | David Swensen - Guest Lecture (asset allocation, diversificazione, market timing) | 10/10 | https://claude.ai/artifact/NnNtXFgNUuxEDFj58Ftmif
