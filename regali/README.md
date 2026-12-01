@@ -5,6 +5,10 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 01/12/2026 | Reel: Primo stipendio 1.400 €, giorno 30 zero | [Paga prima te stesso: la tabella del 10% (PDF)](2026-11-23_paga_te_stesso.pdf) |
+| 01/12/2026 | Reel: PAC, giorno 600, borsa −20% | [Il PAC nei giorni rossi: 5 regole per non vendere nel panico (PDF)](2026-11-23_omino_pac.pdf) |
+| 01/12/2026 | Reel: Aspettare 10 anni ti costa 140.000 € | [Aspettare costa: la tabella dei 10 anni (PDF)](2026-11-22_aspettare10anni.pdf) |
+| 01/12/2026 | Reel: 100 € al mese, tre risultati | [100 € al mese, tre risultati: la tabella del rendimento (PDF)](2026-11-22_tempo_interesse.pdf) |
 | 01/12/2026 | Fondo emergenze: con 1.500 € di spese al mese ti servono da 4.500 a 18.000 € | [Il tuo fondo emergenze in 3 livelli (PDF)](2026-12-01_fondo_emergenze.pdf) |
 | 30/11/2026 | Grafico vero o inventato? Uno solo di questi 4 è la borsa vera | [Le 5 trappole dei grafici di borsa (PDF)](2026-11-30_grafico_quiz.pdf) |
 | 29/11/2026 | Ti promettono il 3% al mese? È il 42,6% l'anno. 5 segnali che è una truffa | [Checklist anti-truffa in 5 controlli (PDF)](2026-11-29_truffe.pdf) |

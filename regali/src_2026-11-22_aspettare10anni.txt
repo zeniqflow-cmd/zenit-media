@@ -1,0 +1,30 @@
+Aspettare costa: la tabella dei 10 anni
+Quanto diventano 100 € al mese se inizi a 22, 32 o 42 anni, e quanto ti costa ogni anno di attesa. Il regalo del Reel "Aspettare 10 anni ti costa 140.000 €".
+
+## 1. La storia del Reel in breve
+- Marco e Luca mettono 100 € al mese, rendimento ipotetico del 7% annuo costante. Una sola differenza: l'età in cui iniziano.
+- Marco inizia a 22 anni: a 62 ha circa 262.481 € (versati 48.000 €).
+- Luca inizia a 32 anni: a 62 ha circa 121.997 € (versati 36.000 €).
+- Luca ha versato solo 12.000 € in meno, ma arriva con 140.484 € in meno.
+
+## 2. La tabella: 100 € al mese fino a 62 anni
+- Ipotesi: versamento a fine mese, interesse composto mensile, nessun costo né tassa. È matematica, non una previsione.
+- Inizi a 22 anni (40 anni): versati 48.000 € · al 4% circa 118.196 € · al 7% circa 262.481 €
+- Inizi a 32 anni (30 anni): versati 36.000 € · al 4% circa 69.405 € · al 7% circa 121.997 €
+- Inizi a 42 anni (20 anni): versati 24.000 € · al 4% circa 36.677 € · al 7% circa 52.093 €
+- Inizi a 52 anni (10 anni): versati 12.000 € · al 4% circa 14.725 € · al 7% circa 17.308 €
+
+## 3. Perché i primi anni pesano così tanto
+- Gli interessi maturano anche sugli interessi già maturati: più tempo lasci lavorare il capitale, più la curva si impenna verso la fine.
+- Nell'esempio di Marco, oltre l'80% dei 262.481 € viene dagli interessi, non dai versamenti.
+
+## 4. Cosa la tabella non dice
+- Nessun investimento rende il 7% ogni anno: ci sono anni negativi, anche molto. Il risultato reale può essere più alto o più basso.
+- Costi (TER) e tasse (26% sulle plusvalenze degli ETF azionari in Italia) riducono il risultato finale.
+- Prima di un PAC servono un fondo emergenze e zero debiti costosi.
+
+## 5. Il tuo conto
+- Ho ______ anni. Posso mettere ______ € al mese per ______ anni.
+- Se aspetto ancora ______ anni, perdo ______ anni di interesse composto.
+
+Esempi ipotetici calcolati da Budget Zen. I rendimenti passati non garantiscono quelli futuri.

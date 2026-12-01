@@ -1,0 +1,30 @@
+100 € al mese, tre risultati: la tabella del rendimento
+Quanto diventano gli stessi versamenti fermi sul conto, al 4% o al 7% annuo, dopo 10, 20, 30 e 40 anni. Il regalo del Reel di Zenone "Stessi soldi versati, tre risultati".
+
+## 1. La storia del Reel in breve
+- 100 € al mese dai 22 ai 62 anni: 480 versamenti, 48.000 € messi da parte.
+- Cambia solo dove li tieni: fermi (0%), al 4% annuo o al 7% annuo (rendimenti ipotetici e costanti).
+- Fermi restano 48.000 €. Al 4% diventano circa 118.196 €. Al 7% circa 262.481 €.
+
+## 2. La tabella: 100 € al mese
+- Ipotesi: versamento a fine mese, interesse composto mensile, nessun costo né tassa. È matematica, non una previsione.
+- 10 anni: versati 12.000 € · al 4% circa 14.725 € · al 7% circa 17.308 €
+- 20 anni: versati 24.000 € · al 4% circa 36.677 € · al 7% circa 52.093 €
+- 30 anni: versati 36.000 € · al 4% circa 69.405 € · al 7% circa 121.997 €
+- 40 anni: versati 48.000 € · al 4% circa 118.196 € · al 7% circa 262.481 €
+
+## 3. La lezione del Reel
+- Nei primi 10 anni la differenza è piccola (17.308 € contro 12.000 €). Negli ultimi 10 esplode: il tempo moltiplica il rendimento.
+- Al 7% dopo 40 anni oltre l'80% del totale (circa 214.000 €) viene dagli interessi.
+- Tenere i soldi fermi non è "sicuro" per sempre: l'inflazione ne riduce il potere d'acquisto ogni anno.
+
+## 4. Cosa la tabella non dice
+- Un rendimento più alto in media significa anche più oscillazioni: anni a −20% o peggio sono possibili.
+- Costi (TER) e tasse (26% sulle plusvalenze degli ETF azionari in Italia) riducono il risultato.
+- Il fondo emergenze va tenuto liquido: il rendimento si cerca solo con i soldi che non ti servono per anni.
+
+## 5. Il tuo conto
+- Verso ______ € al mese, per ______ anni.
+- Oggi i miei risparmi stanno: fermi sul conto ______ % · investiti ______ %.
+
+Esempi ipotetici calcolati da Budget Zen. I rendimenti passati non garantiscono quelli futuri.
