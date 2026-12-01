@@ -59,3 +59,8 @@
 1. **Il fondo guadagnava, gli investitori hanno perso il 72%. Come è possibile?** – i dieci migliori fondi Internet 1997-2002: rendimento del fondo contro rendimento di chi ci è entrato, con il dato Morningstar «Mind the Gap 2026» (1,2 punti l'anno persi, dati Usa).
 2. **Il 90% del risultato dipende da una sola scelta (e non è il fondo)** – asset allocation con tre portafogli di esempio e i tre strumenti di Swensen: allocazione, timing, selezione (attenzione: il 90% di Ibbotson riguarda la variabilità, non il rendimento finale).
 3. **1 dollaro del 1925 è diventato 3.077 in borsa. Ma nel 1932 ne restavano 10 centesimi** – il premio delle azioni e perché il rischio va dimensionato per riuscire a non vendere.
+
+## 01/12/2026 – Formazione n. 9 (Abbott, Value at Risk)
+1. **Quanto puoi perdere in un giorno storto? Il numero che usano le banche (e che trovi nel KID)** – il VaR spiegato con l'esempio della lezione (oscillazione 1,8% al giorno → perdita "una volta su cento" di circa il 4,2%) e il collegamento all'indicatore 1-7 del KID (VaR al 97,5%, Reg. UE 2017/653).
+2. **La campana mente: perché i crolli di Borsa arrivano più spesso del previsto** – code grasse, con il 12 marzo 2020 del FTSE MIB (circa −17% in una seduta).
+3. **Il rischio da 1 a 7 sui tuoi fondi: cosa misura davvero e cosa non ti dice** – soglie delle classi (classe 4 = 12-20% di volatilità equivalente) e limiti del modello.
