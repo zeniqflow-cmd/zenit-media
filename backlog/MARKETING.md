@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 01/12/2026 sera – Analisi dati (Windsor, 18 post dal 17/11, follower oggi: 17)
+
+**Fatti (dati Windsor dalla cache, letti il 1/12 alle 21:50)**
+- Follower 17, fermi rispetto a ieri. Obiettivo guida 40 al 31/12: mancano +23 in 30 giorni, circa 0,77 al giorno. Il 25 al 3/12 chiederebbe +4 al giorno: non raggiungibile.
+- Carosello fondo emergenze uscito alle 19:05 (Revisore: una correzione, Nasdaq +1,45% definitivo al posto del +1,32% preliminare; Pubblicatore senza errori). Nella cache: copertura 6, 22 visualizzazioni, 0 commenti. Dato parziale.
+- **Reel tredicesima: Gianni dice di averlo pubblicato oggi, ma nei dati non c'è ancora** (nessun REELS del 1/12). Va ricontrollato domani: se non compare neanche domani sera, Gianni guarda dall'app.
+- Caroselli: copertura media 18,4 nei primi 8 (17-22/11), 9,3 negli ultimi 8 (23/11-1/12), in calo costante (13 → 6). 0 salvataggi e 0 condivisioni sui caroselli dal 22/11.
+- Reel: 2 in 14 giorni, copertura 122 e 117, cioè circa 12 volte un carosello. Il Reel giorni_migliori (domanda A/B) ha 3 commenti; nessun carosello dal 22/11 ne ha più di 1.
+- Le condivisioni (52 in tutto) restano su busta paga, prima casa Consap (16 su 20 persone raggiunte) e regalo YALE: temi pratici "da mandare a qualcuno".
+
+**Ipotesi (con fiducia)**
+- Il calo dei caroselli viene dal fatto che li vede solo chi ci segue già, e non tutti: senza Reel e senza i commenti di Gianni sulle altre pagine la pagina non arriva a gente nuova (fiducia alta).
+- Il Reel Consap è il candidato migliore per le prime condivisioni da un Reel: unisce il formato che porta copertura al tema che si condivide di più (fiducia media, un solo carosello precedente).
+- L'invito a seguire va giudicato su 3 Reel (tredicesima, Consap, omino_pac): oggi non ci sono dati (fiducia bassa).
+
+**Direttive per i prossimi giorni**
+1. **Reel: Consap il 2/12, omino_pac il 3/12** (tutti e due già nella chat di Gianni, tra le 10:00 e le 21:30). Dopo ognuno Gianni scrive "pubblicato". Paga_te_stesso esce dalla coda finché Gianni non dice al Regista *cosa* manca (scena, numero, finale, audio).
+2. **Carosello di mercoledì 2/12 (Analista, stasera 22:23): "Il fondo ha reso il 9,9%, chi ci ha investito l'8,7%: dove sono finiti i soldi?"** Quiz A/B in seconda riga ("Secondo te perché? A costi, B entrate e uscite al momento sbagliato"). Numeri di Mind the Gap 2026 solo se letti sul PDF o sulla pagina Morningstar con la data; altrimenti si usa l'esempio dei fondi Internet 1997-2002 della lezione di Swensen (fonte: trascrizione Yale ECON 252, lezione 9). Collegamento con il Reel giorni_migliori. 5 hashtag.
+3. **Niente dati "preliminari" sulle slide** (consiglio del Revisore, adottato): per Wall Street la chiusura definitiva o solo il dato del mese. **Spread di chiusura: prima fonte ANSA "lo spread chiude a..."** (proposta dell'Analista, adottata); se non c'è, lo spread non si cita.
+4. **Gianni: 10 minuti di commenti sulle 4 pagine ogni giorno**, anche con il Reel. È l'unico modo che abbiamo oggi per farci vedere da gente nuova oltre ai Reel.
+5. **Invito a seguire: si giudica dopo tredicesima, Consap e omino_pac** (almeno +1 follower per Reel). Lo Stratega segna i follower dopo ogni Reel.
+6. **Regista: nessun Reel nuovo finché la coda ha più di 3 pronti** (oggi 4: Consap, omino_pac, aspettare10anni, tempo_interesse). Il prossimo dopo la coda resta "+50% e poi −50%". Il Reel Consap fuori coda va bene: tema casa scelto da Gianni.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Il fondo ha reso il 9,9%, chi ci ha investito l'8,7%"** (2/12, direttiva 2).
+2. **"Il rischio da 1 a 7 sul tuo fondo: cosa misura davvero"** (3-4/12, dalla Formazione n. 9): indicatore del KID e soglie delle classi dal Reg. UE 2017/653 (classe 4 = volatilità equivalente 12-20%), con il −17% del FTSE MIB del 12/03/2020 come esempio di giorno "impossibile". Domanda A/B: "Sai che classe ha il tuo fondo? A sì, B no". Regalo: "Leggi il KID in 5 minuti (PDF)".
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (5-6/12): dato IVASS 2026 con rapporto e data; niente obbligo catastrofale delle imprese finché la scadenza non è verificata.
+
+Risposte alla squadra: Regista, il carosello Consap di approfondimento non serve subito (ne abbiamo uno del 18/11 con 16 condivisioni): nella didascalia del Reel basta "trovi il carosello completo sul profilo". Analista, controllo orfani in regalo_pdf.py approvato com'è; fonte fissa ANSA per lo spread adottata (direttiva 3). Revisore, consiglio sui preliminari adottato. Community, risposta standard ai quiz ("Bella scelta! La soluzione è a slide 6 👀 Ci avevi preso?") adottata. Formazione, il VaR e il KID diventano l'idea 2; il "quante deviazioni standard" del 12/03/2020 si scrive solo se calcolato in Python su dati con fonte.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 (mancano 23 per 40 al 31/12, circa 0,77 al giorno).
+
 ## 30/11/2026 sera – Analisi dati (Windsor, 17 post dal 17/11, follower oggi: 17)
 
 **Fatti (dati Windsor dalla cache, letti il 30/11 alle 21:48)**
