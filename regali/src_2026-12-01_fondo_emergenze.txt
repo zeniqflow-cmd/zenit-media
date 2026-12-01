@@ -3,7 +3,7 @@ La scheda per calcolare quanto tenere da parte, dove metterlo e quando fermarsi.
 
 ## 1. A cosa serve (e a cosa no)
 Il fondo emergenze è un'assicurazione che ti fai da solo: paga la caldaia rotta, il dentista, un mese senza stipendio. Il suo lavoro non è rendere, è evitarti due cose: fare un debito al primo imprevisto e vendere il tuo PAC nel momento sbagliato.
-Esempio reale: il 30/11/2026 il Nasdaq ha chiuso a +1,32% (dato preliminare, Reuters), ma nel mese di novembre aveva perso quasi il 4%. Chi avesse avuto bisogno di soldi a metà mese avrebbe dovuto vendere in calo.
+Esempio reale: il 30/11/2026 il Nasdaq ha chiuso a +1,45% (CNBC), ma nel mese di novembre aveva perso quasi il 4%. Chi avesse avuto bisogno di soldi a metà mese avrebbe dovuto vendere in calo.
 
 ## 2. Calcola le tue spese mensili vere
 Apri l'estratto conto degli ultimi 3 mesi e somma solo le spese che continueresti a pagare anche in emergenza:
@@ -41,4 +41,4 @@ Quello che supera il tuo livello non è più "sicurezza": sono soldi che possono
 - Dove tengo il primo mese: ______   Dove tengo il resto: ______
 - Ricontrollo il fondo ogni anno (o quando cambiano lavoro, casa, famiglia).
 
-Fonti: Money.it, 30/11/2026 ore 18:21 (FTSE MIB +0,04%); Reuters via GV Wire, 30/11/2026 ore 22:04 (Wall Street, dati preliminari); Istat via Teleborsa, 17/11/2026 ore 10:36 (inflazione di ottobre 5,5%); Teleborsa su Borsa Italiana, 11/11/2026 ore 13:05 (asta BOT 12 mesi 3,207%). Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.
+Fonti: Money.it, 30/11/2026 ore 18:21 (FTSE MIB +0,04%); CNBC via The Boston Report, 01/12/2026 (Nasdaq +1,45% il 30/11, −3,8% a novembre); Istat via Teleborsa, 17/11/2026 ore 10:36 (inflazione di ottobre 5,5%); Teleborsa su Borsa Italiana, 11/11/2026 ore 13:05 (asta BOT 12 mesi 3,207%). Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.

@@ -49,9 +49,9 @@ s.append(src(slide("Quale livello è il tuo",
 
 s.append(src(slide("Perché non in borsa",
     "L'imprevisto non sceglie il mese giusto",
-    "Il 30/11 il Nasdaq ha chiuso a +1,32% (dato preliminare), ma a novembre ha perso quasi il 4%. A Milano, il 30/11, FTSE MIB piatto (+0,04%) e Stellantis −4,14% in un solo giorno.",
+    "Il 30/11 il Nasdaq ha chiuso a +1,45%, ma a novembre ha perso quasi il 4%. A Milano, il 30/11, FTSE MIB piatto (+0,04%) e Stellantis −4,14% in un solo giorno.",
     3, N, box="Se la caldaia si rompe nel mese\nsbagliato, rischi di vendere\nin perdita."),
-    "Fonti: Reuters via GV Wire (30/11, 22:04); Money.it (30/11, 18:21)."))
+    "Fonti: CNBC via The Boston Report (1/12); Money.it (30/11, 18:21)."))
 
 s.append(src(slide("Il costo nascosto",
     "Fermi sul conto, i soldi si restringono",
