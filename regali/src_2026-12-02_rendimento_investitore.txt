@@ -1,0 +1,42 @@
+Il tuo rendimento vero: calcolalo in 5 minuti
+Perché il rendimento del fondo non è il tuo e come misurare il tuo con TIR.X di Excel. @zeni_thdigital, dicembre 2026.
+
+## 1. Due rendimenti per lo stesso fondo
+- Rendimento del fondo (quello che leggi nella scheda): quanto è cresciuto 1 € rimasto dentro dal primo all'ultimo giorno. Non dipende da quando i risparmiatori entrano o escono.
+- Rendimento dell'investitore: tiene conto di quanti soldi avevi dentro quando il fondo saliva e quando scendeva. Si calcola come tasso interno di rendimento (TIR) dei tuoi versamenti e prelievi.
+Stesso fondo, stessi costi: la differenza nasce solo dai tempi dei movimenti.
+
+## 2. Il dato: 1,2 punti l'anno
+Lo studio Morningstar "Mind the Gap 2026" (agosto 2026) ha confrontato circa 23.000 fondi ed ETF americani nei 10 anni fino al 31/12/2025:
+- Rendimento dei fondi: 9,9% l'anno. Rendimento del dollaro medio investito: 8,7% l'anno.
+- Divario: 1,2 punti l'anno, circa il 12% del rendimento dei fondi.
+- Per gruppo (punti l'anno): azionari Usa −0,4; bilanciati −0,7; settoriali −1,2; azionari internazionali −1,1; obbligazionari −1,0; alternativi −1,6.
+- ETF −1,6 contro −1,2 dei fondi comuni.
+Sono dati del mercato americano: per l'Italia non abbiamo trovato uno studio equivalente con la stessa metodologia.
+
+## 3. L'esempio del carosello, passo per passo
+Esempio ipotetico, senza costi né tasse.
+- 2/1/2025: versi 1.000 €. Nel primo anno il fondo fa +30%: hai 1.300 €.
+- 2/1/2026: entusiasta, versi altri 9.000 €. Ora hai 10.300 €.
+- Nel secondo anno il fondo fa −20%: il 2/1/2027 hai 8.240 €.
+Il fondo ha fatto +4% in due anni (circa +2,0% l'anno). Tu hai versato 10.000 € e ne hai 8.240 €: −1.760 €, cioè circa −16,2% l'anno.
+
+## 4. Calcola il tuo con Excel o Google Fogli
+- Colonna A: le date di ogni movimento. Colonna B: gli importi.
+- I versamenti vanno col segno meno (soldi che escono dalle tue tasche): −1.000; −9.000.
+- I prelievi e, nell'ultima riga, il valore di oggi del tuo investimento vanno col segno più: +8.240.
+- Formula: =TIR.X(B1:B3;A1:A3). In inglese e su Google Fogli si chiama XIRR. Con l'esempio sopra esce circa −16,2%.
+- Confronta il risultato con il rendimento annuo del fondo nello stesso periodo (lo trovi nella scheda del fondo o dell'ETF). Se il tuo è molto più basso, i tempi dei tuoi movimenti ti sono costati.
+Attenzione: non mettere i dividendi reinvestiti come versamenti, sono già nel valore finale. Le cedole o i dividendi incassati sul conto vanno invece col segno più.
+
+## 5. Il caso estremo: i fondi Internet
+Nella lezione 9 del corso di Robert Shiller a Yale (ECON 252, 2008), David Swensen, gestore del fondo dell'università, raccontò i 10 migliori fondi Internet tra il 1997 e il 2002: il fondo rendeva in media l'1,5% l'anno, ma gli investitori, entrati tardi e usciti tardi, versarono 13,7 miliardi di dollari e ne persero 9,9, circa il 72%.
+
+## 6. Le 4 abitudini che restringono il divario
+- PAC automatico: stessa cifra, stesso giorno del mese, senza decidere ogni volta. Morningstar consiglia movimenti regolari come i versamenti periodici e un ribilanciamento automatico.
+- Prodotti semplici: nello studio i bilanciati hanno un divario più piccolo dei fondi settoriali e degli ETF.
+- Regole scritte prima: quando ribilanci (per esempio una volta l'anno) e cosa fai se la borsa scende del 20%.
+- Fondo emergenze pieno: così non devi vendere nei giorni rossi per pagare un imprevisto.
+Esempio recente: a novembre 2026 il Nasdaq ha perso il 3,8%, il 1/12 Piazza Affari ha chiuso a +1,30% (49.936 punti). Chi esce dopo i cali spesso non c'è nei giorni del recupero.
+
+Fonti: Morningstar, "US Mind the Gap 2026" (PDF, agosto 2026); Yale ECON 252 (2008), lezione 9 con David Swensen; Teleborsa, 01/12/2026 ore 17:46; CNBC via The Boston Report, 01/12/2026. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.
