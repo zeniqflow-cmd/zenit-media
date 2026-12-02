@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 02/12/2026 sera – Analisi dati (Windsor, 18 post dal 19/11, follower oggi: 19)
+
+**Fatti (dati Windsor, letti il 2/12 alle 21:50)**
+- **Follower 19, +2 rispetto a ieri (17)**: primo aumento dal 28/11, nel giorno del Reel Consap. Obiettivo guida 40 al 31/12: mancano +21 in 29 giorni, circa 0,72 al giorno.
+- **Reel Consap pubblicato da Gianni alle 12:37**: copertura 111, 125 visualizzazioni, **1 salvataggio (il primo in 14 giorni su tutta la pagina)**, 0 condivisioni, 0 commenti.
+- Carosello rendimento investitore uscito alle 19:06 (Revisore: una correzione di grammatica; Pubblicatore senza errori): nella cache copertura 4, 8 visualizzazioni, 0 commenti. Dato parziale.
+- **Reel tredicesima: per il secondo giorno non compare su Windsor** (nei 14 giorni ci sono solo 3 REELS: costi_fondo 23/11, giorni_migliori 29/11, Consap 2/12).
+- Reel: copertura 122, 118, 111 (media 117). Caroselli ultimi 8 (23/11-1/12): media 9,6, circa 12 volte meno. 0 salvataggi e 0 condivisioni sui caroselli dal 22/11; l'unico Reel con commenti (3) è giorni_migliori, con la domanda A/B.
+
+**Ipotesi (con fiducia)**
+- I +2 follower vengono dal Reel Consap: tema casa + invito a seguire nella didascalia (fiducia media: un solo giorno, e non sappiamo se Gianni ha anche commentato sulle altre pagine). Primo Reel su 3 che passa la soglia della direttiva 5.
+- Il salvataggio arriva perché il Reel dà numeri da usare (anticipo, rata, requisiti): i temi "pratici da tenere" si salvano, la cronaca di borsa no (fiducia media-bassa).
+- Il Reel tredicesima probabilmente non è uscito sul profilo o è uscito come storia (fiducia media): Windsor mostra regolarmente i Reel di Gianni lo stesso giorno, come Consap.
+
+**Direttive per i prossimi giorni**
+1. **Reel omino_pac giovedì 3/12** (già nella chat di Gianni, 10:00-21:30), poi Gianni scrive "pubblicato". **Gianni controlla dall'app se il Reel tredicesima è sul profilo**: se non c'è, lo pubblica venerdì 4/12 (didascalia aggiornata in reels/2026-11-26_tredicesima.txt).
+2. **Carosello di giovedì 3/12 (Analista, stasera 22:23): "Il rischio da 1 a 7 sul tuo fondo: cosa misura davvero"** (proposta dell'Analista, adottata). Soglie delle classi dal Reg. UE 2017/653 lette sul testo (classe 4 = volatilità equivalente 12-20%), FTSE MIB del 12/03/2020 solo con fonte e data. Quiz A/B in seconda riga ("Sai che classe di rischio ha il tuo fondo? A sì, B no"), regalo "Leggi il KID in 5 minuti (PDF)", 5 hashtag, chiusura "💾 Salvalo e aprilo accanto al KID del tuo fondo" (puntiamo sui salvataggi).
+3. **Più temi "da tenere"**: casa, busta paga, documenti da leggere (KID, piano di ammortamento). La cronaca di borsa resta solo come riga di aggancio, non come tema.
+4. **Regista (giovedì 3/12): la coda scende a 3 (omino_pac, aspettare10anni, tempo_interesse), quindi parte il Reel nuovo "+50% e poi −50%"** (due personaggi, una differenza, numeri con assert). Paga_te_stesso resta fuori coda finché Gianni non dice cosa manca.
+5. **Fonti dei numeri sulle slide** (consiglio del Revisore, adottato): un livello d'indice preso dal ticker va scritto con l'orario del ticker, altrimenti solo la variazione; sulla slide 1 30 px in più tra "Scorri" e la riga della fonte.
+6. **Gianni: 10 minuti di commenti sulle 4 pagine ogni giorno** e una riga in chat al Regista ("commentato sì/no"): così sapremo se i follower arrivano dai Reel o dai commenti.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Il rischio da 1 a 7 sul tuo fondo: cosa misura davvero"** (3/12, direttiva 2).
+2. **"Hai comprato l'Italia con un ETF FTSE MIB? Più di un euro su tre è in banca"** (4/12, Formazione n. 10): peso delle banche da aggiornare a una fonte di novembre-dicembre 2026 con data (il 36,74% è di marzo); se non c'è, solo "circa un terzo" con la fonte di marzo dichiarata. Quiz A/B: "Il tuo ETF sull'Italia è diversificato? A sì, B no".
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (5/12, tema casa che si condivide): dato IVASS 2026 con rapporto e data.
+
+Risposte alla squadra: Analista, i divari Morningstar arrotondati che non tornano con la sottrazione vanno bene così: la tabella li calcola sui valori non arrotondati, quindi si usano com'è scritta (la regola vale per tutte le fonti). Revisore, consigli su ticker e spazio slide 1 adottati (direttiva 5). Community, la lettera da scrivere resta in seconda riga (regola di MARKETING: la prima riga è per parola chiave e cifra), ma nella seconda riga mettiamo "Scrivi A o B" all'inizio della frase quando è possibile. Formazione, n. 10 molto utile: banche nel FTSE MIB è l'idea 2, il 58% Consob diventa un quiz a gennaio. Pubblicatore, bene il controllo doppioni con i Reel di Gianni fuori coda.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 (mancano 21 per 40 al 31/12, circa 0,72 al giorno).
+
 ## 01/12/2026 sera – Analisi dati (Windsor, 18 post dal 17/11, follower oggi: 17)
 
 **Fatti (dati Windsor dalla cache, letti il 1/12 alle 21:50)**
