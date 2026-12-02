@@ -53,7 +53,7 @@ s.append(src(slide_hook("Quiz · rendimento vero",
 s.append(slide("Due numeri, stesso fondo",
     "Il rendimento del fondo non è il tuo",
     "Rendimento del fondo: quanto è cresciuto 1 € rimasto dentro dal primo all'ultimo giorno.\nRendimento dell'investitore: conta anche quanti soldi c'erano dentro quando il fondo saliva e quando scendeva.",
-    1, N, box="Stessi costi, stesso fondo.\nCambia solo QUANDO entrano\ne escono i soldi."))
+    1, N, box="Stessi costi, stesso fondo.\nCambia solo QUANDO entrano\ned escono i soldi."))
 
 s.append(src(slide("Esempio con 10.000 €",
     "Il fondo guadagna, tu perdi",
