@@ -64,3 +64,8 @@
 1. **Quanto puoi perdere in un giorno storto? Il numero che usano le banche (e che trovi nel KID)** – il VaR spiegato con l'esempio della lezione (oscillazione 1,8% al giorno → perdita "una volta su cento" di circa il 4,2%) e il collegamento all'indicatore 1-7 del KID (VaR al 97,5%, Reg. UE 2017/653).
 2. **La campana mente: perché i crolli di Borsa arrivano più spesso del previsto** – code grasse, con il 12 marzo 2020 del FTSE MIB (circa −17% in una seduta).
 3. **Il rischio da 1 a 7 sui tuoi fondi: cosa misura davvero e cosa non ti dice** – soglie delle classi (classe 4 = 12-20% di volatilità equivalente) e limiti del modello.
+
+## 02/12/2026 – Formazione n. 10 (Kempthorne, teoria del portafoglio)
+1. **Due investimenti rischiosi insieme rischiano meno di ciascuno da solo. Il segreto si chiama correlazione** – esempio della lezione MIT (titoli 15%/25% e 20%/30%), portafoglio a minimo rischio ricalcolato in Python: correlazione 0 → volatilità 19,2% e rendimento 17,1%; −0,8 → 8,6%; +0,8 → 25%, nessun beneficio.
+2. **Hai comprato "l'Italia" con un ETF FTSE MIB? Più di un euro su tre è in banca** – settore bancario al 36,74% dell'indice a fine marzo 2026 (Milano Finanza 24/4/2026; da aggiornare a dicembre): un solo Paese e un solo settore non sono diversificazione.
+3. **Solo il 58% degli investitori italiani sa cos'è la diversificazione. Tu rispondi giusto?** – quiz A/B sul modello della domanda del Rapporto Consob 2024 (concetto meno conosciuto dei cinque testati), poi la frontiera efficiente spiegata semplice.
