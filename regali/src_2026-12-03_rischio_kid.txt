@@ -1,0 +1,50 @@
+Leggi il KID in 5 minuti
+Il numero di rischio da 1 a 7: cosa misura, cosa vuol dire in euro e cosa non ti dice. @zeni_thdigital, dicembre 2026.
+
+## 1. Dove trovi il numero
+- Il KID (documento contenente le informazioni chiave) accompagna fondi, ETF e polizze d'investimento proposti ai risparmiatori in Europa.
+- Nella sezione sui rischi trovi la frase "Abbiamo classificato questo prodotto al livello [1-7] su 7" e, sotto l'indicatore, il periodo di detenzione raccomandato.
+- Le regole di calcolo sono nel Regolamento delegato (UE) 2017/653, Allegati II e III.
+
+## 2. Come nasce: rischio di mercato + rischio di credito
+- Rischio di mercato: si prendono i prezzi passati del prodotto (in genere 5 anni; con prezzi giornalieri ne bastano almeno 2), si stima la perdita superata solo 1 volta su 40 (VaR al 97,5%) e la si traduce in una volatilità annua "equivalente" (VEV).
+- Rischio di credito: la probabilità che chi deve pagarti (per esempio l'emittente di un'obbligazione) non paghi.
+- I due rischi si combinano in una tabella: con un rischio di credito basso conta solo il mercato; man mano che sale il rischio di credito il numero non può scendere sotto 3, poi sotto 5, e nella classe di credito peggiore è almeno 6.
+
+## 3. Le 7 classi di rischio di mercato (volatilità annua equivalente)
+- Classe 1: meno dello 0,5%
+- Classe 2: dallo 0,5% al 5%
+- Classe 3: dal 5% al 12%
+- Classe 4: dal 12% al 20%
+- Classe 5: dal 20% al 30%
+- Classe 6: dal 30% all'80%
+- Classe 7: oltre l'80%
+Fonte: Reg. delegato (UE) 2017/653, Allegato II, parte 1, punto 2.
+
+## 4. Le classi tradotte in euro (calcolo nostro, esempio ipotetico)
+Abbiamo rifatto al contrario la formula UE per un orizzonte di 1 anno, con rendimenti distribuiti in modo normale. Perdita stimata su 10.000 € in 1 anno brutto su 40:
+- Classe 1: fino a circa 100 €
+- Classe 2: da circa 100 a 940 €
+- Classe 3: da 940 a 2.150 €
+- Classe 4: da 2.150 a 3.380 €
+- Classe 5: da 3.380 a 4.690 €
+- Classe 6: da 4.690 a 8.490 €
+- Classe 7: oltre 8.490 €
+Non è la perdita massima: è la soglia che nel modello viene superata 1 anno su 40. Nella realtà i crolli sono più frequenti di quanto dica una distribuzione normale.
+
+## 5. Cosa il numero non ti dice
+- Non è la perdita massima. Per i prodotti senza protezione il KID scrive che "potreste perdere il vostro intero investimento o parte di esso".
+- Guarda il passato: se gli ultimi anni sono stati calmi, il numero esce più basso.
+- Vale per il periodo di detenzione raccomandato: se ti servono i soldi prima, il rischio per te è diverso.
+- Il cambio: se ricevi pagamenti in un'altra valuta, il KID deve scrivere "Attenzione al rischio di cambio".
+- Esempio: il 12/03/2020 il FTSE MIB ha perso il 16,92% in una sola seduta, la peggiore della sua storia (Covid). Un fondo con volatilità del 20% l'anno ha un'oscillazione tipica di circa l'1,26% al giorno: quel calo vale oltre 13 volte tanto.
+
+## 6. La checklist dei 5 minuti
+- Minuto 1: scrivi il numero da 1 a 7 e il periodo di detenzione raccomandato.
+- Minuto 2: con la tabella del punto 4 traduci la classe in euro sulla cifra che vuoi investire. La reggeresti senza vendere?
+- Minuto 3: confronta il periodo raccomandato con quando ti serviranno i soldi.
+- Minuto 4: controlla se c'è l'avviso sul rischio di cambio.
+- Minuto 5: se due prodotti hanno lo stesso numero, confronta la sezione dei costi.
+Aggancio di mercato: il 2/12/2026 il FTSE MIB ha chiuso a +0,98% (50.428,15 punti) e lo spread BTP-Bund è sceso a 98 punti. Nei giorni calmi il rischio non si vede: il numero del KID guarda anni di prezzi.
+
+Fonti: Regolamento delegato (UE) 2017/653, Allegati II e III; Teleborsa, 12/03/2020 ore 17:51; Il Sole 24 Ore, "I dieci peggiori crolli di Piazza Affari" (4/4/2025); Borsa Italiana via Capitalist, 02/12/2026 ore 17:40; ANSA, 02/12/2026 ore 18:05. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.

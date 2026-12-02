@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 03/12/2026 | Rischio da 1 a 7 nel KID: classe 4 vuol dire oscillare del 12-20% l'anno | [Leggi il KID in 5 minuti (PDF)](2026-12-03_rischio_kid.pdf) |
 | 02/12/2026 | Il fondo ha reso il 9,9% l'anno, chi ci ha investito l'8,7% | [Il tuo rendimento vero: calcolalo in 5 minuti (PDF)](2026-12-02_rendimento_investitore.pdf) |
 | 01/12/2026 | Reel: Fondo prima casa Consap, anticipo da 40.000 € a 20.000 € | [Fondo prima casa Consap: la guida pratica (PDF)](2026-12-01_consap_prima_casa.pdf) |
 | 01/12/2026 | Reel: Primo stipendio 1.400 €, giorno 30 zero | [Paga prima te stesso: la tabella del 10% (PDF)](2026-11-23_paga_te_stesso.pdf) |
