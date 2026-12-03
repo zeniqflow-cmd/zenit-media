@@ -7,11 +7,11 @@ Ogni fondo, ETF o polizza d'investimento proposto a un risparmiatore in Europa h
 
 Nel carosello: le 7 classi, cosa vuol dire "1 anno brutto su 40" in euro su 10.000 €, perché il 12/03/2020 il FTSE MIB ha perso il 16,92% in un giorno solo, e le 4 cose da guardare nel KID.
 
-Il 2/12 Piazza Affari ha chiuso a +0,98% (50.428 punti) e lo spread BTP-Bund è sceso a 98 punti: nei giorni calmi il rischio non si vede, ma il numero del KID guarda anni di prezzi, non un giorno.
+Il 2/12 Piazza Affari ha chiuso a +0,98% (50.428 punti) e lo spread BTP-Bund è sceso sotto i 100 punti: nei giorni calmi il rischio non si vede, ma il numero del KID guarda anni di prezzi, non un giorno.
 
 💾 Salvalo e aprilo accanto al KID del tuo fondo.
 
-Fonti: Regolamento delegato (UE) 2017/653, Allegati II e III; Teleborsa, 12/03/2020 ore 17:51 (FTSE MIB −16,92%); Il Sole 24 Ore, "I dieci peggiori crolli di Piazza Affari" (4/4/2025); Borsa Italiana via Capitalist, 02/12/2026 ore 17:40 (FTSE MIB 50.428,15); ANSA, 02/12/2026 ore 18:05 (spread 98 punti). Perdite di un anno brutto: nostro calcolo con la formula UE, ipotesi di rendimenti normali, esempio ipotetico.
+Fonti: Regolamento delegato (UE) 2017/653, Allegati II e III; Teleborsa, 12/03/2020 ore 17:51 (FTSE MIB −16,92%); Il Sole 24 Ore, "I dieci peggiori crolli di Piazza Affari" (4/4/2025); Borsa Italiana via Capitalist, 02/12/2026 ore 17:40 (FTSE MIB 50.428,15); Teleborsa, 02/12/2026 ore 17:57 (FTSE MIB +0,98%, spread sotto i 100 punti). Perdite di un anno brutto: nostro calcolo con la formula UE, ipotesi di rendimenti normali, esempio ipotetico.
 
 Esempio didattico. Non è consulenza finanziaria.
 

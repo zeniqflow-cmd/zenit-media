@@ -36,7 +36,7 @@ CRASH = 16.92
 giorno = 0.20 / math.sqrt(252)      # fondo ipotetico con volatilità 20% l'anno, 252 sedute
 volte = CRASH / 100 / giorno
 assert round(giorno * 100, 2) == 1.26 and 13 < volte < 14
-# 2/12/2026: FTSE MIB 50.428,15 da 49.936,41 (Borsa Italiana via Capitalist, 17:40); spread 98 (ANSA 18:05)
+# 2/12/2026: FTSE MIB 50.428,15 da 49.936,41 (Borsa Italiana via Capitalist, 17:40); spread sotto 100 (Teleborsa 17:57: 99; ANSA 98 non confermato dal Revisore)
 MIB, MIB_PREV = 50428.15, 49936.41
 var_mib = (MIB / MIB_PREV - 1) * 100
 assert round(var_mib, 2) == 0.98
@@ -107,8 +107,8 @@ s.append(src(slide("Cosa il numero non ti dice",
 s.append(src(slide("Quando il modello non basta",
     f"12/03/2020: FTSE MIB −{it(CRASH,2)}% in un giorno",
     f"La peggior seduta di sempre a Piazza Affari (Covid). Un fondo con volatilità del 20% l'anno ha un'oscillazione tipica dell'{it(giorno*100,2)}% al giorno: quel calo vale oltre {int(volte)} volte tanto.",
-    5, N, box=f"2/12/2026: FTSE MIB +{it(var_mib,2)}%,\nspread BTP-Bund a 98 punti.\nNei giorni calmi non si vede."),
-    "Fonti: Teleborsa 12/03/2020 ore 17:51; Il Sole 24 Ore; Borsa Italiana 2/12 ore 17:40; ANSA 2/12 ore 18:05."))
+    5, N, box=f"2/12/2026: FTSE MIB +{it(var_mib,2)}%,\nspread BTP-Bund sotto i 100 punti.\nNei giorni calmi non si vede."),
+    "Fonti: Teleborsa 12/03/2020 ore 17:51; Il Sole 24 Ore; Borsa Italiana 2/12 ore 17:40; Teleborsa 2/12 ore 17:57."))
 
 # 7 — checklist
 s.append(src(slide("Il KID in 5 minuti",
