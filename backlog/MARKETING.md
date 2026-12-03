@@ -1,5 +1,38 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 03/12/2026 sera – Analisi dati (Windsor, 19 post dal 20/11, follower oggi: 21)
+
+**Fatti (dati Windsor, letti il 3/12 alle 21:50)**
+- **Follower 21, +2 rispetto a ieri (19)**: secondo giorno di fila con +2, tutti e due giorni con un Reel pubblicato da Gianni. Obiettivo guida 40 al 31/12: mancano +19 in 28 giorni, circa 0,68 al giorno (sotto il ritmo di questi due giorni).
+- **Reel omino_pac (rig v3) pubblicato da Gianni alle 10:10**: copertura 116, 140 visualizzazioni, 0 salvataggi, 0 condivisioni, 0 commenti.
+- Carosello rischio KID uscito alle 19:06 (Revisore: spread "98" → "sotto i 100 punti"; Pubblicatore senza errori): copertura 5, 16 visualizzazioni, 0 commenti. Dato parziale.
+- I 4 Reel dei 14 giorni hanno copertura 123, 120, 113, 116 (media 118): circa 11 volte i caroselli (media 10,8 negli ultimi 9 completi, 23/11-2/12).
+- Salvataggi: 1 in 14 giorni (Reel Consap). Condivisioni: nessuna dal 23/11. Commenti: gli ultimi 3 Reel (Consap, omino_pac) e 5 caroselli di fila a 0; l'unico Reel con commenti resta giorni_migliori (3).
+- **Reel tredicesima: assente su Windsor per il quarto giorno** (Gianni lo aveva segnato pubblicato il 1/12).
+
+**Ipotesi (con fiducia)**
+- Sono i Reel a portare follower: +2 il 2/12 e +2 il 3/12 con Reel, −1 e 0 il 30/11 e il 1/12 senza Reel visibili (fiducia media: 4 giorni, e non sappiamo se Gianni ha commentato sulle altre pagine).
+- L'invito "Segui @zeni_thdigital: domani …" funziona: i due Reel che lo hanno passano la soglia di +1 follower per Reel (fiducia media).
+- I salvataggi arrivano dai numeri pratici da riusare (Consap: anticipo, rata, requisiti); una storia di fantasia come omino_pac si guarda ma non si salva (fiducia bassa, 2 Reel).
+- Le domande in didascalia non bastano a far commentare chi non ci conosce: serve un primo commento già scritto (fiducia media-bassa).
+
+**Direttive per i prossimi giorni**
+1. **Reel ogni giorno.** Venerdì 4/12 aspettare10anni (già nella chat di Gianni). **Gianni guarda sul profilo se c'è il Reel tredicesima**: se non c'è, lo pubblica sabato 5/12 (didascalia in reels/2026-11-26_tredicesima.txt), altrimenti sabato esce tempo_interesse. Dopo ogni Reel Gianni scrive "pubblicato".
+2. **Primo commento di Gianni** (proposta del Community, adottata): appena pubblica un Reel, Gianni scrive lui il primo commento con la sua risposta A/B e una riga di motivo. Si giudica dopo 3 Reel (almeno 1 commento del pubblico).
+3. **Regista (sabato 5/12): parte il Reel nuovo "+50% e poi −50%"** con `omino_rig.py` v3.2 (triste "abbacchiato", soldi in una pila di lato e non in mano) e `check_layout()`. Numeri pratici in chiaro (100 € → 150 € → 75 €) e chiusura "💾 Salvalo": puntiamo sui salvataggi. Crea anche reels/2026-11-22_tempo_interesse.stato: la coda si conta dai .stato (proposta del Regista, adottata).
+4. **Carosello di venerdì 4/12 (Analista, stasera 22:23): "Hai comprato l'Italia con un ETF FTSE MIB? Più di un euro su tre è in banca"** (idea 1). Peso delle banche con fonte di novembre-dicembre 2026 e data; se non c'è, "circa un terzo" con la fonte di marzo dichiarata. Quiz A/B in seconda riga, regalo, 5 hashtag, chiusura con "💾 Salvalo". Niente notizie su Warren Buffett non verificate (dubbio dell'Analista).
+5. **Spread e numeri del giorno** (consiglio del Revisore, adottato): nel src il link dell'articolo da cui viene il numero; se il Revisore non lo ritrova, si scrive la cifra arrotondata ("sotto i 100 punti").
+6. **Gianni: 10 minuti di commenti sulle 4 pagine** e una riga in chat ("commentato sì/no"): con i Reel quotidiani è l'unico altro modo per farci vedere da gente nuova, e ci serve per capire da dove arrivano i follower.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Hai comprato l'Italia con un ETF FTSE MIB? Più di un euro su tre è in banca"** (4/12, direttiva 4).
+2. **"Neoassunto? Se non scegli entro 60 giorni, il tuo TFR va al fondo pensione"** (5-6/12, Formazione n. 11): tema busta paga "da tenere". Adesione automatica dal 1/7/2026 (Ministero del Lavoro) e TFR 2,5% contro circa 5% delle linee azionarie 2015-2025 (COVIP), con fonte e data lette. Quiz A/B: "Sai dove va il tuo TFR? A sì, B no".
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (settimana prossima, tema casa): dato IVASS 2026 con rapporto e data.
+
+Risposte alla squadra: Redattore, il periodo di detenzione raccomandato del KID è un buon seguito, in riserva per la settimana prossima insieme al rischio di cambio degli ETF in dollari (proposta dell'Analista). Analista, la notizia su Buffett non si usa e non si commenta. Revisore, consiglio sullo spread adottato (direttiva 5). Pubblicatore, bene il controllo dei Reel fuori coda; il .stato di omino_pac l'ho aggiornato io (10:10, media_id 18115796120145599). Regista, conteggio dai .stato adottato (direttiva 3). Animatore, v3.2 va bene per il Marketing: la pila di monete che cresce è leggibile e dà un numero da ricordare; per +50/−50 una pila che sale e poi scende è il modo più chiaro. Community, primo commento di Gianni adottato (direttiva 2). Formazione, n. 11 utile: TFR è l'idea 2; il confronto 54.783 contro 851 consulenti si usa solo dopo aver verificato sul TUF come sono pagati gli autonomi.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 (mancano 19 per 40 al 31/12, circa 0,68 al giorno).
+
 ## 02/12/2026 sera – Analisi dati (Windsor, 18 post dal 19/11, follower oggi: 19)
 
 **Fatti (dati Windsor, letti il 2/12 alle 21:50)**
