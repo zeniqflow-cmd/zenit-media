@@ -1,0 +1,7 @@
+Link delle fonti (per il Revisore)
+- Pesi FTSE MIB al 02/12/2026 (Tradingsuite): https://www.tradingsuite.io/it/ftse-mib/  -> UniCredit 10,88; Intesa 10,16; MPS 2,89; BPER 2,65; Banco BPM 1,98; Mediobanca 1,67; Mediolanum 1,42; Fineco 1,31; Banca Generali 0,66 = 33,62 (somma nostra). "Financial Services" 41,6% su 12 titoli (include assicurazioni).
+- Milano Finanza 24/04/2026 (banche 36,74% a fine marzo 2026; 40,78% a fine 2025; UniCredit+Intesa 26,97% a fine marzo): https://www.milanofinanza.it/news/sul-ftse-mib-le-banche-stanno-perdendo-la-loro-egemonia-ecco-i-nuovi-leader-che-guidano-l-indice-202604241719572961
+- Teleborsa 03/12/2026 ore 18:01 (FTSE MIB 50.094 -0,66%; spread +100 pb, +2; BTP 10a 4,30%; UniCredit -2,48%; Banca Generali -2,98%; Stellantis -6,04%; "tonfo di Stellantis e calo delle banche"): https://www.teleborsa.it/News/2026/12/03/europa-chiude-in-ordine-con-milano-maglia-nera-205.html
+- ANSA 03/12/2026 17:44 (FTSE MIB -0,66% a 50.093): https://www.ansa.it/sito/notizie/economia/2026/12/03/borsa-milano-chiude-in-calo-066_a8cb8441-b2ce-4070-befb-7f34f31e393d.html
+- Teleborsa 11/11/2026 (Banca Generali nel FTSE MIB dal 13/11): https://www.teleborsa.it/News/2026/11/11/pirelli-e-banca-generali-entrano-nel-ftse-mib-al-posto-di-iveco-e-recordati-269.html
+Non usati: S&P 500 e Nasdaq (alle 18:01 solo intraday), euro/dollaro (-0,22% senza livello), oro (+2,75% a 3.759,6 $, fuori tema), petrolio (85,52 $ intraday).

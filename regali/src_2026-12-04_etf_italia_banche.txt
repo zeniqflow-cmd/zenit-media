@@ -1,0 +1,55 @@
+La radiografia del tuo ETF in 5 minuti
+Quanto pesano le banche nel FTSE MIB, cosa vuol dire in euro e le domande da farti. @zeni_thdigital, dicembre 2026.
+
+## 1. Come è fatto il FTSE MIB
+- Il FTSE MIB raccoglie le 40 società più grandi di Piazza Affari. Un ETF che lo replica compra le stesse società con gli stessi pesi.
+- I pesi non sono uguali: dipendono dalla capitalizzazione, cioè da quanto vale ogni società in borsa. In parti uguali ognuna peserebbe il 2,5%.
+- Più un titolo sale, più pesa nell'indice. Per questo il peso di un settore cambia nel tempo anche se nessuno lo decide.
+- La composizione cambia: per esempio, Banca Generali è entrata nell'indice dal 13/11/2026 al posto di Recordati (Teleborsa, 11/11/2026).
+
+## 2. Le banche nel FTSE MIB al 2/12/2026
+- UniCredit 10,88%
+- Intesa Sanpaolo 10,16%
+- Monte dei Paschi 2,89%
+- BPER 2,65%
+- Banco BPM 1,98%
+- Mediobanca 1,67%
+- Banca Mediolanum 1,42%
+- FinecoBank 1,31%
+- Banca Generali 0,66%
+- Totale: 33,62%, cioè circa 336 € ogni 1.000 € investiti. Le prime due insieme: 21,04%, circa 210 €.
+Fonte: pesi pubblicati da Tradingsuite (composizione del 2/12/2026); la somma è nostra. Il settore finanziario nel suo insieme (anche assicurazioni e altri servizi finanziari) pesa di più.
+- Il peso cambia: secondo Milano Finanza (24/04/2026) le banche erano il 40,78% a fine 2025 e il 36,74% a fine marzo 2026.
+
+## 3. Il concetto: rischio di concentrazione
+- Diversificare non vuol dire avere tanti titoli, ma avere rischi che non dipendono tutti dalle stesse cose.
+- Le banche guadagnano e perdono per ragioni comuni: tassi d'interesse, spread sui titoli di Stato, salute dell'economia italiana. Per questo tendono a muoversi insieme.
+- Esempio vero: il 3/12/2026 il FTSE MIB ha chiuso a −0,66% (50.094 punti), ultimo in Europa, con il tonfo di Stellantis e il calo delle banche (UniCredit −2,48%, Banca Generali −2,98%). Lo spread BTP-Bund ha chiuso a 100 punti, +2 (Teleborsa, 3/12/2026 ore 18:01).
+
+## 4. Scenari in euro (calcolo nostro, esempio ipotetico)
+Ipotesi: le banche scendono, il resto dell'indice resta fermo, pesi al 2/12/2026 (33,62%).
+- Banche −10%: il tuo ETF −3,4%, circa −34 € su 1.000 €, circa −336 € su 10.000 €.
+- Banche −20%: il tuo ETF −6,7%, circa −67 € su 1.000 €, circa −672 € su 10.000 €.
+- Banche −30%: il tuo ETF −10,1%, circa −101 € su 1.000 €, circa −1.009 € su 10.000 €.
+Non è una previsione: serve solo a capire quanto un singolo settore può muovere il tuo investimento. Nella realtà quando le banche scendono spesso si muove anche il resto del mercato.
+
+## 5. Come fare la radiografia del tuo ETF
+- Apri la scheda prodotto (factsheet) sul sito dell'emittente: di solito c'è la tabella dei primi 10 titoli e quella dei settori.
+- Somma il peso dei primi 10 titoli: è la parte dei tuoi soldi che dipende da 10 società.
+- Guarda il primo settore: quanti euro su 1.000 ci sono dentro?
+- Fai lo stesso con gli altri ETF che hai: due ETF diversi possono avere gli stessi titoli in cima.
+
+## 6. Le 5 domande da farti
+- Quanto pesano le banche (o il primo settore) nel mio ETF?
+- Ho anche BTP? Banche e titoli di Stato italiani spesso soffrono negli stessi momenti.
+- Stipendio, casa e mutuo sono in Italia? Allora una parte grande della mia vita economica dipende già dall'Italia.
+- Quanta parte dei miei risparmi investiti dipende dall'Italia?
+- È una scelta voluta o è capitato?
+
+## Fonti
+- Pesi al 2/12/2026: Tradingsuite, "FTSE MIB oggi: composizione, pesi e andamento dei 40 titoli" (somma nostra).
+- Milano Finanza, 24/04/2026: "Sul Ftse Mib le banche stanno perdendo la loro egemonia".
+- Teleborsa, 3/12/2026 ore 18:01: "Europa chiude in ordine con Milano maglia nera".
+- Teleborsa, 11/11/2026: "Pirelli e Banca Generali entrano nel FTSE MIB al posto di Iveco e Recordati".
+
+Materiale didattico. Non è consulenza finanziaria. I pesi cambiano ogni giorno: controlla sempre la scheda aggiornata del tuo ETF.

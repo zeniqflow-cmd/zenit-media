@@ -1,0 +1,20 @@
+ETF FTSE MIB: su 1.000 € investiti, circa 336 € sono in 9 banche. Hai comprato l'Italia o le banche italiane? 🧘
+👇 Scrivi A o B: il tuo ETF sull'Italia è diversificato? A sì, B no.
+
+🎁 Commenta ZEN e ti mando in privato il regalo: "La radiografia del tuo ETF in 5 minuti (PDF)", con i pesi delle banche, la tabella degli scenari in euro e le 5 domande da farti.
+
+Un ETF sul FTSE MIB compra i 40 titoli più grandi di Piazza Affari, ma non in parti uguali: li pesa per capitalizzazione. Risultato: al 2/12/2026 le 9 banche dell'indice pesano insieme circa il 33,6% (nostra somma dei pesi pubblicati da Tradingsuite), e UniCredit e Intesa Sanpaolo da sole circa il 21%. A fine marzo le banche erano al 36,74%, a fine 2025 al 40,78% (Milano Finanza).
+
+Il concetto: rischio di concentrazione. 40 titoli non sono 40 rischi diversi, perché le banche dipendono dalle stesse cose (tassi, spread, economia italiana) e tendono a muoversi insieme.
+
+Un esempio vero: il 3/12 il FTSE MIB ha chiuso a −0,66% (50.094 punti), con il tonfo di Stellantis e il calo delle banche (UniCredit −2,48%, Banca Generali −2,98%). Lo spread BTP-Bund ha chiuso a 100 punti (+2).
+
+Nel carosello: quanto pesa ogni banca, cosa succede ai tuoi 1.000 € se le banche scendono del 20% (esempio ipotetico) e le domande da farti se hai anche BTP, mutuo e stipendio in Italia.
+
+💾 Salvalo e aprilo accanto alla scheda del tuo ETF.
+
+Fonti: Tradingsuite, composizione FTSE MIB al 02/12/2026 (pesi dei titoli; somma nostra); Milano Finanza, 24/04/2026 (banche 36,74% a fine marzo 2026, 40,78% a fine 2025); Teleborsa, 03/12/2026 ore 18:01 (FTSE MIB −0,66%, 50.094 punti, UniCredit −2,48%, Banca Generali −2,98%, spread 100 punti); Teleborsa, 11/11/2026 (Banca Generali nel FTSE MIB dal 13/11). Scenari: nostro calcolo, esempio ipotetico.
+
+Esempio didattico. Non è consulenza finanziaria.
+
+#ETF #FTSEMIB #diversificazione #investire #educazionefinanziaria
