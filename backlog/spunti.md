@@ -69,3 +69,8 @@
 1. **Due investimenti rischiosi insieme rischiano meno di ciascuno da solo. Il segreto si chiama correlazione** – esempio della lezione MIT (titoli 15%/25% e 20%/30%), portafoglio a minimo rischio ricalcolato in Python: correlazione 0 → volatilità 19,2% e rendimento 17,1%; −0,8 → 8,6%; +0,8 → 25%, nessun beneficio.
 2. **Hai comprato "l'Italia" con un ETF FTSE MIB? Più di un euro su tre è in banca** – settore bancario al 36,74% dell'indice a fine marzo 2026 (Milano Finanza 24/4/2026; da aggiornare a dicembre): un solo Paese e un solo settore non sono diversificazione.
 3. **Solo il 58% degli investitori italiani sa cos'è la diversificazione. Tu rispondi giusto?** – quiz A/B sul modello della domanda del Rapporto Consob 2024 (concetto meno conosciuto dei cinque testati), poi la frontiera efficiente spiegata semplice.
+
+## 03/12/2026 – Formazione n. 11 (Shiller, gestori, consulenti e pensioni)
+1. **Nel 1825 Yale mise tutto il patrimonio in una sola banca. Fallì.** – errori clamorosi degli investitori istituzionali (Yale 1825 con la Eagle Bank, Boston University −90% su un solo titolo) e la regola che ne esce: diversificare.
+2. **54.783 contro 851: chi ti consiglia sugli investimenti e chi lo paga** – consulenti abilitati all'offerta fuori sede e consulenti autonomi (albo OCF al 31/12/2025, Teleborsa 7/7/2026), con le domande da fare al primo incontro; verificare sul TUF come sono pagati gli autonomi.
+3. **Neoassunto? Se non scegli entro 60 giorni, il tuo TFR va al fondo pensione** – adesione automatica dal 1° luglio 2026 (Ministero del Lavoro), con TFR 2,5% l'anno contro circa 5% delle linee azionarie nel 2015-2025 (COVIP via Teleborsa 10/6/2026).
