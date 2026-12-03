@@ -139,3 +139,10 @@ j = sara.joints(5.1 + PRESS_CONTACT, 800, 1380, 1.35)   # j["tipL"], j["head_top
   - nel tre quarti non c'è un vero braccio "dietro" il corpo;
   - nello slancio del salto le mani passano davanti al viso per 2 fotogrammi;
   - in "sorpreso" la mano di Marco sfiora il bordo sinistro per 1-2 fotogrammi (lato senza icone).
+
+### v3.1 (3/12/2026, manutenzione durante il Reel omino_pac)
+- **Cosa ho cambiato**: due correzioni del rig, trovate con il controllo automatico della regia sul primo Reel vero. Il disegno e lo stile non cambiano.
+  - "sorpreso": i gomiti si piegano prima che le braccia si alzino (`EXTRA_DELAY`).
+  - "happy": in entrata le braccia salgono "in avanti", in scorcio e con il gomito che si piega subito (transizione a 0,2 s). Il ritorno a "happy" dopo l'atterraggio del salto non cambia.
+  - Senza queste correzioni, nel passaggio dalle braccia lungo i fianchi alle braccia alzate le mani spazzavano di lato fino a x ≈ 1030, nella fascia delle icone di Instagram.
+- **Decisione**: approvato, perché è coerente con la v3. Regola per il Regista: ogni Reel fa un controllo delle mani in tutti i fotogrammi (vedi `check_layout()` in `reel_2026-12-03_omino_pac.py`).

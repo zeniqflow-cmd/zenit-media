@@ -304,8 +304,11 @@ STATIC = {
                     brow_y=-9, smile=0.0, mopen=0.75, mround=1, eye_open=1.38, blush=0.1, turn=0.0),
     "walk": _P(lean=2, look=0.8, turn=0.9),
 }
-ENTER = dict(idle=0.5, sad=0.7, happy=0.45, happy_jump=0.22, point=0.45, point_up=0.45, press_button=0.35,
+ENTER = dict(idle=0.5, sad=0.7, happy=0.2, happy_jump=0.22, point=0.45, point_up=0.45, press_button=0.35,
              surprised=0.3, walk=0.45, explain=0.45, think=0.5, count_coins=0.45)
+# ritardi in piu' per canale in alcune pose: in "sorpreso" i gomiti si piegano prima che le
+# braccia si alzino, cosi' le mani salgono vicino al corpo invece di spazzare di lato
+EXTRA_DELAY = {"surprised": {"aL": 0.08, "aR": 0.08}}
 PRESS_CONTACT = 0.45      # secondi dall'inizio di "press_button" al contatto col pulsante
 JUMP_TAKEOFF = 0.32       # secondi dall'inizio di "happy_jump" allo stacco da terra
 JUMP_LAND = 0.80          # ... all'atterraggio
@@ -323,7 +326,7 @@ def _breathing(P, t, period=3.6, amp=1.0):
     return P
 
 
-def target(name, tau, t):
+def target(name, tau, t, _from_jump=False):
     """posa 'obiettivo' (con la parte procedurale) a tau secondi dall'inizio della posa"""
     if name == "happy_jump":
         return _happy_jump(tau, t)
@@ -342,6 +345,14 @@ def target(name, tau, t):
         P["dx"] += 1.5 * math.sin(2 * math.pi * t / 6.0)
     elif name == "happy":
         _breathing(P, t, period=2.2)
+        # entrata (0,5 s): le braccia salgono "in avanti" (in scorcio, mani davanti al petto)
+        # invece di spazzare di lato fuori dallo schermo
+        if tau < 0.5 and not _from_jump:
+            k = _smooth(tau / 0.5); m = math.sin(math.pi * math.sqrt(k))     # il gomito si piega subito
+            for sd in "LR":
+                P["a" + sd] = _lerp(9, 150, k ** 1.3)
+                P["e" + sd] = _lerp(10, -10, k) - 150 * m
+                P["u" + sd] = 1 - 0.5 * m
         k = _smooth(tau / 0.4)
         P["crouch"] += k * 3.0 * (1 - math.cos(2 * math.pi * 2.1 * tau))
         P["aL"] += k * 5 * math.sin(2 * math.pi * 2.1 * tau + 0.6); P["aR"] += k * 5 * math.sin(2 * math.pi * 2.1 * tau + 0.6)
@@ -416,7 +427,7 @@ def _happy_jump(tau, t):
     TA = 0.24
     if tau >= T1:
         u = tau - T1
-        P = target("happy", u, t)
+        P = target("happy", u, t, _from_jump=True)
         # atterraggio: schiacciamento e ginocchia che assorbono, poi assestamento
         c = impact(u, 1.0, rise=0.06, decay=6.5, freq=10)
         P["crouch"] += 26 * c; P["sy"] *= 1 - 0.085 * c; P["sx"] *= 1 + 0.05 * c
@@ -544,9 +555,10 @@ class Character:
         if D <= 0:                 # dur=0: stacco netto (cambio scena), la posa nuova parte subito
             return tgt
         out = {}
+        extra = EXTRA_DELAY.get(name, {})
         for k in NUM:
             g = GROUP[k]
-            x = (tau - G_DELAY[g]) / D
+            x = (tau - G_DELAY[g] - extra.get(k, 0.0)) / D
             f = spring(x, G_ZETA[g])
             a = G_ANT[g]
             if a and x > 0 and x < 0.3:
