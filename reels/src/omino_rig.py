@@ -281,7 +281,9 @@ STATIC = {
     "idle": _P(),
     "sad": _P(crouch=5, lean=-2, shoulder=-8, tilt=-9, hdy=10, hdx=-2, look=-0.25, lookv=0.9,
               aL=3, eL=5, aR=3, eR=7, fxL=-3, fxR=-3,
-              brow_y=1, brow_tilt=1.15, smile=-1.0, eye_open=0.8, blush=0.0, turn=-0.1),
+              # v3.2: deluso/abbacchiato ma sereno (feedback di Gianni): la tristezza la dicono
+              # postura e nuvoletta, il viso resta morbido (palpebre basse, bocca appena all'ingiu')
+              brow_y=-3, brow_tilt=0.5, smile=-0.25, eye_open=0.92, blush=0.4, turn=-0.1),
     "happy": _P(aL=150, eL=-10, aR=150, eR=-10, handL="fist", handR="fist", fxL=6, fxR=6,
                 tilt=0, hdy=-2, lookv=-0.2, look=0.0, turn=0.0,
                 brow_y=-4, smile=1.0, mopen=0.7, eye_happy=1, blush=1),
@@ -303,9 +305,11 @@ STATIC = {
                     fxL=4, fxR=4, look=0.0, lookv=-0.15, hdy=-3,
                     brow_y=-9, smile=0.0, mopen=0.75, mround=1, eye_open=1.38, blush=0.1, turn=0.0),
     "walk": _P(lean=2, look=0.8, turn=0.9),
+    "pleased": _P(look=1.0, lookv=0.7, turn=0.6, tilt=5, smile=0.8, mopen=0.15, eye_happy=0.0,
+                  brow_y=-2, blush=0.7, aL=10, eL=14, aR=12, eR=20),
 }
 ENTER = dict(idle=0.5, sad=0.7, happy=0.2, happy_jump=0.22, point=0.45, point_up=0.45, press_button=0.35,
-             surprised=0.3, walk=0.45, explain=0.45, think=0.5, count_coins=0.45)
+             surprised=0.3, walk=0.45, pleased=0.45, explain=0.45, think=0.5, count_coins=0.45)
 # ritardi in piu' per canale in alcune pose: in "sorpreso" i gomiti si piegano prima che le
 # braccia si alzino, cosi' le mani salgono vicino al corpo invece di spazzare di lato
 EXTRA_DELAY = {"surprised": {"aL": 0.08, "aR": 0.08}}
@@ -314,7 +318,7 @@ JUMP_TAKEOFF = 0.32       # secondi dall'inizio di "happy_jump" allo stacco da t
 JUMP_LAND = 0.80          # ... all'atterraggio
 JUMP_HEIGHT = 125         # px a scale 1
 POSES = ["idle", "sad", "happy_jump", "happy", "point", "point_up", "press_button", "surprised",
-         "explain", "think", "count_coins", "walk"]
+         "explain", "think", "count_coins", "pleased", "walk"]
 
 
 def _breathing(P, t, period=3.6, amp=1.0):
@@ -341,6 +345,7 @@ def target(name, tau, t, _from_jump=False):
         s = bump((tau - 0.3) / 1.1)          # sospiro: spalle su, poi giu' piu' di prima
         drop = _smooth((tau - 0.85) / 0.4)
         P["shoulder"] += 10 * s - 3 * drop; P["hdy"] += -5 * s + 3 * drop; P["breath"] *= 1 + 0.03 * s
+        P["eye_open"] -= 0.25 * s                 # durante il sospiro chiude un attimo gli occhi
         P["tilt"] -= 2 * drop
         P["dx"] += 1.5 * math.sin(2 * math.pi * t / 6.0)
     elif name == "happy":
@@ -381,6 +386,10 @@ def target(name, tau, t, _from_jump=False):
             k = _smooth((u - 0.15) / 0.35)
             P["smile"] = _lerp(0.4, 0.95, k); P["mopen"] = 0.3 * k; P["eye_happy"] = 0.85 * k
             P["brow_y"] = -1 - 3 * k; P["blush"] = 0.4 + 0.5 * k; P["lookv"] = _lerp(0.45, -0.1, k)
+    elif name == "pleased":
+        _breathing(P, t)
+        sw = math.sin(2 * math.pi * t / 3.4)
+        P["dx"] += 4 * sw; P["tilt"] += 2.5 * sw
     elif name == "point_up":
         _breathing(P, t)
         j = sum(bump((tau - s0) / 0.35) for s0 in (0.9, 2.3, 3.7))
@@ -964,8 +973,20 @@ class Character:
                 p = skia.Path(); p.moveTo(ex - 9, ey + 1); p.quadTo(ex, ey + 4.5, ex + 9, ey + 1)
                 canvas.drawPath(p, _paint(ink, stroke=5.2))
             else:
-                ry = 11.8 * eo * (1 - 1.5 * eh); rx = 8.6 * (1 + 0.12 * max(0, eo - 1))
-                canvas.drawOval(skia.Rect.MakeXYWH(ex - rx, ey - ry, 2 * rx, 2 * ry), _paint(ink))
+                lid = _clamp((0.85 - eo) / 0.6) if eh < 0.05 else 0.0
+                if lid > 0:              # palpebre basse (deluso, assonnato): occhio pieno tagliato in alto
+                    ry = 11.8 * 0.92; rx = 8.6
+                    ly = ey - ry + lid * ry * 1.05
+                    ov = skia.Path.Oval(skia.Rect.MakeXYWH(ex - rx, ey - ry, 2 * rx, 2 * ry))
+                    sl = 3.0 * lid * s          # palpebra inclinata: angolo esterno piu' basso (aria mite)
+                    cut = inter(ov, poly([(ex - 20, ly - sl * 20 / 10), (ex + 20, ly + sl * 20 / 10), (ex + 20, ey + 20), (ex - 20, ey + 20)]))
+                    canvas.drawPath(cut, _paint(ink))
+                    hw = rx * math.sqrt(max(0.0, 1 - ((ly - ey) / ry) ** 2)) + 2.5
+                    canvas.drawLine(ex - hw, ly - sl * hw / 10, ex + hw, ly + sl * hw / 10, _paint(ink, stroke=4.4))
+                    ry = 0
+                else:
+                    ry = 11.8 * eo * (1 - 1.5 * eh); rx = 8.6 * (1 + 0.12 * max(0, eo - 1))
+                    canvas.drawOval(skia.Rect.MakeXYWH(ex - rx, ey - ry, 2 * rx, 2 * ry), _paint(ink))
                 if ry > 6:
                     canvas.drawCircle(ex + 2.8 + look * 1.0, ey - ry * 0.38, 2.9, _paint(CREMA))
         # sopracciglia

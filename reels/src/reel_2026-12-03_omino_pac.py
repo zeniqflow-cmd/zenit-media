@@ -154,7 +154,7 @@ sara = Character(SARA, facing=-1, timeline=[
     (SC[1], "idle", 0), (SC[1] + BEAT + 0.1, "happy"),
     (SC[2], "idle", 0), (SC[2] + 1.4, "sad"),
     (SC[3], "sad", 0), (SC[3] + BEAT, "point_up"),
-    (SC[4], "count_coins", 0), (SC[4] + 3 * BEAT, "happy_jump"),
+    (SC[4], "pleased", 0), (SC[4] + 3 * BEAT, "happy_jump"),
     (SC[5], "point", 0),
     (SC[6], "explain", 0)])
 T_PRESS = SC[3] + 0.3 + PRESS_CONTACT
@@ -201,6 +201,40 @@ def figs(cv, t, sc):
 def cloud_over(cv, ch, x, s, t, t0):
     j = ch.joints(t, x, GY, s); a = _ease_out(_clamp((t - t0) / 0.3))
     if a > 0: rain_cloud(cv, j["head_top"][0], j["head_top"][1] - 80 - 30 * (1 - a), t, 0.7 * a + 0.01)
+
+
+# ---------------------------------------------------------------- pile di monete (scena 5)
+COIN_EUR, COIN_H = 100, 7.0        # una moneta = 100 €, spessa 7 px
+
+
+def day5(t): return lerp(600, 1200, _smooth((t - SC[4]) / 6.0))
+
+
+# istante in cui arriva ogni moneta della pila di Sara (altezza proporzionale al contatore)
+ARRIVE = {}
+_k = 0
+while _k <= int(6.8 * 120):
+    _t = SC[4] + _k / 120; _n = int(valore(day5(_t)) // COIN_EUR)
+    for _i in range(_n):
+        ARRIVE.setdefault(_i, _t if _k else -1.0)
+    _k += 1
+assert int(valore(day5(SC[5] - 1e-6)) // COIN_EUR) == 48 and int(1830 // COIN_EUR) == 18
+
+
+def pile(cv, x, n, t, arrivals=None):
+    cv.drawOval(skia.Rect.MakeXYWH(x - 52, GY - 9, 104, 20), _paint((22, 30, 50)))
+    for k in range(n):
+        yb = GY - 4 - k * COIN_H
+        jx = ((k * 37) % 7 - 3) * 0.9
+        ta = arrivals.get(k, -1.0) if arrivals else -1.0
+        if ta > 0 and t < ta + 0.5:
+            u = (t - ta) / 0.16
+            if u < 1: yb -= 150 * (1 - u) ** 2                       # cade
+            else: yb -= abs(9 * math.exp(-14 * (t - ta - 0.16)) * math.sin(24 * (t - ta - 0.16)))   # piccolo rimbalzo
+        cv.drawOval(skia.Rect.MakeXYWH(x + jx - 38, yb - 10, 76, 20), _paint(GOLD_D))
+        cv.drawOval(skia.Rect.MakeXYWH(x + jx - 38, yb - 10 - COIN_H + 1, 76, 20), _paint(GOLD))
+        if k == n - 1:
+            cv.drawOval(skia.Rect.MakeXYWH(x + jx - 24, yb - 6 - COIN_H, 48, 12), _paint(GOLD_D, stroke=2.4))
 
 
 def sparks_over(cv, ch, x, s, t):
@@ -260,6 +294,9 @@ def frame(cv, t, bg):
         monitor(cv, sx, MON_Y, "PAC SARA", eur(v), "versati " + eur(versati(day)), GOLD if v > versati(day) else CREMA)
         if t > SC[4] + 3 * BEAT + 0.3:
             sparks_over(cv, sara, sx, s, t)
+        pile(cv, mx + 170, int(1830 // COIN_EUR), t)                      # Marco: contanti, la pila resta ferma
+        nS = int(v // COIN_EUR)
+        pile(cv, sx - 170, nS, t, ARRIVE)                                 # Sara: la pila cresce col PAC
         figs(cv, t, sc)
         if t > SC[4] + 2 * BEAT:
             cloud_over(cv, marco, mx, s, t, SC[4] + 2 * BEAT)
