@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 05/12/2026 | TFR e primo lavoro: se non scegli entro 60 giorni decide il contratto | [TFR: la scelta dei 60 giorni (PDF)](2026-12-05_tfr_neoassunti.pdf) |
 | 04/12/2026 | ETF FTSE MIB: su 1.000 € circa 336 € sono in 9 banche | [La radiografia del tuo ETF in 5 minuti (PDF)](2026-12-04_etf_italia_banche.pdf) |
 | 03/12/2026 | Rischio da 1 a 7 nel KID: classe 4 vuol dire oscillare del 12-20% l'anno | [Leggi il KID in 5 minuti (PDF)](2026-12-03_rischio_kid.pdf) |
 | 02/12/2026 | Il fondo ha reso il 9,9% l'anno, chi ci ha investito l'8,7% | [Il tuo rendimento vero: calcolalo in 5 minuti (PDF)](2026-12-02_rendimento_investitore.pdf) |

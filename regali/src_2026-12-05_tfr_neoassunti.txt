@@ -1,0 +1,45 @@
+TFR: la scelta dei 60 giorni
+Neoassunto? La regola, il calcolo del tuo TFR e le domande da fare prima che decida il default. @zeni_thdigital, dicembre 2026.
+
+## 1. La regola in breve
+- Dal 1° luglio 2026 è in vigore l'adesione automatica alla previdenza complementare.
+- Riguarda i lavoratori dipendenti del settore privato. Alla prima assunzione hai 60 giorni dalla data di assunzione per scegliere: aderire a un fondo pensione oppure tenere il TFR in azienda.
+- Se non scegli, il TFR che matura va in automatico alla forma pensionistica collettiva prevista dal tuo contratto collettivo (o, in mancanza, a una forma residuale).
+- Per tenere il TFR in azienda serve la forma scritta.
+- Se in passato avevi già aderito a un fondo, il TFR non può restare in azienda (salvo che la vecchia posizione sia stata riscattata per intero).
+- Si può sempre cambiare idea a favore del fondo pensione: chi ha lasciato il TFR in azienda può destinarlo a un fondo più avanti.
+Fonte: Ministero del Lavoro, portale previdenza complementare (30/06/2026 e pagina "Cosa succede quando vengo assunto?").
+
+## 2. Calcola il tuo TFR
+- Formula (art. 2120 codice civile): ogni anno matura una quota pari alla retribuzione annua divisa per 13,5.
+- Esempio: stipendio lordo 28.000 € l'anno, quota di circa 2.074 € l'anno (cifra lorda, arrotondata).
+- Il tuo: stipendio lordo annuo ______ € ÷ 13,5 = ______ € di TFR l'anno.
+- Se il TFR resta in azienda, quello già accumulato si rivaluta ogni 31 dicembre dell'1,5% fisso più il 75% dell'aumento dei prezzi ISTAT.
+
+## 3. Cosa è successo negli ultimi 10 anni
+- Da fine 2015 a fine 2025 il TFR si è rivalutato in media del 2,5% l'anno.
+- Nello stesso periodo le linee dei fondi pensione con più azioni hanno reso in media circa il 5% l'anno.
+- Nel 2025, al netto di costi e tasse: comparti azionari tra il 7,5% e il 10%, comparti bilanciati tra il 3,5% e il 5,5%.
+- Sono medie del passato: non sono garantite per il futuro.
+Fonte: relazione annuale COVIP, riportata da Teleborsa e Il Sole 24 Ore il 10/06/2026.
+
+## 4. Perché conta il tempo (esempio ipotetico)
+- 2.074 € l'anno per 35 anni = circa 72.600 € versati.
+- Con un rendimento costante del 2,5% l'anno diventano circa 114.000 €.
+- Con un rendimento costante del 5% l'anno diventano circa 187.000 €.
+- È l'interesse composto: gli interessi di ogni anno producono altri interessi, e su 35 anni la differenza si allarga.
+- Ipotesi: stipendio fisso, quote versate a fine anno, rendimenti costanti, prima delle tasse finali. Nella realtà i rendimenti cambiano ogni anno e un comparto azionario può avere anni negativi.
+
+## 5. Tasse, in sintesi
+- Fondo pensione: la prestazione finale ha una tassazione agevolata che va dal 15% al 9%.
+- TFR in azienda: tassazione separata, con un'aliquota minima del 23%.
+Fonte: First Cisl Milano Metropoli, "Chiaro e tondo TFR", marzo 2026. Per il tuo caso verifica con il fondo o con un patronato/CAF.
+
+## 6. Le 4 domande da fare nei 60 giorni
+- 1. Qual è il fondo pensione previsto dal mio contratto collettivo?
+- 2. Il datore di lavoro aggiunge un suo contributo? A quali condizioni (per esempio, se verso anche io)?
+- 3. Quali comparti ha il fondo, in quale finirei con l'adesione automatica e quanto costano (indicatore sintetico dei costi)?
+- 4. Fra quanti anni mi serviranno questi soldi? Più l'orizzonte è lungo, più ha senso valutare un comparto con più azioni.
+Segna la data: giorno dell'assunzione + 60 giorni = ______.
+
+Fonti: Ministero del Lavoro, portale previdenza complementare (30/06/2026); art. 2120 codice civile; relazione annuale COVIP via Teleborsa e Il Sole 24 Ore (10/06/2026); First Cisl Milano Metropoli (marzo 2026). Calcoli nostri in Python. Esempio didattico. Non è consulenza finanziaria.
