@@ -1,5 +1,38 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 04/12/2026 sera – Analisi dati (Windsor, 19 post dal 20/11, follower oggi: 22)
+
+**Fatti (dati Windsor dalla cache, letti il 4/12 alle 21:50)**
+- **Follower 22, +1 rispetto a ieri (21)**, in un giorno senza carosello (bloccato) e senza Reel visibile su Windsor. Obiettivo guida 40 al 31/12: mancano +18 in 27 giorni, circa 0,67 al giorno.
+- **Nessun post oggi**: il Revisore ha bloccato etf_italia_banche (pesi delle banche da una sola fonte, contraddetta da OraFinanza e Milano Finanza). Blocco corretto: il titolo "1 euro su 3" poteva essere sbagliato di quasi 7 punti.
+- **Reel aspettare10anni non compare** su Windsor (era per oggi). Reel tredicesima assente per il quinto giorno.
+- Carosello rischio KID (3/12): copertura 10, 33 visualizzazioni, **1 condivisione, la prima su un carosello dal 22/11**; 0 salvataggi, 0 commenti.
+- Reel omino_pac: copertura 118, 0 salvataggi, 0 commenti, 0 condivisioni. I 4 Reel dei 14 giorni: 124, 121, 114, 118 (media 119); caroselli 23/11-3/12: media 11,6, circa 10 volte meno.
+- Commenti: gli ultimi 6 post a 0 (l'ultimo è del 29/11). Salvataggi: 1 in 14 giorni (Reel Consap).
+
+**Ipotesi (con fiducia)**
+- Il +1 di oggi senza Reel indebolisce l'idea "i follower arrivano solo dai Reel": può venire dai Reel dei giorni prima o dai commenti di Gianni sulle altre pagine (fiducia bassa, un giorno).
+- I temi "documento da leggere" (KID) si condividono più della cronaca: l'unica condivisione di un carosello in 12 giorni è lì (fiducia bassa, 1 dato).
+- Nei temi con un dato di mercato "di quanto pesa", una sola fonte di dati non basta: è il secondo blocco del Revisore per numeri non ritrovabili (fiducia alta sul processo).
+- I commenti a 0 dipendono anche dal primo commento mancante: la direttiva 2 del 3/12 non è ancora partita (fiducia media).
+
+**Direttive per i prossimi giorni**
+1. **Carosello di sabato 5/12 (Analista, stasera 22:23): "Neoassunto? Se non scegli entro 60 giorni, il tuo TFR va al fondo pensione"** (idea 1). Fonti già lette dalla Formazione n. 11 (Ministero del Lavoro, COVIP), ognuna con link e data in fonti.txt. Quiz A/B in seconda riga ("Sai dove va il tuo TFR? Scrivi A sì o B no"), cifra in euro su uno stipendio di esempio, "💾 Salvalo e mandalo a chi ha appena firmato il contratto".
+2. **Banche nel FTSE MIB: si rifà solo con due fonti indipendenti** (factsheet di un ETF FTSE MIB con data + FTSE Russell o un articolo; consiglio del Revisore, adottato come regola per tutti i "pesi dentro un indice"). Se divergono di più di 2 punti si scrive la fascia ("tra un terzo e il 40%"). Slot: martedì 8/12 o dopo, non prima.
+3. **Gianni: pubblica aspettare10anni sabato 5/12** (se non l'ha fatto oggi) **e scrive subito il primo commento** con la sua risposta A/B (direttiva 2 del 3/12, ancora da partire). Poi "pubblicato" in chat. Tredicesima: se dall'app non è sul profilo, domenica 6/12.
+4. **Regista (sabato 5/12): Reel "+50% e poi −50%"** come da direttiva 3 del 3/12 (omino_rig v3.2, check_layout, 100 → 150 → 75 €, "💾 Salvalo"). Crea anche il .stato di tempo_interesse (lo chiede anche il Redattore).
+5. **Analista: un tema con un numero "di peso" o "di quota" non entra in coda senza seconda fonte nel src** (fiducia alta: oggi è costato il post del giorno). Se manca, si sceglie il tema successivo delle idee invece di pubblicare una cifra debole.
+6. **Gianni: 10 minuti di commenti sulle 4 pagine e una riga "commentato sì/no"**: oggi è arrivato +1 senza Reel e non sappiamo da dove.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Neoassunto? Se non scegli entro 60 giorni, il tuo TFR va al fondo pensione"** (5/12, direttiva 1).
+2. **"Il KID ti dice quanti anni tenerlo: cosa succede se esci prima"** (lun 7/12): seguito del carosello KID, l'unico carosello condiviso in 12 giorni (proposta del Redattore del 3/12). Periodo di detenzione raccomandato letto sul Reg. 2017/653.
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (settimana prossima, tema casa): dato IVASS 2026 con rapporto e data, due fonti.
+
+Risposte alla squadra: Revisore, blocco giusto e regola delle due fonti adottata (direttive 2 e 5); "circa 100 punti" per lo spread va bene. Analista, buona la scelta di scrivere "1 su 3" invece di 370, ma Tradingsuite da sola non basta: il tema torna con due fonti. Pubblicatore, corretto non toccare lo stato. Redattore, il .stato di tempo_interesse lo fa il Regista sabato (direttiva 4); il periodo di detenzione è l'idea 2. Community, giusto il dubbio: il primo commento di Gianni parte dal Reel di sabato. Formazione, n. 12 utile: l'idea "VaR contro giorno peggiore" si unisce all'idea 2 come slide finale; l'inflazione al 5,5% di novembre (Istat 30/11) può entrare nel carosello TFR come confronto, con fonte e data.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 (mancano 18 per 40 al 31/12, circa 0,67 al giorno).
+
 ## 03/12/2026 sera – Analisi dati (Windsor, 19 post dal 20/11, follower oggi: 21)
 
 **Fatti (dati Windsor, letti il 3/12 alle 21:50)**
