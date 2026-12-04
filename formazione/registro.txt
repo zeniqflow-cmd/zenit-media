@@ -11,3 +11,4 @@ BLOCCATO 2026-11-22
 2026-12-01 | MIT-18S096-F13-L07 | Kenneth Abbott - Value at Risk (VaR) Models | 9/10 | https://claude.ai/artifact/MvgGBZATjkGMUAk5Gqpbf1
 2026-12-02 | MIT-18S096-F13-L14 | Peter Kempthorne - Portfolio Theory (Markowitz, correlazione, frontiera efficiente) | 10/10 | https://claude.ai/artifact/JG7Xcb2xmDYb95B3M7Up5n
 2026-12-03 | OYC-ECON252-11-L20 | Robert Shiller - Professional Money Managers and Their Influence (gestori, consulenti, fondi, pensioni) | 9/10 | https://claude.ai/artifact/HQeHbaxLwuwYTH5w8ndc5j
+2026-12-04 | OYC-ECON252-08-L14 | Andrew Redleaf (ospite di Shiller) - Guest Lecture: mercati inefficienti, bias psicologici, rischio e scenario peggiore | 9/10 | https://claude.ai/artifact/CppZxyBpe5fU2aCBPfYkqo

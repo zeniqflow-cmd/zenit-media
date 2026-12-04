@@ -1,0 +1,47 @@
+# Formazione n. 12 – Ti pagano per togliere il rischio, non per prenderlo (Andrew Redleaf, Yale)
+
+## Scheda
+- **Titolo:** Lecture 14 – Guest Lecture by Andrew Redleaf
+- **Relatore:** Andrew Redleaf, laureato a Yale, fondatore e gestore dell'hedge fund Whitebox Advisors; ospite di Robert J. Shiller (premio Nobel 2013), che interviene nelle domande
+- **Corso:** ECON 252 Financial Markets (edizione 2008), Open Yale Courses
+- **Anno:** 2008 (registrazione del 5 marzo 2008, secondo il nome del file audio)
+- **Link:** https://oyc.yale.edu/economics/econ-252-08/lecture-14 (pagina della lezione con trascrizione completa, 6 capitoli)
+- **Punteggio: 9/10** – istituzione riconosciuta (Yale, corso di un premio Nobel); pertinenza +3 (finanza comportamentale e gestione del rischio); trascrizione completa +2; nessuna vendita di corsi +2; teoria che non invecchia +1 (i principi sì, la parte sull'economia del 2008 è datata); inglese +1. Nota: il relatore è un gestore, non un accademico.
+
+## Le idee chiave (fatti della lezione)
+1. **I mercati non sono sempre efficienti.** Redleaf considera l'efficienza dei mercati una teoria "a priori" le cui previsioni spesso falliscono. Esempi: le due azioni gemelle di Royal Dutch Shell, che hanno scambiato a lungo con prezzi diversi (circa il 20% di scarto nel 1998); i fondi chiusi quotati a premio o a sconto sul loro patrimonio; 3Com, che per un periodo valeva in Borsa meno della sua quota in Palm; le bolle internet, immobiliare e dei mutui subprime, con prestiti valutati quasi alla pari e poi scambiati a 15-20 centesimi per dollaro.
+2. **Battere il mercato è possibile ma difficile.** Il singolo ha pochi vantaggi informativi e accessi limitati; i professionisti hanno vincoli propri (clienti che possono ritirare i soldi in 30 giorni, aspettative da rispettare). Entrambi hanno gli stessi limiti psicologici.
+3. **Fortuna e abilità si confondono.** Al tavolo da poker, racconta, nove volte su dieci qualcuno dice che "non si sta impegnando": si prepara una scusa prima di perdere. I bravi giocatori giocano al meglio sempre, qualunque sia il risultato della singola mano. Le persone cercano merito e colpe in anticipo e credono che se A viene prima di B, A causi B.
+4. **L'ancoraggio.** Se dai a qualcuno la distanza tra due città poco note (per esempio 4.200 miglia) e poi chiedi di stimare quella tra altre due, le risposte si concentrano intorno a 4.200; con un primo esempio di 2.500 miglia si concentrano intorno a 2.500. Un numero irrilevante sposta la stima.
+5. **Due modi di guadagnare.** Chi incassa flussi di cassa (cedole, dividendi, affitti) e chi compra per rivendere a qualcuno a un prezzo più alto. Redleaf si definisce del primo tipo e preferisce le obbligazioni, perché cedole e scadenze sono scritte nel contratto e si possono analizzare.
+6. **"Non vieni pagato per prendere rischi, vieni pagato per eliminarli."** Il funambolo guadagna grazie alle ore di pratica che tolgono il rischio di cadere: chi cade ha "guadagni di una vita" molto bassi. Le case farmaceutiche guadagnano scartando presto le molecole che non funzioneranno; assicurazioni e casinò vincono con la legge dei grandi numeri.
+7. **Conta lo scenario peggiore, non quello normale.** Redleaf definisce il VaR (la perdita che non si supera nel 95-98% dei casi) "un approccio fondamentalmente sbagliato", perché guarda alla fascia centrale dei risultati. La domanda giusta è: "qual è la cosa peggiore che può succedere?".
+8. **Un esempio di rischio ridotto.** Un'obbligazione a 60 centesimi per dollaro con cedola dell'8% rende circa il 18%. Vendendo allo scoperto una parte delle azioni della stessa società, il gestore incassa la cedola, resta creditore con priorità in caso di fallimento e limita la perdita se l'azienda va male.
+9. **Per il singolo investitore, la liquidità come posizione di partenza.** Redleaf sostiene che il "default" dovrebbe essere la liquidità e che si dovrebbe investire solo quando arriva un'occasione davvero convincente, che col tempo arriva. Shiller gli fa notare che contraddice una lettura del corso, *Stocks for the Long Run* di Jeremy Siegel, per cui il default dovrebbero essere le azioni. Redleaf risponde che non è d'accordo: il secolo d'oro della Borsa americana è un dato centrato sugli Usa e viziato dal bias del sopravvissuto, e "gli ultimi cent'anni negli Usa non hanno grande capacità predittiva".
+10. **Il quadro del 2008.** Inflazione Usa al 4,3%, sopra i tassi d'interesse nominali, Fed che taglia i tassi dal 5% al 3%, dollaro debole, banche "congelate" dalle perdite su mutui e prestiti. In chiusura racconta come il suo fondo comprava obbligazioni di società in ritardo con i bilanci (per lo scandalo delle stock option retrodatate), perché il ritardo poteva far scattare il rimborso anticipato alla pari.
+
+## E in Italia? (verificato con fonti)
+- **L'inflazione è il costo della "liquidità come default".** A novembre 2026 l'inflazione italiana è al 5,5% (NIC, stima preliminare), stabile rispetto a ottobre; IPCA 5,6%. A spingere è l'energia (+32,4% su base annua); l'inflazione di fondo è all'1,8% e il carrello della spesa al 2,6%. Fonte: [Istat, Prezzi al consumo – novembre 2026 (dati provvisori), 30/11/2026](https://www.istat.it/?p=142093). È lo stesso scenario che Redleaf descriveva per gli Usa del 2008: inflazione sopra i tassi. Quanto rendono oggi conti deposito e BOT al netto delle tasse: **da verificare** prima di fare confronti.
+- **Il bias del sopravvissuto è riconosciuto anche dagli studi di lungo periodo.** Il Global Investment Returns Yearbook (UBS, 2024) avverte che è "pericoloso generalizzare dai rendimenti degli asset Usa", che mostrano un "success bias": la quota Usa sul mercato mondiale è passata da zero al 60,5%. Per questo lo studio include anche Russia e Cina, considerate a perdita totale nel 1917 e nel 1949. Fonte: [UBS Global Investment Returns Yearbook 2024, summary edition, cap. 1, pp. 11-12](https://ubs.com/content/dam/assets/ib/global/in-focus/doc/ubs-global-investment-returns-yearbook-2024-summary-edition.pdf). Il rendimento reale della Borsa italiana dal 1900 (che si ricorda tra i più bassi dei Paesi sviluppati) non è nell'edizione sintetica: **da verificare** sull'edizione completa prima di citare un numero.
+- **Bias e conoscenze degli investitori italiani:** Consob pubblica ogni anno il Rapporto sulle scelte di investimento delle famiglie italiane (ultimo comunicato del 10/12/2025), ma la pagina oggi non si è aperta: dati su eccesso di fiducia e liquidità **da verificare**.
+
+## Cosa significa per te (opinioni, con livello di fiducia)
+- **Prima di comprare, chiediti "qual è la cosa peggiore?", non "quanto posso guadagnare?".** Vale per un'azione singola, un ETF a leva o un prestito con cui compri casa. Fiducia: alta.
+- **Non giudicare una scelta solo dal risultato.** Un buon investimento può andare male per sfortuna e uno cattivo andare bene per caso: valuta il ragionamento. Fiducia: alta.
+- **Attento ai numeri-àncora.** Il prezzo a cui hai comprato, il massimo dell'anno scorso, un "target" letto in un titolo di giornale non dicono quanto vale oggi un investimento. Fiducia: alta.
+- **La liquidità come default non è gratis.** Con l'inflazione al 5,5% i soldi fermi perdono potere d'acquisto ogni mese. L'idea di Redleaf funziona per un professionista che sa riconoscere le occasioni; per chi investe con un piano a lungo termine, aspettare "il momento giusto" di solito si traduce in market timing. Fiducia: media (dipende dall'orizzonte e da quanto rendono oggi conti e BOT).
+- **La Borsa Usa del Novecento non è una legge di natura.** Gli argomenti per le azioni restano solidi, ma la diversificazione tra Paesi conta proprio perché non sappiamo in anticipo chi sarà il "sopravvissuto". Fiducia: alta.
+
+## Idee per Zenith
+1. **Ti pagano per togliere il rischio, non per prenderlo** – il funambolo di Redleaf (Yale, 2008), le assicurazioni e i casinò: perché chi guadagna davvero è chi riduce il rischio, con tre domande da farsi prima di ogni investimento.
+2. **Il VaR ti racconta il giorno normale. A te serve il giorno peggiore** – la critica di Redleaf al VaR collegata alla Formazione n. 9 (Abbott) e all'indicatore 1-7 del KID: "qual è la cosa peggiore che può succedere?".
+3. **Il secolo d'oro di Wall Street è un caso? Il bias del sopravvissuto spiegato semplice** – il "success bias" Usa (UBS Yearbook 2024: quota Usa da zero al 60,5% del mercato mondiale) e perché diversificare tra Paesi; rendimento reale italiano dal 1900 da verificare sull'edizione completa.
+
+## Limiti
+- Relatore non accademico: è un gestore di hedge fund con interessi propri (la sua idea di "liquidità come default" è anche la visione di chi vende abilità nello scegliere le occasioni). Shiller stesso gli ricorda che contraddice una lettura del corso.
+- La parte macroeconomica (Fed, inflazione Usa 4,3%, dollaro) fotografa marzo 2008 ed è superata.
+- Le idee sul rischio sono qualitative: nessun dato sistematico sulle sue strategie, e le operazioni descritte (vendita allo scoperto, obbligazioni in difficoltà) non sono replicabili da un risparmiatore.
+- Riassunto letto dalla trascrizione completa sulla pagina OYC con uno strumento di lettura web; alcune cifre della trascrizione sono incoerenti (prezzi dell'azione nell'esempio dell'obbligazione) e non le ho riportate.
+- Dati italiani: verificati inflazione Istat e avvertenza UBS; il resto è segnato "da verificare".
+
+Doc: https://claude.ai/artifact/CppZxyBpe5fU2aCBPfYkqo

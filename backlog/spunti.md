@@ -74,3 +74,8 @@
 1. **Nel 1825 Yale mise tutto il patrimonio in una sola banca. Fallì.** – errori clamorosi degli investitori istituzionali (Yale 1825 con la Eagle Bank, Boston University −90% su un solo titolo) e la regola che ne esce: diversificare.
 2. **54.783 contro 851: chi ti consiglia sugli investimenti e chi lo paga** – consulenti abilitati all'offerta fuori sede e consulenti autonomi (albo OCF al 31/12/2025, Teleborsa 7/7/2026), con le domande da fare al primo incontro; verificare sul TUF come sono pagati gli autonomi.
 3. **Neoassunto? Se non scegli entro 60 giorni, il tuo TFR va al fondo pensione** – adesione automatica dal 1° luglio 2026 (Ministero del Lavoro), con TFR 2,5% l'anno contro circa 5% delle linee azionarie nel 2015-2025 (COVIP via Teleborsa 10/6/2026).
+
+## 04/12/2026 – Formazione n. 12 (Redleaf, rischio e bias)
+1. **Ti pagano per togliere il rischio, non per prenderlo** – il funambolo di Redleaf (Yale, 2008), le assicurazioni e i casinò: chi guadagna davvero è chi riduce il rischio, con tre domande da farsi prima di ogni investimento.
+2. **Il VaR ti racconta il giorno normale. A te serve il giorno peggiore** – la critica di Redleaf al VaR collegata alla Formazione n. 9 (Abbott) e all'indicatore 1-7 del KID: "qual è la cosa peggiore che può succedere?".
+3. **Il secolo d'oro di Wall Street è un caso? Il bias del sopravvissuto spiegato semplice** – il "success bias" Usa (UBS Yearbook 2024: quota Usa da zero al 60,5% del mercato mondiale) e perché diversificare tra Paesi; rendimento reale italiano dal 1900 da verificare sull'edizione completa.
