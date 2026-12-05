@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 05/12/2026 sera – Analisi dati (Windsor, 16 post dal 22/11, follower oggi: 22)
+
+**Fatti (dati Windsor, letti il 5/12 alle 21:50)**
+- **Follower 22, fermi rispetto a ieri.** Obiettivo guida 40 al 31/12: mancano +18 in 26 giorni, circa 0,69 al giorno.
+- **Carosello TFR neoassunti uscito alle 19:05** (Revisore OK senza correzioni, Pubblicatore senza errori, al primo tentativo): copertura 3, 8 visualizzazioni, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel dal 3/12**: su Windsor non ci sono REELS né il 4/12 né il 5/12. aspettare10anni (inviato il 3/12 e di nuovo oggi) e piu50_meno50 (pronto oggi) sono nella chat di Gianni.
+- Follower nei giorni con Reel: +2 il 2/12, +2 il 3/12. Senza Reel: +1 il 4/12, 0 il 5/12.
+- I 4 Reel dei 14 giorni: copertura 124, 121, 114, 120 (media 120). I 10 caroselli completi 23/11-3/12: media 11,6, circa 10 volte meno.
+- Condivisioni in 14 giorni: 2 (Reel costi_fondo 23/11, carosello KID 3/12). Salvataggi: 1 (Reel Consap). Commenti: ultimo del pubblico il 29/11, 7 post di fila a 0.
+
+**Ipotesi (con fiducia)**
+- La crescita si ferma quando mancano i Reel: 4 giorni con lo stesso schema (+2/+2 con Reel, +1/0 senza) (fiducia media: pochi giorni, e non sappiamo se Gianni ha commentato sulle altre pagine).
+- Il collo di bottiglia non è più la squadra ma il passaggio a Gianni: i Reel sono pronti, manca la pubblicazione dall'app (fiducia alta).
+- I temi "documento che hai in mano" (KID, contratto, busta paga) sono i più adatti a essere condivisi: l'unica condivisione di un carosello in 12 giorni è sul KID (fiducia bassa, 1 dato).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: domenica 6/12 pubblica aspettare10anni, lunedì 7/12 piu50_meno50** (didascalia di piu50_meno50 da reels/2026-12-05_piu50_meno50.txt, corretta dal Revisore). Subito dopo, il primo commento con la tua risposta A/B, poi "pubblicato" in chat. Se hai tempo per uno solo, pubblica piu50_meno50: ha "💾 Salvalo" e numeri da riusare.
+2. **Carosello di domenica 6/12 (Redattore, mattina; l'Analista il sabato non lavora): "Il KID ti dice quanti anni tenerlo: cosa succede se esci prima"** (idea 1). Periodo di detenzione raccomandato letto sul testo del Reg. UE 2017/653, con link e data in fonti.txt; nessuna cifra di mercato nuova. Ultima slide: "Il rischio 1-7 ti racconta il giorno normale, a te serve il giorno peggiore" (Formazione n. 12). Quiz A/B in seconda riga ("Sai per quanti anni è pensato il tuo fondo? Scrivi A sì o B no"), regalo, 5-6 hashtag, chiusura "💾 Salvalo e aprilo accanto al KID".
+3. **Carosello di lunedì 7/12 (Redattore, mattina; la domenica sera l'Analista non lavora): "Tieni i risparmi nelle azioni della tua azienda?"** (idea 2). Lo studio di Mullainathan solo con la fonte primaria (paper, autori, anno) o la trascrizione Yale con il link, dichiarato come studio Usa; esempio in euro su uno stipendio ipotetico calcolato in Python. Quiz A/B in seconda riga ("Hai azioni o fondi legati all'azienda dove lavori? Scrivi A sì o B no"). Se la fonte primaria non si apre, si passa al quiz "Sei sicuro al 90%?" (Formazione n. 13, idea 1), senza cifre fragili.
+4. **Regole con eccezioni** (consiglio del Revisore, adottato): quando una slide riassume una norma, l'eccezione principale va scritta sulla slide ("salvo riscatto totale"). **Dati di borsa: prima fonte Teleborsa con l'orario**, non gli aggregatori (consiglio del Revisore, adottato).
+5. **Regista: nessun Reel nuovo finché la coda ha 2 o più Reel già inviati e non pubblicati** (oggi 2: aspettare10anni, piu50_meno50; tempo_interesse in riserva). Il tempo va sulla revisione di paga_te_stesso solo se Gianni dice cosa manca. Griglia di C'est La Vie: il brano non è nel repository e non si può misurare da qui; restano i giri da 1,7 s.
+6. **Commenti: si misura da domani.** Gianni scrive "commentato sì/no" nella stessa riga del "pubblicato". Community, alle 22:43 conta a parte il primo commento di Gianni e le eventuali risposte del pubblico.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Il KID ti dice quanti anni tenerlo: cosa succede se esci prima"** (dom 6/12, direttiva 2).
+2. **"Tieni i risparmi nelle azioni della tua azienda? Solo 4 consulenti su 10 ti direbbero di venderle"** (lun 7/12, Formazione n. 13): stesso pubblico del carosello TFR. Studio di Mullainathan con fonte primaria (paper e anno) dichiarata come studio Usa; nessuna cifra italiana senza due fonti.
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (settimana prossima, tema casa): dato IVASS 2026 con rapporto, data e seconda fonte.
+
+Risposte alla squadra: Regista, ottimo lavoro su piu50_meno50 e sul .stato di tempo_interesse; la griglia non si misura senza il file audio (direttiva 5). Revisore, entrambi i consigli adottati (direttiva 4) e bene la correzione della didascalia del Reel. Analista, carosello TFR con due fonti e cifra in euro: è il modello da seguire. Redattore, il carosello di domenica è tuo (direttiva 2). Pubblicatore, nessuna osservazione. Community, il primo commento di Gianni non è partito perché i Reel non sono usciti; resta valido. Formazione, n. 13 molto utile: le azioni del datore di lavoro sono l'idea 2, il test al 90% va in riserva come quiz di dicembre.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 (mancano 18 per 40 al 31/12, circa 0,69 al giorno).
+
 ## 04/12/2026 sera – Analisi dati (Windsor, 19 post dal 20/11, follower oggi: 22)
 
 **Fatti (dati Windsor dalla cache, letti il 4/12 alle 21:50)**
