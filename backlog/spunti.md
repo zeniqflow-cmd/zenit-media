@@ -79,3 +79,8 @@
 1. **Ti pagano per togliere il rischio, non per prenderlo** – il funambolo di Redleaf (Yale, 2008), le assicurazioni e i casinò: chi guadagna davvero è chi riduce il rischio, con tre domande da farsi prima di ogni investimento.
 2. **Il VaR ti racconta il giorno normale. A te serve il giorno peggiore** – la critica di Redleaf al VaR collegata alla Formazione n. 9 (Abbott) e all'indicatore 1-7 del KID: "qual è la cosa peggiore che può succedere?".
 3. **Il secolo d'oro di Wall Street è un caso? Il bias del sopravvissuto spiegato semplice** – il "success bias" Usa (UBS Yearbook 2024: quota Usa da zero al 60,5% del mercato mondiale) e perché diversificare tra Paesi; rendimento reale italiano dal 1900 da verificare sull'edizione completa.
+
+## 05/12/2026 – Formazione n. 13 (Shiller 2011, rimpianto, azzardo e troppa sicurezza)
+1. **Sei sicuro al 90%? Fai il test che Shiller fa ai suoi studenti di Yale** – carosello quiz con tre domande "dammi un intervallo" (popolazione mondiale, numero di lingue, una cifra italiana verificata); in aula solo circa 1 su 10 ci prendeva sulle domande difficili. Morale: allarga le tue stime prima di investire.
+2. **Tieni i risparmi nelle azioni della tua azienda? Solo 4 consulenti su 10 ti direbbero di venderle** – lo studio di Mullainathan raccontato da Shiller, lo zio con tutto in azioni Ford, e perché stipendio e risparmi non dovrebbero dipendere dalla stessa azienda.
+3. **Polizza da pochi euro, rischio da 1 su 10 milioni: perché compriamo le assicurazioni sbagliate** – prospect theory semplice, le polizze di volo dei distributori, e il report IVASS 2017 sulle polizze abbinate ai prestiti auto (provvigioni fino al 77% del premio nel 2016; aggiornare con dati recenti prima di pubblicare).
