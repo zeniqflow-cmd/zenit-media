@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 05/12/2026 | Reel: +50% e poi −50%, da 100 € a 75 € anche con media 0% | [Perdite e recuperi: la tabella per tornare in pari (PDF)](2026-12-05_piu50_meno50.pdf) |
 | 05/12/2026 | TFR e primo lavoro: se non scegli entro 60 giorni decide il contratto | [TFR: la scelta dei 60 giorni (PDF)](2026-12-05_tfr_neoassunti.pdf) |
 | 04/12/2026 | ETF FTSE MIB: su 1.000 € circa 336 € sono in 9 banche | [La radiografia del tuo ETF in 5 minuti (PDF)](2026-12-04_etf_italia_banche.pdf) |
 | 03/12/2026 | Rischio da 1 a 7 nel KID: classe 4 vuol dire oscillare del 12-20% l'anno | [Leggi il KID in 5 minuti (PDF)](2026-12-03_rischio_kid.pdf) |

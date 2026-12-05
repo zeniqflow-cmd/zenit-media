@@ -1,0 +1,45 @@
+Perdite e recuperi: la tabella per tornare in pari
+Perché +50% e poi −50% non ti riporta a 100 €, quanto serve per recuperare ogni perdita e come leggere un "rendimento medio". Il regalo del Reel "+50% e poi −50%: sei in pari?".
+
+## 1. Il conto del Reel
+- Marco e Sara investono 100 € a testa. Unica differenza: Marco oscilla del 50% l'anno, Sara del 10%.
+- Marco: 100 €, poi +50% = 150 €, poi −50% = 75 €. Ha perso il 25%.
+- Sara: 100 €, poi +10% = 110 €, poi −10% = 99 €. Ha perso l'1%.
+- Media aritmetica dei due anni: 0% per tutti e due. Il risultato vero è diverso perché ogni percentuale si applica alla cifra dell'anno prima.
+
+## 2. La tabella per tornare in pari
+- Se perdi il 5%, per tornare in pari serve +5,3%.
+- Se perdi il 10%, serve +11,1%.
+- Se perdi il 20%, serve +25%.
+- Se perdi il 25%, serve +33,3%.
+- Se perdi il 30%, serve +42,9%.
+- Se perdi il 40%, serve +66,7%.
+- Se perdi il 50%, serve +100%.
+- Se perdi il 60%, serve +150%.
+- Se perdi l'80%, serve +400%.
+- La formula: guadagno che serve = 1 / (1 − perdita) − 1.
+
+## 3. Media semplice e rendimento composto
+- La media semplice somma i rendimenti e divide: (+50% − 50%) / 2 = 0%.
+- Il rendimento composto (quello che conta per il tuo portafoglio) per Marco è circa −13,4% l'anno; per Sara circa −0,5% l'anno.
+- Una regola approssimata: rendimento composto ≈ media − (oscillazione al quadrato) / 2. Con ±50%: 0 − 12,5% (valore esatto −13,4%). Con ±10%: 0 − 0,5%.
+- Più un investimento oscilla, più il rendimento composto scende sotto la media. In inglese si chiama "volatility drag".
+
+## 4. Cinque giri dello stesso schema (+x% poi −x%, 10 anni)
+- Oscillazione ±10%: da 100 € a circa 95 €.
+- Oscillazione ±20%: da 100 € a circa 82 €.
+- Oscillazione ±30%: da 100 € a circa 62 €.
+- Oscillazione ±50%: da 100 € a circa 24 €.
+
+## 5. Cosa fare con questa informazione
+- Quando leggi un "rendimento medio annuo", controlla se è una media semplice o un rendimento annualizzato composto (nei documenti seri trovi la seconda).
+- Guarda anche quanto oscilla: nel KID c'è l'indicatore di rischio da 1 a 7 e ci sono gli scenari, compreso quello sfavorevole.
+- Diversificare serve anche a questo: abbassa le oscillazioni del totale e quindi la distanza tra media e risultato vero.
+- Evitare le grandi perdite conta più che inseguire i grandi guadagni: dopo −50% serve +100%.
+
+## 6. Mettiti alla prova
+- Il tuo investimento ha fatto −20%: quanto deve salire per tornare in pari? ______
+- Il fondo che ti propongono dichiara un "rendimento medio": è semplice o composto? ______
+- Qual è l'indicatore di rischio (1-7) nel KID del tuo prodotto? ______
+
+Esempio ipotetico: rendimenti inventati, senza costi né tasse. Nessun investimento reale sale e scende in modo così regolare. Esempio didattico. Non è consulenza finanziaria.
