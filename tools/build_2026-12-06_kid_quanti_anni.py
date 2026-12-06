@@ -57,9 +57,9 @@ box = ("Ingresso 3%: 300 € una volta\nCorrenti 1,5%: 150 € l'anno\n"
        f"Esci dopo 5 anni → {it(C5/100, 1)}% l'anno")
 s.append(src(slide("Primo effetto: i costi",
     "L'ingresso pesa tutto sul primo anno",
-    "Si paga una volta: più anni resti, più si diluisce. Il KID mostra i costi anche \"in caso di uscita dopo 1 anno\".",
+    "Si paga una volta: più anni resti, più si diluisce. Di norma il KID ha i costi \"in caso di uscita dopo 1 anno\".",
     2, N, box=box),
-    "Esempio ipotetico su 10.000 €, senza rendimenti. Reg. (UE) 2021/2268, Allegato V."))
+    "Esempio ipotetico su 10.000 €, senza rendimenti. Reg. (UE) 2021/2268, Allegato VII."))
 
 # 4 — effetto rischio
 box = (f"Dopo 1 anno → circa {it(P1)} casi su 100\n"
@@ -74,7 +74,7 @@ s.append(src(slide("Secondo effetto: il rischio",
 # 5 — l'avviso nel KID
 s.append(src(slide("Cosa dice la legge",
     "Il numero 1-7 vale per il periodo raccomandato",
-    "Il regolamento prevede un avviso: il rischio può essere significativamente maggiore se non tieni il prodotto fino alla scadenza o per il periodo raccomandato. Accanto all'indicatore c'è il riquadro con gli anni.",
+    "Il regolamento prevede un avviso: il rischio può essere significativamente maggiore se non tieni il prodotto fino alla scadenza o per il periodo raccomandato. Sotto l'indicatore c'è il riquadro con gli anni.",
     4, N, box="Se con un periodo diverso il rischio\nè molto più alto, serve un avviso\nsotto l'indicatore."),
     "Fonte: Reg. (UE) 2017/653, art. 3 par. 2 lett. d) e Allegato III, punto 3."))
 

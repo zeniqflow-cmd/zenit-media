@@ -3,7 +3,7 @@ Il periodo di detenzione raccomandato: dove lo trovi, perché conta, cosa succed
 
 ## 1. Dove lo trovi nel KID
 - Il KID (documento contenente le informazioni chiave) accompagna fondi, ETF e polizze d'investimento proposti ai risparmiatori in Europa.
-- Il periodo di detenzione raccomandato compare due volte: nel riquadro accanto all'indicatore di rischio da 1 a 7 e nella sezione "Per quanto tempo devo detenerlo? Posso ritirare il capitale prematuramente?".
+- Il periodo di detenzione raccomandato compare due volte: nel riquadro sotto l'indicatore di rischio da 1 a 7 e nella sezione "Per quanto tempo devo detenerlo? Posso ritirare il capitale prematuramente?".
 - In quella sezione il Regolamento delegato (UE) 2017/653 (art. 6) chiede: una breve descrizione dei motivi del periodo scelto; come funziona il disinvestimento e quando è possibile; l'impatto di un'uscita anticipata sul rischio o sul rendimento; le eventuali commissioni e penali se esci prima della scadenza.
 
 ## 2. Primo effetto: i costi una tantum
@@ -11,7 +11,7 @@ Esempio ipotetico su 10.000 €, senza rendimenti: commissione d'ingresso 3% (30
 - Esci dopo 1 anno: 450 € di costi, cioè il 4,5% per quell'anno.
 - Esci dopo 3 anni: 750 € in tutto, 250 € l'anno (2,5%).
 - Esci dopo 5 anni: 1.050 € in tutto, 210 € l'anno (2,1%).
-Per questo i KID mostrano i costi anche "in caso di uscita dopo 1 anno" (Reg. delegato (UE) 2021/2268, Allegato V). Se il prodotto ha penali di riscatto nei primi anni, le trovi nella sezione del punto 1.
+Per questo, se il periodo raccomandato supera 1 anno, di norma il KID mostra i costi anche "in caso di uscita dopo 1 anno" (Reg. delegato (UE) 2021/2268, Allegato VII). Se il prodotto ha penali di riscatto nei primi anni, le trovi nella sezione del punto 1.
 
 ## 3. Secondo effetto: il rischio di uscire in perdita
 Fondo di esempio di classe 4: volatilità 15% l'anno, rendimento atteso 5% l'anno, modello statistico semplice (lognormale), senza costi. Probabilità di valere meno di quanto hai messo:
@@ -41,4 +41,4 @@ Sono ipotesi, non previsioni: nella realtà i crolli sono più frequenti di quan
 - Leggi lo scenario di stress: lo reggeresti senza vendere?
 - Il fondo emergenze serve anche a questo: a non dover uscire prima da un investimento pensato per più anni.
 
-Fonti: Regolamento delegato (UE) 2017/653, art. 3 par. 2 lett. d), art. 6, Allegato III punto 3 (EUR-Lex, letto il 6/12/2026); Regolamento delegato (UE) 2021/2268, Allegato V; Teleborsa, 12/03/2020 ore 17:51. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.
+Fonti: Regolamento delegato (UE) 2017/653, art. 3 par. 2 lett. d), art. 6, Allegato III punto 3 (EUR-Lex, letto il 6/12/2026); Regolamento delegato (UE) 2021/2268, Allegati V e VII; Teleborsa, 12/03/2020 ore 17:51. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.
