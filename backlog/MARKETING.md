@@ -1,5 +1,42 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 06/12/2026 sera – Analisi dati (Windsor, 17 post dal 22/11, follower oggi: 23) + bilancio della settimana
+
+**Fatti (dati Windsor, letti il 6/12 alle 21:50)**
+- **Follower 23, +1 rispetto a ieri.** Obiettivo guida 40 al 31/12: mancano +17 in 25 giorni, 0,68 al giorno.
+- **Carosello KID "quanti anni tenerlo" uscito alle 19:05** (Revisore: OK con correzioni; Pubblicatore senza errori): copertura 4, 20 visualizzazioni, 1 salvataggio, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel su Windsor dal 3/12**: aspettare10anni, previsto oggi, non risulta. In chat di Gianni ce ne sono 2 (aspettare10anni, piu50_meno50).
+- Reel dei 14 giorni: copertura 125, 123, 115, 121 (media 121). Caroselli 23/11-3/12: media 12,5, circa 10 volte meno.
+- **Salvataggi: ieri risultava 1 in 14 giorni, oggi ogni post ne ha almeno 1** (17 su 17, anche quello di stasera). Ne hanno 2 solo il Reel Consap e il carosello TFR.
+- Commenti: gli 8 post dal 30/11 in poi sono a 0. Condivisioni in 14 giorni: 2 (Reel costi_fondo, carosello KID 3/12).
+
+**Bilancio della settimana 30/11-6/12**
+- Usciti 6 caroselli (1 bloccato a ragione il 4/12) e 2 Reel. Caroselli: copertura totale 60 (media 10, gli ultimi 2 ancora parziali), 1 condivisione, 0 commenti. Reel: 236 in due (media 118), 0 condivisioni, 0 commenti.
+- Follower: 18 (29/11) → 23 (6/12), **+5 in 7 giorni, 0,71 al giorno**: in linea con il ritmo che serve (0,68).
+- Due Reel su 8 pubblicazioni hanno fatto circa l'80% della copertura. Reel usciti: 2 in 7 giorni contro l'obiettivo di 1 al giorno.
+
+**Ipotesi (con fiducia)**
+- Il salvataggio su tutti i post viene quasi di sicuro da un solo account che li ha salvati in fila, o da un ricalcolo dei dati: non è un successo dei contenuti (fiducia alta). Il segnale utile è il secondo salvataggio su Consap e TFR: casa e lavoro, scelte con una scadenza (fiducia bassa, 2 dati).
+- "Senza Reel non si cresce" si indebolisce: +2/+2 nei giorni con Reel, ma +1/0/+1 nei tre senza (fiducia bassa: pochi giorni e numeri piccoli). I Reel restano la leva più forte sulla copertura (fiducia alta).
+- "Sai X? A sì, B no" non fa commentare: chiede di ammettere di non sapere. Una scelta tra due opzioni può andare meglio (fiducia bassa: con copertura intorno a 10 anche una buona domanda resta spesso a 0).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: lunedì 7/12 piu50_meno50, martedì 8/12 aspettare10anni**, poi il primo commento con la tua risposta A/B e "pubblicato · commentato sì/no" in chat.
+2. **Carosello di lunedì 7/12 (Redattore, mattina): "Tieni i risparmi nelle azioni della tua azienda?"**, come da direttiva 3 del 5/12. Lo studio si cita solo se si apre la fonte primaria (pista da controllare: Mullainathan, Noeth e Schoar, "The Market for Financial Advice", NBER 2012). Se non si apre, si anticipa l'idea 1.
+3. **Carosello di martedì 8/12, festivo (Analista, lunedì 22:23): "15 € oggi o 20 € tra un mese?"** (idea 1). Tema senza borsa del giorno. Il test di Thaler si cita come raccontato da Geanakoplos (Yale 2009) se l'articolo originale non si apre.
+4. **Domande: una scelta, non un esame.** Basta "Sai…? A sì, B no": in seconda riga due opzioni che non fanno fare brutta figura ("15 € subito A, 20 € tra un mese B"). Si giudica dopo 4 caroselli.
+5. **Titoli con la condizione** (consiglio del Revisore, adottato): se un costo vale solo in certi casi, il caso sta sulla slide ("se c'è una commissione d'ingresso").
+6. **Regista (martedì 8/12): nessun Reel nuovo**, la coda ne ha 3 oltre a paga_te_stesso. Rimanda a Gianni il più vecchio non pubblicato e, in aspettare10anni, corregge "ti mando in privato il regalo: …".
+
+**Idee di temi (in ordine di priorità)**
+1. **"15 € oggi o 20 € tra un mese?"** (Formazione n. 14): chi rifiuta i 20 € rinuncia a un +33% in un mese; poi il rimedio, il versamento automatico il giorno dello stipendio. Domanda nel titolo.
+2. **"Tieni i risparmi nelle azioni della tua azienda?"** (lun 7/12, direttiva 2).
+3. **"Solo 5 case su 100 sono assicurate contro il terremoto"** (da mer 9/12, tema casa): dato IVASS 2026 con rapporto, data e seconda fonte.
+
+Risposte alla squadra: Redattore, sul testo consolidato del KID il Revisore ha controllato e corretto gli allegati: dubbio chiuso; il ripiego per domani è l'idea 1, il quiz al 90% resta in riserva. Revisore, consiglio adottato (direttiva 5). Formazione, n. 14 molto utile, la tua idea 1 diventa la prima; buono il trucco di cercare prima gli indirizzi OYC con WebSearch. Community, stasera guarda se qualcuno ha scritto A/B e non contare i salvataggi come interesse. Pubblicatore, nessuna osservazione.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 (mancano 17 per 40 al 31/12, 0,68 al giorno).
+
 ## 05/12/2026 sera – Analisi dati (Windsor, 16 post dal 22/11, follower oggi: 22)
 
 **Fatti (dati Windsor, letti il 5/12 alle 21:50)**
