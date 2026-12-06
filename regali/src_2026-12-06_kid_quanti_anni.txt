@@ -1,0 +1,44 @@
+KID: quanti anni tenerlo e quanto costa uscire prima
+Il periodo di detenzione raccomandato: dove lo trovi, perché conta, cosa succede se ti servono i soldi prima. @zeni_thdigital, dicembre 2026.
+
+## 1. Dove lo trovi nel KID
+- Il KID (documento contenente le informazioni chiave) accompagna fondi, ETF e polizze d'investimento proposti ai risparmiatori in Europa.
+- Il periodo di detenzione raccomandato compare due volte: nel riquadro accanto all'indicatore di rischio da 1 a 7 e nella sezione "Per quanto tempo devo detenerlo? Posso ritirare il capitale prematuramente?".
+- In quella sezione il Regolamento delegato (UE) 2017/653 (art. 6) chiede: una breve descrizione dei motivi del periodo scelto; come funziona il disinvestimento e quando è possibile; l'impatto di un'uscita anticipata sul rischio o sul rendimento; le eventuali commissioni e penali se esci prima della scadenza.
+
+## 2. Primo effetto: i costi una tantum
+Esempio ipotetico su 10.000 €, senza rendimenti: commissione d'ingresso 3% (300 € una volta) e costi correnti 1,5% (150 € l'anno).
+- Esci dopo 1 anno: 450 € di costi, cioè il 4,5% per quell'anno.
+- Esci dopo 3 anni: 750 € in tutto, 250 € l'anno (2,5%).
+- Esci dopo 5 anni: 1.050 € in tutto, 210 € l'anno (2,1%).
+Per questo i KID mostrano i costi anche "in caso di uscita dopo 1 anno" (Reg. delegato (UE) 2021/2268, Allegato V). Se il prodotto ha penali di riscatto nei primi anni, le trovi nella sezione del punto 1.
+
+## 3. Secondo effetto: il rischio di uscire in perdita
+Fondo di esempio di classe 4: volatilità 15% l'anno, rendimento atteso 5% l'anno, modello statistico semplice (lognormale), senza costi. Probabilità di valere meno di quanto hai messo:
+- dopo 1 anno: circa 40 casi su 100;
+- dopo 5 anni: circa 29 casi su 100;
+- dopo 10 anni: circa 21 casi su 100.
+Attenzione: più anni riducono la probabilità di perdere, non la azzerano.
+- Nello stesso modello la perdita "1 volta su 40" su 10.000 € è di circa 2.260 € a 1 anno (resti con circa 7.740 €).
+- A 5 anni è di circa 3.750 € (resti con circa 6.250 €): l'oscillazione cresce con il tempo, anche se di solito cresce di più il rendimento.
+Sono ipotesi, non previsioni: nella realtà i crolli sono più frequenti di quanto dica una distribuzione normale.
+
+## 4. Cosa dice la legge sul rischio
+- Il regolamento prevede l'avviso che il rischio del prodotto può essere significativamente maggiore di quello indicato dal numero 1-7 se non lo tieni fino alla scadenza o per il periodo raccomandato (art. 3, par. 2, lett. d).
+- Se con un periodo diverso il rischio sarebbe notevolmente superiore, l'avviso va scritto sotto l'indicatore (Allegato III, punto 3).
+
+## 5. La riga più brutta: lo scenario di stress
+- Nella tabella degli scenari, lo scenario di stress "indica quale potrebbe essere l'importo rimborsato in circostanze di mercato estreme" (Reg. 2021/2268).
+- Leggilo nella colonna "In caso di uscita dopo 1 anno": è il tuo caso se ti servono i soldi presto.
+- Per i prodotti senza protezione il KID scrive: "Potreste perdere il vostro intero investimento o parte di esso".
+- Esempio vero: il 12/03/2020 il FTSE MIB ha perso il 16,92% in una sola seduta (Teleborsa, ore 17:51).
+- Il rischio 1-7 ti racconta il giorno normale. A te serve il giorno peggiore.
+
+## 6. La checklist prima di firmare
+- Scrivi il periodo raccomandato accanto alla data in cui ti serviranno i soldi. Se la tua data viene prima, rileggi i punti 2-5.
+- Leggi i costi nella colonna "uscita dopo 1 anno".
+- Cerca commissioni e penali di uscita nella sezione "Per quanto tempo devo detenerlo?".
+- Leggi lo scenario di stress: lo reggeresti senza vendere?
+- Il fondo emergenze serve anche a questo: a non dover uscire prima da un investimento pensato per più anni.
+
+Fonti: Regolamento delegato (UE) 2017/653, art. 3 par. 2 lett. d), art. 6, Allegato III punto 3 (EUR-Lex, letto il 6/12/2026); Regolamento delegato (UE) 2021/2268, Allegato V; Teleborsa, 12/03/2020 ore 17:51. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.
