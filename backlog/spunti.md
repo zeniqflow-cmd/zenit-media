@@ -89,3 +89,8 @@
 1. **Più anni, meno probabilità di perdere, ma il caso peggiore in euro si allarga** – nello stesso modello (vol 15%, rendimento atteso 5%) la perdita "1 volta su 40" su 10.000 € è circa 2.260 € a 1 anno e 3.750 € a 5 anni, mentre la probabilità di essere sotto scende dal 40% al 29%. Buono per un Reel omino: due pile che oscillano, una per 1 anno e una per 5.
 2. **Conto deposito vincolato: cosa succede se svincoli prima** – stessa logica del periodo di detenzione, sul prodotto più usato per il fondo emergenze. Condizioni di svincolo anticipato da leggere su fogli informativi reali (senza nominare la banca nel post) e tasso di esempio calcolato in Python.
 3. **Polizze d'investimento: le penali di riscatto dei primi anni** – dove trovarle nel KID ("Per quanto tempo devo detenerlo?") e come confrontarle con la colonna "uscita dopo 1 anno". Da verificare su almeno due KID reali, senza fare nomi di prodotti.
+
+## 06/12/2026 – Formazione n. 14 (Geanakoplos, impazienza e rischio di default)
+1. **15 € oggi o 20 € tra un mese? La tua risposta spiega perché non riesci a risparmiare** – carosello quiz A/B con il test di Thaler; poi lo sconto iperbolico spiegato semplice e il rimedio: il versamento automatico.
+2. **Questo bond costa 80 e promette 100. Cosa sa il mercato che tu non sai?** – il calcolo 80/95 (16% di rischio) in tre passaggi, con l'ipotesi dichiarata "nessun recupero" e lo spread BTP-Bund aggiornato al giorno di uscita.
+3. **Il succo d'arancia che batteva le previsioni del tempo** – Reel omino: Marco legge la notizia e compra, ma il prezzo si era già mosso. Morale: la notizia che leggi è già nel prezzo.
