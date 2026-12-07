@@ -1,0 +1,52 @@
+Il test dell'impazienza e il tuo piano automatico
+Cinque minuti per capire quanto ti pesa aspettare, e un piano che decide al posto tuo. @zeni_thdigital, dicembre 2026.
+
+## 1. Fai il test (rispondi d'istinto)
+- Scelta 1: A) 15 € subito, oppure B) 20 € tra un mese. La tua: ______
+- Scelta 2: C) 15 € tra 12 mesi, oppure D) 20 € tra 13 mesi. La tua: ______
+- Per rinunciare a 15 € oggi, quanto vorresti tra un mese? ______ €
+- E tra un anno? ______ €
+- E tra dieci anni? ______ €
+
+## 2. Leggi il risultato
+- A e poi D: sei impaziente soprattutto sul presente. È lo sconto iperbolico: a farti cambiare idea è la data.
+- B e poi D: sai aspettare in tutti e due i casi.
+- A e poi C: preferisci sempre prima. Sei impaziente, ma coerente.
+- B e poi C: caso meno comune. Chiediti se hai dei soldi in arrivo o una spesa prevista.
+Non è un esame. Se i soldi ti servono adesso, o non ti fidi di chi deve pagarti, A è una scelta sensata.
+
+## 3. Confrontati con lo studio di Thaler (1981)
+Al posto di 15 dollari subito, le risposte mediane furono:
+- 20 dollari tra un mese: un tasso annuo del 345%.
+- 50 dollari tra un anno: 120%.
+- 100 dollari tra dieci anni: 19%.
+Con una pazienza costante il tasso sarebbe sempre lo stesso. Invece più l'attesa è vicina, più pesa.
+
+## 4. Quanto costa avere tutto subito
+1.000 € con una carta revolving al tasso medio del 16,50% l'anno (ottobre-dicembre 2026), senza altre spese:
+- Rata da 30 €: 44 rate, circa 312 € di interessi.
+- Rata da 50 €: 24 rate, circa 163 € di interessi.
+- Rata da 100 €: 11 rate, circa 77 € di interessi.
+La rata piccola sembra leggera proprio perché sposta il costo lontano da oggi. Sul tuo contratto cerca il TAEG: ______ %
+
+## 5. La domanda prima di comprare
+- Se dovessi pagarlo tutto oggi, in contanti, lo comprerei lo stesso?
+- Quanto pago in totale, interessi compresi? ____________ €
+- Se aspetto 30 giorni, lo voglio ancora? Data di controllo: ___ / ___ / ______
+
+## 6. Il tuo piano automatico
+- Passo 1. Debiti cari: carta o prestito da chiudere per primo: ____________ TAEG ______ %
+- Passo 2. Il giorno dello stipendio: il ______ del mese.
+- Passo 3. Versamento automatico: ______ € verso un conto separato.
+- Passo 4. Al prossimo aumento, ______ % va ai risparmi (per esempio la metà).
+- Passo 5. Una sola data all'anno per rivedere il piano: ___ / ___
+
+## 7. Quanto diventa, senza contare interessi
+- 25 € al mese: 300 € in un anno, 1.500 € in 5 anni, 3.000 € in 10 anni.
+- 50 € al mese: 600 € in un anno, 3.000 € in 5 anni, 6.000 € in 10 anni.
+- 100 € al mese: 1.200 € in un anno, 6.000 € in 5 anni, 12.000 € in 10 anni.
+
+## 8. Perché funziona decidere prima
+Nel piano Save More Tomorrow, negli Stati Uniti, i dipendenti si impegnavano oggi a mettere via una parte degli aumenti futuri. Nella prima azienda il 78% di chi ricevette la proposta accettò, e chi aderì passò dal 3,5% al 13,6% di risparmio in 40 mesi. Non è detto che a te vada allo stesso modo.
+
+Fonti: Thaler (1981), riportato da J. Noor (Boston University); Thaler e Benartzi, Journal of Political Economy, 2004; tassi medi antiusura MEF, 1/10-31/12/2026 (tabella BPPB). Numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.

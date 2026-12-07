@@ -1,0 +1,7 @@
+Link delle fonti (per il Revisore), lette il 7/12/2026 con uno strumento che riassume
+- Thaler 1981 (mediane 20/50/100 dollari contro 15 subito; tassi annui 345%, 120%, 19%): https://sites.bu.edu/jnoor/files/2022/04/hyperbolic.pdf · conferma di 20 e 100 dollari e del 19%: https://econweb.ucsd.edu/~v2crawford/BDTIntertemporalSlides12.pdf · 20/50/100 anche in Geanakoplos: https://oyc.yale.edu/economics/econ-251/lecture-15 (Formazione n. 14). Articolo originale non letto. I tassi sono rifatti in Python (capitalizzazione continua: ln(X/15)/anni).
+- Save More Tomorrow (da 3,5% a 13,6% in 40 mesi; 78% di adesioni nella prima azienda): https://econpapers.repec.org/RePEc:ucp:jpolec:v:112:y:2004:i:s1:p:s164-s187 (abstract). Riguarda chi ha aderito: confronto prima e dopo.
+- Credito revolving, tasso medio 16,50% e soglia 24,50%, 1/10-31/12/2026: https://www.bppb.it/wp-content/uploads/2026/10/Tabella-Tassi-Usura-ottobre-dicembre-2026.pdf . Il PDF del decreto sul sito del MEF non si è aperto; la soglia torna con la regola di legge (media x 1,25 + 4 punti, scarto massimo 8).
+- Il confronto A/B e C/D (12 e 13 mesi): illustrazione nostra del concetto di sconto iperbolico, non un dato dello studio.
+- Nessun dato di borsa (direttiva 2 dello Stratega).
+Calcoli: tools/build_2026-12-08_15_oggi.py (assert). Il 16,50% è trattato come tasso effettivo annuo, rata fissa, senza altre spese.
