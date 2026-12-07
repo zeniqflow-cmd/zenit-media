@@ -1,0 +1,47 @@
+Stipendio e risparmi nella stessa azienda? Il test in 5 minuti
+Quanto pesano le azioni del tuo datore di lavoro sui tuoi risparmi, e cosa chiedere prima di tenerle. @zeni_thdigital, dicembre 2026.
+
+## 1. Calcola il tuo numero
+- A. Valore delle azioni della tua azienda: ____________ €
+- B. Totale dei risparmi, azioni comprese (conti, fondi, ETF, BTP): ____________ €
+- Peso dell'azienda = A diviso B, per 100 = ____________ %
+Attenzione ai doppioni: se hai un ETF o un fondo che contiene la tua azienda, una parte è anche lì.
+
+## 2. Leggi il risultato: quanto perdi se l'azione cala
+Perdita sul totale = peso dell'azienda x calo dell'azione. Esempio su 20.000 €, resto invariato:
+- Peso 5% e azione a -70%: perdi 700 € (il 3,5% del totale).
+- Peso 10% e azione a -70%: perdi 1.400 € (il 7%).
+- Peso 30% e azione a -70%: perdi 4.200 € (il 21%).
+- Peso 60% e azione a -70%: perdi 8.400 € (il 42%).
+Non esiste una soglia giusta per tutti. Come riferimento, negli Stati Uniti la legge ERISA limita al 10% le azioni del datore di lavoro nei fondi pensione a prestazione definita (CRS, 2002).
+
+## 3. Aggiungi lo stipendio
+Se l'azienda va male, i due colpi possono arrivare insieme. Con spese di 1.200 € al mese, senza altri redditi:
+- con 11.600 € rimasti (peso 60%) copri circa 9 mesi e mezzo;
+- con 18.600 € rimasti (peso 10%) copri 15 mesi e mezzo.
+I tuoi mesi: risparmi fuori dall'azienda ____________ € diviso spese mensili ____________ € = ______ mesi.
+
+## 4. La regola fiscale italiana, in breve
+- Le azioni offerte alla generalità dei dipendenti o a categorie di dipendenti sono esenti da Irpef fino a 2.065,83 € l'anno.
+- Condizione: non cederle prima di 3 anni da quando le ricevi. Il piano deve rispettare anche gli altri requisiti di legge.
+- Riferimento: art. 51, comma 2, lettera g) del TUIR; dal 1° gennaio 2027 art. 53 del nuovo TUIR.
+- Prima di vendere, chiedi all'ufficio del personale o a un CAF cosa cambia nel tuo caso.
+
+## 5. Sei domande all'ufficio del personale
+- Le azioni sono gratuite, scontate o a prezzo pieno?
+- C'è un periodo in cui non posso venderle? Fino a quando?
+- Cosa succede alle azioni se mi dimetto o vengo licenziato?
+- Se vendo prima di 3 anni, quante tasse pago?
+- Ci sono costi di custodia del conto titoli?
+- Il piano rientra nell'esenzione dei 2.065,83 €?
+
+## 6. Le domande da fare a te stesso
+- Se lavorassi altrove, comprerei queste azioni con i miei soldi?
+- Il mio fondo emergenze è tutto fuori dall'azienda?
+- Le tengo per una ragione, o per affetto e abitudine?
+- Se ho un consulente, gli ho chiesto: "che cosa non va nel mio portafoglio?"
+
+## 7. Perché non basta sperare che te lo dicano
+In uno studio Usa con finti clienti (Boston, 2008), davanti al 30% in azioni del datore di lavoro i consulenti in media non incoraggiavano attivamente la scelta, ma non la scoraggiavano nemmeno. E con Enron, a fine 2000, il 62% del piano pensione 401(k) dei dipendenti era in azioni Enron: da oltre 80 dollari a meno di 70 centesimi in un anno.
+
+Fonti: Mullainathan, Noeth e Schoar, NBER Working Paper 17929 (2012); Congressional Research Service, RS21115 (11/03/2002); Agenzia delle Entrate, risposta n. 194 del 28/10/2026, riportata da FiscoeTasse il 30/10/2026. Esempi ipotetici, numeri ricalcolati in Python. Esempio didattico. Non è consulenza finanziaria.

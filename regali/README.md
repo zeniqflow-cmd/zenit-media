@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 07/12/2026 | Azioni della tua azienda: stipendio e risparmi con lo stesso nome | [Stipendio e risparmi nella stessa azienda? Il test in 5 minuti (PDF)](2026-12-07_azioni_azienda.pdf) |
 | 06/12/2026 | Il KID ti dice quanti anni tenerlo: se esci prima paghi di più | [KID: quanti anni tenerlo e quanto costa uscire prima (PDF)](2026-12-06_kid_quanti_anni.pdf) |
 | 05/12/2026 | Reel: +50% e poi −50%, da 100 € a 75 € anche con media 0% | [Perdite e recuperi: la tabella per tornare in pari (PDF)](2026-12-05_piu50_meno50.pdf) |
 | 05/12/2026 | TFR e primo lavoro: se non scegli entro 60 giorni decide il contratto | [TFR: la scelta dei 60 giorni (PDF)](2026-12-05_tfr_neoassunti.pdf) |

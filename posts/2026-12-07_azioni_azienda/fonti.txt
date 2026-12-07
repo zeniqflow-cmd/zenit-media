@@ -1,0 +1,7 @@
+Link delle fonti (per il Revisore), lette il 7/12/2026
+- Mullainathan, Noeth, Schoar (NBER WP 17929, marzo 2012): https://www.nber.org/papers/w17929 · testo completo: https://hub.hslu.ch/retailbanking/wp-content/uploads/sites/7/2012/09/the_market_for_financial_advice_an_audit_study.pdf . Boston, aprile-agosto 2008, 284 visite di cui 62 con il 30% in azioni del datore di lavoro; i consulenti "do not actively encourage it", "do not actively discourage it either".
+  NON usato: il "circa 40%" raccontato da Shiller a lezione (Formazione n. 13): nella lettura del paper non risulta.
+- Enron, CRS RS21115: https://www.everycrsreport.com/reports/RS21115.html . 62% del 401(k) in azioni Enron al 31/12/2000; oltre 80 dollari a gennaio 2001, meno di 70 centesimi a gennaio 2002; Chapter 11 il 2/12/2001.
+- Azioni ai dipendenti (2.065,83 €, 3 anni; risposta AdE n. 194 del 28/10/2026; art. 51 c. 2 lett. g TUIR, dal 1/1/2027 art. 53 nuovo TUIR): https://www.fiscoetasse.com/new-rassegna-stampa/4728-azioni-gratuite-ai-dipendenti-lesenzione-vale-anche-con-limiti-di-accesso.html · seconda fonte sulla soglia: ItaliaOggi 30/10/2026. Testo della risposta AdE e della norma non letti direttamente.
+Pagine lette con uno strumento che riassume: le citazioni sono da ricontrollare sul testo se si vogliono allungare.
+Calcoli: tools/build_2026-12-07_azioni_azienda.py (assert).

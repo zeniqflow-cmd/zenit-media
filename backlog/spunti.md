@@ -94,3 +94,8 @@
 1. **15 € oggi o 20 € tra un mese? La tua risposta spiega perché non riesci a risparmiare** – carosello quiz A/B con il test di Thaler; poi lo sconto iperbolico spiegato semplice e il rimedio: il versamento automatico.
 2. **Questo bond costa 80 e promette 100. Cosa sa il mercato che tu non sai?** – il calcolo 80/95 (16% di rischio) in tre passaggi, con l'ipotesi dichiarata "nessun recupero" e lo spread BTP-Bund aggiornato al giorno di uscita.
 3. **Il succo d'arancia che batteva le previsioni del tempo** – Reel omino: Marco legge la notizia e compra, ma il prezzo si era già mosso. Morale: la notizia che leggi è già nel prezzo.
+
+## 07/12/2026 – Redattore
+1. **Premio di risultato in azioni o in busta paga?** – confronto in euro tra premio in contanti, welfare e azioni, con le regole 2027 (FiscoeTasse ha un approfondimento su dividendi e plusvalenze). Da verificare su fonte ufficiale: aliquote e nuovo TUIR (D.Lgs. 117/2026, in vigore dal 1° gennaio 2027).
+2. **Hai già un fondo economico e il consulente ti propone di cambiarlo: 3 domande** – lo studio NBER 17929 (2012) dice che i consulenti spingevano fondi attivi più cari anche a chi partiva da un portafoglio diversificato a basso costo. Calcolo in euro della differenza di costo in Python, dichiarandolo studio Usa.
+3. **I doppioni nascosti: lavori in banca e hai un ETF sull'Italia?** – collega il carosello del 4/12 (9 banche nel FTSE MIB) a quello del 7/12: stipendio, mutuo e ETF che dipendono dallo stesso settore. Buono per un Reel omino.
