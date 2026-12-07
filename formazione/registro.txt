@@ -14,3 +14,4 @@ BLOCCATO 2026-11-22
 2026-12-04 | OYC-ECON252-08-L14 | Andrew Redleaf (ospite di Shiller) - Guest Lecture: mercati inefficienti, bias psicologici, rischio e scenario peggiore | 9/10 | https://claude.ai/artifact/CppZxyBpe5fU2aCBPfYkqo
 2026-12-05 | OYC-ECON252-11-L11 | Robert Shiller - Behavioral Finance and the Role of Psychology, ed. 2011 (rimpianto, azzardo, eccesso di fiducia, dissonanza cognitiva, consulenti) | 10/10 | https://claude.ai/artifact/5Rv2UDeU6CEEj2mFRRhMtH
 2026-12-06 | OYC-ECON251-L15 | John Geanakoplos - Uncertainty and the Rational Expectations Hypothesis (sconto iperbolico, prezzi, probabilità di default) | 10/10 | https://claude.ai/artifact/5CNKRqWFVUHjEo2hRfNLYt
+2026-12-07 | MIT-14.13-S20-L08 | Frank Schilbach - Risk Preferences II (avversione alle perdite, franchigie, prospect theory) | 10/10 | https://claude.ai/artifact/HQDKLgH2F5T7AFv3UXPkjF

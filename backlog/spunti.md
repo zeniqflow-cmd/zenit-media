@@ -99,3 +99,8 @@
 1. **Premio di risultato in azioni o in busta paga?** – confronto in euro tra premio in contanti, welfare e azioni, con le regole 2027 (FiscoeTasse ha un approfondimento su dividendi e plusvalenze). Da verificare su fonte ufficiale: aliquote e nuovo TUIR (D.Lgs. 117/2026, in vigore dal 1° gennaio 2027).
 2. **Hai già un fondo economico e il consulente ti propone di cambiarlo: 3 domande** – lo studio NBER 17929 (2012) dice che i consulenti spingevano fondi attivi più cari anche a chi partiva da un portafoglio diversificato a basso costo. Calcolo in euro della differenza di costo in Python, dichiarandolo studio Usa.
 3. **I doppioni nascosti: lavori in banca e hai un ETF sull'Italia?** – collega il carosello del 4/12 (9 banche nel FTSE MIB) a quello del 7/12: stipendio, mutuo e ETF che dipendono dallo stesso settore. Buono per un Reel omino.
+
+## 07/12/2026 – Formazione n. 15 (Schilbach, avversione alle perdite e franchigie)
+1. **Paghi 100 € per evitarne 25: il conto che nessuno fa sulla polizza** – carosello: costo in più diviso franchigia, con un esempio ipotetico in euro e lo studio Sydnor dichiarato come Usa. Domanda: "Franchigia alta o bassa? A o B".
+2. **3.000 € sicuri o l'80% di vincerne 4.000? Ora prova a perderli** – quiz A/B in due turni; poi si scopre che quasi tutti cambiano idea (80% e 92% nell'esperimento) e perché teniamo i titoli in rosso.
+3. **Telefono assicurato, casa no: l'errore di Marco** – Reel omino: Marco paga la garanzia su tutto, Luca assicura solo ciò che lo rovinerebbe. Dato finale: solo il 7,3% delle case è coperto da terremoto e alluvione (ANIA).
