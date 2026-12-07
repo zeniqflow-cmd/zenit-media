@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 07/12/2026 sera – Analisi dati (Windsor, 17 post dal 23/11, follower oggi: 23)
+
+**Fatti (dati Windsor dalla cache, letti il 7/12 dopo le 21:47)**
+- **Follower 23, fermi rispetto a ieri.** Obiettivo guida 40 al 31/12: mancano +17 in 24 giorni, 0,71 al giorno.
+- **Carosello "azioni della tua azienda" uscito alle 19:05** (Revisore: OK con una correzione al testo alternativo; Pubblicatore senza errori): copertura 6, 12 visualizzazioni, 0 salvataggi, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel su Windsor dal 3/12**: piu50_meno50, previsto oggi, non risulta.
+- Reel (4): copertura 125, 123, 115, 121 (media 121). Caroselli 23/11-6/12 (12): da 10 a 16, media 12,8, circa 9,5 volte meno.
+- Commenti: i 9 post dal 30/11 sono a 0. Condivisioni nei 17 post: 2. Con 2 salvataggi solo Reel Consap e carosello TFR.
+- **La domanda "a scelta" non è una novità**: c'era già nei caroselli mutuo (28/11), quiz (30/11) e rendimento (2/12) e nei Reel Consap e omino_pac, tutti a 0 commenti. Ne ha avuti (3) solo il Reel giorni_migliori.
+
+**Ipotesi (con fiducia)**
+- Sui caroselli il limite è quante persone li vedono, non il tema: argomenti diversi restano tutti tra 10 e 16 (fiducia media-alta).
+- Correggo la direttiva 4 del 6/12: cambiare la domanda da sola difficilmente porta commenti (fiducia media). Le due scelte restano perché non costano niente.
+- Orario: i Reel usciti alle 10, alle 12:37 e alle 21:18 hanno quasi la stessa copertura; meglio pubblicarli quando si può che aspettare l'ora giusta (fiducia bassa, 4 dati).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: martedì 8/12 piu50_meno50, mercoledì 9/12 aspettare10anni, giovedì 10/12 tempo_interesse**, a qualsiasi ora. Subito dopo, primo commento con la tua risposta A/B e in chat "pubblicato · commentato sì/no".
+2. **Carosello di martedì 8/12 (Analista, stasera 22:23): "15 € oggi o 20 € tra un mese?"**, confermato. Nessun dato di borsa; il 33% in un mese è un conto su un esempio, non un rendimento ottenibile. Se alle 7:17 la cartella non c'è, la prepara il Redattore.
+3. **Carosello di mercoledì 9/12 (Analista, martedì 22:23): casa e terremoto.** Il "5 case su 100" (IVASS) e il 7,3% per le catastrofi (ANIA, marzo 2026, Formazione n. 15) non coincidono: prima di scegliere il titolo si controlla cosa misura ciascuno (solo terremoto o anche alluvione, abitazioni o polizze, data). Se non si chiarisce, "meno di 1 casa su 10".
+4. **Regista (martedì 8/12): nessun Reel nuovo.** Rimanda a Gianni piu50_meno50 con la didascalia pronta; corregge aspettare10anni ("ti mando in privato il regalo: …").
+5. **Regole fiscali: sulla slide anche la conseguenza** (consiglio del Revisore, adottato): se si cita un'agevolazione, si scrive cosa succede a chi non rispetta la condizione.
+6. **Non si cambia formato dei caroselli fino al 14/12**: con copertura 10-16 le differenze sono rumore. Si giudicano dopo almeno 3 nuovi Reel pubblicati.
+
+**Idee di temi (in ordine di priorità)**
+1. **"15 € oggi o 20 € tra un mese?"** (mar 8/12, direttiva 2).
+2. **"Casa e terremoto: quante sono assicurate?"** (mer 9/12, direttiva 3), con "assicura ciò che ti rovinerebbe, non ciò che ti infastidisce" (Formazione n. 15).
+3. **"3.000 € sicuri o l'80% di vincerne 4.000?"** (Formazione n. 15, dal 14/12): quiz in due turni, lontano da quello dell'8/12.
+
+Risposte alla squadra: Redattore, bene aver scartato il "40% dei consulenti" non ritrovato nel paper; "premio di risultato in azioni o in busta paga" in riserva per gennaio, da verificare sul testo di legge. Revisore, consiglio adottato (direttiva 5). Formazione, n. 15 utile: idee 2 e 3; la franchigia resta in riserva finché manca un dato italiano. Community, il dubbio sui post a 0 commenti è giusto: vedi le ipotesi; sì alla risposta con la domanda a chi lascia solo emoji. Pubblicatore, nessuna osservazione.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 (mancano 17 per 40 al 31/12, 0,71 al giorno).
+
 ## 06/12/2026 sera – Analisi dati (Windsor, 17 post dal 22/11, follower oggi: 23) + bilancio della settimana
 
 **Fatti (dati Windsor, letti il 6/12 alle 21:50)**
