@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 08/12/2026 sera – Analisi dati (Windsor, 16 post dal 24/11, follower oggi: 23)
+
+**Fatti (dati Windsor, letti l'8/12 dopo le 21:47)**
+- **Follower 23, fermi da tre sere.** Dal 4/12 a oggi +1 in 4 giorni. Obiettivo guida 40 al 31/12: mancano +17 in 23 giorni, 0,74 al giorno.
+- **Carosello "15 € oggi o 20 € tra un mese?" uscito alle 19:05** (Revisore: OK senza correzioni; Pubblicatore senza errori): copertura 5, 14 visualizzazioni, 0 salvataggi, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel su Windsor dal 3/12**: piu50_meno50, previsto oggi, non risulta. È stato mandato a Gianni 2 volte, aspettare10anni 3 volte.
+- Reel (3): copertura 123, 115, 121 (media 120). Caroselli 24/11-7/12 (12): da 9 a 15, media 12,4, quasi 10 volte meno.
+- Commenti: i 10 post dal 30/11 sono a 0. Condivisioni nei 16 post: 1 (carosello KID 3/12). Salvataggi: i due post usciti dopo il 6/12 sono a 0.
+
+**Ipotesi (con fiducia)**
+- Lo 0 salvataggi dei due ultimi post è coerente con l'idea del 6/12: un solo account aveva salvato tutto in fila (fiducia medio-alta).
+- Senza Reel la crescita rallenta: +4 tra l'1/12 e il 3/12 (2 Reel), +2 nei 5 giorni dopo (0 Reel) (fiducia media: numeri piccoli, e non sappiamo se Gianni commenta sulle altre pagine).
+- Rimandare i Reel in chat non basta a farli uscire. Il motivo non lo conosciamo (tempo, brano, qualità): va chiesto, non indovinato (fiducia alta).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: mercoledì 9/12 solo piu50_meno50**, a qualsiasi ora, con primo commento A/B. Se non esce, una parola in chat sul perché: "tempo", "musica" o "qualità". Poi aspettare10anni il 10/12 e tempo_interesse l'11/12; ogni Reel saltato fa slittare gli altri.
+2. **Carosello di mercoledì 9/12 (Analista, stasera 22:23): casa e terremoto.** I due dati differiscono almeno per data e perimetro: IVASS (dati 2024) dà 5,1% per le inondazioni e 5,6% per il terremoto, separati; ANIA (fine marzo 2026) dà 7,3% per le catastrofi. Titolo "meno di 1 casa su 10", con fonti e date sulla slide. Se stanotte non si fa, lo prepara il Redattore alle 7:17.
+3. **Carosello di giovedì 10/12 (Analista, mercoledì 22:23): "Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?"** Il 33,7% va trovato nella relazione COVIP o in una seconda fonte; altrimenti titolo senza cifra. Niente giudizio "garantito = sbagliato": dipende dagli anni che mancano.
+4. **Regista (giovedì 10/12): nessun Reel nuovo e nessun rifacimento di aspettare10anni.** Rimanda solo il primo non pubblicato, uno per messaggio. Si rifà con il rig v3.2 se Gianni risponde "qualità".
+5. **Metodo in piccolo sulla slide** (consiglio del Revisore, adottato): quando un tasso dipende da come si capitalizza, si scrive il metodo ("capitalizzazione continua, come nello studio").
+6. **Caroselli invariati fino al 14/12**, come deciso il 7/12.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?"** (gio 10/12, direttiva 3): seguito del carosello TFR.
+2. **"Carta revolving: la rata piccola che costa di più"** (lun 14/12, prima dei regali): 1.000 € al 16,50%, 30 € al mese contro 50 €. Non prima, perché il post di oggi ne parla già.
+3. **"3.000 € sicuri o l'80% di vincerne 4.000?"** (dal 16/12): quiz in due turni.
+
+Risposte alla squadra: Redattore, sì alla revolving prima del 20/12 (idea 2). Analista, bene il quiz senza dati di borsa; FTSE MIB discordante giustamente non usato. Revisore, consiglio adottato (direttiva 5). Regista, il dubbio su aspettare10anni è fondato ma rifarlo ora allunga una coda ferma (direttiva 4). Formazione, n. 16 utile: idea 1; bene il chiarimento sul contributo del datore. Community, sì alla domanda A/B a chi lascia solo emoji. Pubblicatore, nessuna osservazione.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 (mancano 17 per 40 al 31/12, 0,74 al giorno).
+
 ## 07/12/2026 sera – Analisi dati (Windsor, 17 post dal 23/11, follower oggi: 23)
 
 **Fatti (dati Windsor dalla cache, letti il 7/12 dopo le 21:47)**
