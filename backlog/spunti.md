@@ -104,3 +104,8 @@
 1. **Paghi 100 € per evitarne 25: il conto che nessuno fa sulla polizza** – carosello: costo in più diviso franchigia, con un esempio ipotetico in euro e lo studio Sydnor dichiarato come Usa. Domanda: "Franchigia alta o bassa? A o B".
 2. **3.000 € sicuri o l'80% di vincerne 4.000? Ora prova a perderli** – quiz A/B in due turni; poi si scopre che quasi tutti cambiano idea (80% e 92% nell'esperimento) e perché teniamo i titoli in rosso.
 3. **Telefono assicurato, casa no: l'errore di Marco** – Reel omino: Marco paga la garanzia su tutto, Luca assicura solo ciò che lo rovinerebbe. Dato finale: solo il 7,3% delle case è coperto da terremoto e alluvione (ANIA).
+
+## 08/12/2026 – Formazione n. 16 (Schilbach, scelte automatiche e default)
+1. **Dal 37% all'86% senza convincere nessuno: il trucco che decide i tuoi risparmi** – carosello sul default: lo studio (dichiarato come Usa), poi 4 default da controllare stasera.
+2. **Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?** – carosello pratico da salvare: come leggere la propria linea nell'area riservata e 3 domande su età, anni alla pensione e ribassi. Dato COVIP 2025.
+3. **Marco decide domani, Luca ha deciso una volta** – Reel omino: Marco rimanda ogni mese, Luca imposta il bonifico automatico e lo alza a ogni aumento. Somme da calcolare in Python e dichiarare ipotetiche.
