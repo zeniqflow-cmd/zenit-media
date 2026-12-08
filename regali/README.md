@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 09/12/2026 | Terremoto: meno di 1 casa su 10 è assicurata | [La tua casa è coperta? Il controllo in 5 minuti (PDF)](2026-12-09_casa_terremoto.pdf) |
 | 08/12/2026 | 15 € oggi o 20 € tra un mese? Il prezzo dell'impazienza | [Il test dell'impazienza e il tuo piano automatico (PDF)](2026-12-08_15_oggi.pdf) |
 | 07/12/2026 | Azioni della tua azienda: stipendio e risparmi con lo stesso nome | [Stipendio e risparmi nella stessa azienda? Il test in 5 minuti (PDF)](2026-12-07_azioni_azienda.pdf) |
 | 06/12/2026 | Il KID ti dice quanti anni tenerlo: se esci prima paghi di più | [KID: quanti anni tenerlo e quanto costa uscire prima (PDF)](2026-12-06_kid_quanti_anni.pdf) |

@@ -1,0 +1,9 @@
+Link delle fonti (per il Revisore), lette l'8/12/2026 con uno strumento che riassume
+- ANIA al 31/3/2026 (7,3% = 2,6 milioni di unità su 35,3 milioni, terremoto e/o alluvione, compresi i fabbricati interi; incendio 52,1%; 17,5% delle polizze incendio con estensione; premio catastrofi 138 € per polizza, circa 124 € per abitazione, al netto delle imposte): https://brokerchannel.it/abitazioni-assicurate-catastrofi-naturali/ e https://www.facile.it/assicurazioni/news/polizze-casa-sanita-2025-dati-ania.html . Documento ANIA originale non letto.
+- IVASS, Rapporto 2026 (31/8/2026): p. 28, 5,1% inondazione (1.815 mila) e 5,6% terremoto (2.009 mila) su 35.686 mila abitazioni al 31/12/2024; tav. 6 p. 30, 24,4% "quota media della somma assicurata (o potenziale perdita economica) a carico degli assicurati", terremoto, retail, 31 compagnie: https://www.dirittobancario.it/wp-content/uploads/2026/08/Rapporto-IVASS-31-agosto-2026.pdf
+- Perché 7,3% e 5,6% differiscono: data (marzo 2026 contro fine 2024) e perimetro (ANIA conta chi ha almeno uno dei due rischi, IVASS li conta separati). Non si contraddicono.
+- Mutuo, obbligatoria solo incendio e scoppio: https://www.we-wealth.com/news/assicurazione-casa-mutuo-rischi-coperture . Che il terremoto "di solito" sia un'aggiunta si ricava anche dal 17,5% ANIA.
+- Detrazione 19%: guida Agenzia delle Entrate 2025, copia: https://www.dirittobancario.it/wp-content/uploads/2025/06/06-Premi_di_Assicurazione.pdf . Non verificati i limiti 2026 per redditi oltre 75.000 €.
+- Ipotetici: telefono 10 € al mese e 800 €, casa 150.000 €, probabilità 1 su 1.000, danno 100.000 €.
+- Nessun dato di borsa nel post (direttiva 2 dello Stratega).
+Calcoli: tools/build_2026-12-09_casa_terremoto.py (assert).
