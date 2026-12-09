@@ -109,3 +109,8 @@
 1. **Dal 37% all'86% senza convincere nessuno: il trucco che decide i tuoi risparmi** – carosello sul default: lo studio (dichiarato come Usa), poi 4 default da controllare stasera.
 2. **Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?** – carosello pratico da salvare: come leggere la propria linea nell'area riservata e 3 domande su età, anni alla pensione e ribassi. Dato COVIP 2025.
 3. **Marco decide domani, Luca ha deciso una volta** – Reel omino: Marco rimanda ogni mese, Luca imposta il bonifico automatico e lo alza a ogni aumento. Somme da calcolare in Python e dichiarare ipotetiche.
+
+## 09/12/2026 – Formazione n. 17 (Schilbach, attenzione limitata e costi nascosti)
+1. **Il prezzo che non vedi ti costa di più: 142 € l'anno che non noti** – carosello: esperimento dei cartellini (−8,8% di vendite, studio Usa), poi conto in euro 1,42% contro 0,19% su 10.000 € per 20 anni (circa 19.933 € contro 25.543 €, ipotetico, al 5% lordo). Domanda: "Sai quanto paghi in euro, non in %? A sì / B no".
+2. **Stessa notizia, cinque mesi dopo, in prima pagina: il titolo vola** – carosello storia EntreMed (1997-1998) e chiusura con 3 domande prima di comprare dopo un articolo.
+3. **Marco guarda il rendimento, Luca guarda anche il conto dei costi** – Reel omino: costi del fondo e bollo dello 0,20% trasformati in euro; somme da calcolare in Python e dichiarare ipotetiche.

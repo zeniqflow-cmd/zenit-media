@@ -16,3 +16,4 @@ BLOCCATO 2026-11-22
 2026-12-06 | OYC-ECON251-L15 | John Geanakoplos - Uncertainty and the Rational Expectations Hypothesis (sconto iperbolico, prezzi, probabilità di default) | 10/10 | https://claude.ai/artifact/5CNKRqWFVUHjEo2hRfNLYt
 2026-12-07 | MIT-14.13-S20-L08 | Frank Schilbach - Risk Preferences II (avversione alle perdite, franchigie, prospect theory) | 10/10 | https://claude.ai/artifact/HQDKLgH2F5T7AFv3UXPkjF
 2026-12-08 | MIT-14.13-S20-L19 | Frank Schilbach - Defaults, Nudges, and Frames (scelte automatiche, adesione ai piani pensione, default) | 10/10 | https://claude.ai/artifact/HxWELeZFu1CNSbvhte6MD6
+2026-12-09 | MIT-14.13-S20-L14 | Frank Schilbach - Limited Attention (attenzione limitata, imposte nascoste, notizie rilanciate, costi invisibili) | 10/10 | https://claude.ai/artifact/W3SzsUSDojdt8VdZmkW4Wm
