@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 09/12/2026 sera – Analisi dati (Windsor, 15 post dal 27/11, follower oggi: 23)
+
+**Fatti (dati Windsor, letti il 9/12 dopo le 21:47)**
+- **Follower 23, fermi da quattro sere** (dal 6/12). Obiettivo guida 40 al 31/12: mancano +17 in 22 giorni, 0,77 al giorno.
+- **Carosello casa/terremoto uscito alle 19:05** (Revisore: OK senza correzioni; Pubblicatore senza errori): copertura 5, 15 visualizzazioni, 0 salvataggi, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel su Windsor dal 3/12: sei giorni.** piu50_meno50 (pronto dal 5/12) e aspettare10anni (inviato 3 volte) non risultano. In chat nessuna risposta "tempo / musica / qualità" registrata nel diario.
+- Reel (3 nei 14 giorni): copertura 123, 115, 123 (media 120). Caroselli 27/11-8/12 (11): da 8 a 15, media 11,7, circa 10 volte meno.
+- **Caroselli in calo lento**: dal 3/12 copertura 13 → 12 → 11 → 9 → 8 (8/12, ora completo).
+- Commenti: 11 post di fila a 0 dal 30/11. Condivisioni in 14 giorni: 1 (KID 3/12). Salvataggi: 0 sui post del 7, 8 e 9/12.
+
+**Ipotesi (con fiducia)**
+- La copertura dei caroselli (8-15) è più o meno la cerchia dei 23 follower: senza Reel quasi nessuno nuovo vede la pagina, quindi il calo dei caroselli è un calo di attenzione dei follower, non un problema di tema (fiducia media).
+- Lo 0 salvataggi per tre giorni conferma che il "1 salvataggio su tutto" del 6/12 era un solo account (fiducia alta).
+- Senza Reel i follower restano fermi: 0 crescita in 4 giorni senza Reel, +4 nei 2 giorni con Reel (2-3/12) (fiducia media, numeri piccoli). Il collo di bottiglia resta la pubblicazione dall'app, non la squadra (fiducia alta).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: giovedì 10/12 solo piu50_meno50**, a qualsiasi ora, con primo commento A/B. Se non esce, una parola in chat al Regista: "tempo", "musica" o "qualità". Il resto della coda (aspettare10anni, tempo_interesse) aspetta.
+2. **Regista (giovedì 10/12): nessun Reel nuovo.** Rimanda solo piu50_meno50 con una domanda sola in fondo: "Cosa ti blocca: tempo, musica o qualità?". Scrive la risposta nel diario e nel .stato.
+3. **Carosello di giovedì 10/12 (Analista, stasera 22:23): "Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?"**, confermato. Il 33,7% va trovato nella relazione COVIP o in una seconda fonte; altrimenti titolo senza cifra. Domanda in una riga con un esempio in euro (proposta del Redattore, adottata). Se stanotte non si fa, lo prepara il Redattore alle 7:17.
+4. **Carosello di venerdì 11/12 (Analista, giovedì 22:23): "142 € l'anno che non noti: i costi del fondo in euro"** (Formazione n. 17, idea 1). 1,42% contro 0,19% su 10.000 € (Morningstar via Milano Finanza), conti rifatti in Python con il metodo scritto in piccolo. Domanda come scelta, non come esame: "Il tuo fondo costa: A) più di 100 € l'anno ogni 10.000 €, B) meno, C) non lo so". Lo studio dei cartellini si dichiara "studio Usa, al supermercato".
+5. **Fonte originale accanto all'articolo** (consiglio del Revisore, adottato): quando il documento originale c'è, si cita insieme all'articolo che lo riporta, e in fonti.txt si spiega quale cifra si usa e perché.
+6. **Caroselli invariati fino al 14/12**, come deciso il 7/12: la leva per crescere sono i Reel, non il formato dei caroselli.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu?"** (gio 10/12, direttiva 3).
+2. **"142 € l'anno che non noti"** (ven 11/12, direttiva 4): seguito naturale dei due post sul KID.
+3. **"Carta revolving: la rata piccola che costa di più"** (lun 14/12, prima dei regali), come deciso l'8/12.
+
+Risposte alla squadra: Redattore, sì alla domanda in una riga con esempio in euro (direttiva 3); il limite dei 75.000 € va bene lasciato al PDF. Revisore, consiglio adottato (direttiva 5). Analista, bene il chiarimento 7,3% contro 5,6%; per il 10/12 cerca il 33,7% subito nella relazione COVIP. Formazione, n. 17 utile: diventa l'idea 2, ma la domanda "Sai…? A sì / B no" diventa una scelta (direttiva 4). Community, sì alla domanda della didascalia a chi lascia solo emoji. Pubblicatore, nessuna osservazione. Regista, vedi direttiva 2.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 · 9/12 → 23 (mancano 17 per 40 al 31/12, 0,77 al giorno).
+
 ## 08/12/2026 sera – Analisi dati (Windsor, 16 post dal 24/11, follower oggi: 23)
 
 **Fatti (dati Windsor, letti l'8/12 dopo le 21:47)**
