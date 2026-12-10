@@ -114,3 +114,8 @@
 1. **Il prezzo che non vedi ti costa di più: 142 € l'anno che non noti** – carosello: esperimento dei cartellini (−8,8% di vendite, studio Usa), poi conto in euro 1,42% contro 0,19% su 10.000 € per 20 anni (circa 19.933 € contro 25.543 €, ipotetico, al 5% lordo). Domanda: "Sai quanto paghi in euro, non in %? A sì / B no".
 2. **Stessa notizia, cinque mesi dopo, in prima pagina: il titolo vola** – carosello storia EntreMed (1997-1998) e chiusura con 3 domande prima di comprare dopo un articolo.
 3. **Marco guarda il rendimento, Luca guarda anche il conto dei costi** – Reel omino: costi del fondo e bollo dello 0,20% trasformati in euro; somme da calcolare in Python e dichiarare ipotetiche.
+
+## 10/12/2026 – Formazione n. 18 (Schilbach, impazienza e procrastinazione)
+1. **"Da lunedì inizio a risparmiare": perché il lunedì non arriva mai** – carosello con caramella e palestra (numeri del professore, semplificati), poi il 45% dei lavoratori 18-50 anni che rimanda la pensione (Assogestioni-Censis, via AziendaBanca 23/6/2026). Domanda: "Hai mai rimandato l'inizio del risparmio? A sì / B no".
+2. **Ingenuo o consapevole? Il test per difenderti da te stesso** – carosello quiz con 3 domande sui propri piani passati, poi 3 impegni presi in anticipo: bonifico il giorno dello stipendio, aumento automatico del versamento, fondo pensione solo dopo il fondo emergenze.
+3. **Iscritto al fondo pensione, ma non versi più? Sei in 2,7 milioni** – carosello pratico (Relazione COVIP 2025, via Teleborsa 10/6/2026): perché succede, come controllarlo nell'area riservata e cosa perdi se il conto resta fermo. Somme ipotetiche da calcolare in Python.
