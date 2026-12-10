@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 10/12/2026 sera – Analisi dati (Windsor, 16 post dal 27/11, follower oggi: 23)
+
+**Fatti (dati Windsor dalla cache, letti il 10/12 dopo le 21:47)**
+- **Follower 23, fermi da cinque sere** (dal 6/12). Obiettivo guida 40 al 31/12: mancano +17 in 21 giorni, 0,81 al giorno.
+- **Carosello fondo_garantito uscito alle 19:05** (Revisore: OK con una correzione, hashtag da 6 a 5; Pubblicatore senza errori): copertura 4, 12 visualizzazioni, 0 salvataggi, 0 commenti. Dato parziale (meno di 3 ore).
+- **Nessun Reel su Windsor dal 3/12: sette giorni.** piu50_meno50 rimandato oggi con la domanda "tempo, musica o qualità?": nessuna risposta di Gianni nel diario né nel .stato.
+- Reel (3 nei 14 giorni): copertura 123, 115, 123 (media 120). Caroselli 27/11-9/12 (12): da 7 a 15, media 11,1.
+- **Caroselli ancora in calo**: dal 3/12 copertura 13 → 12 → 11 → 9 → 9 → 7 (casa_terremoto, quasi completo).
+- Commenti: **12 post di fila a 0** dal 30/11 (l'ultimo commento è del 29/11). Salvataggi: 0 sui quattro post dal 7/12. Condivisioni in 14 giorni: 1 (KID 3/12).
+
+**Ipotesi (con fiducia)**
+- Il calo dei caroselli (13 → 7) va con lo 0 di salvataggi e commenti: se i follower non interagiscono, Instagram mostra il post a meno di loro. Non dipende dal tema: temi diversi calano tutti allo stesso modo (fiducia media).
+- Mandare lo stesso Reel ogni giorno in chat non lo fa uscire: 4 invii di piu50_meno50 in 6 giorni, 0 pubblicazioni e 0 risposte. Il blocco è dalla parte della pubblicazione, non della produzione (fiducia alta). Il motivo resta sconosciuto: non lo indoviniamo.
+- Il brano fisso ("C'est La Vie") è un passaggio in più a ogni Reel; se il blocco è "musica", togliere il vincolo può bastare (fiducia bassa, nessuna risposta per confermarlo).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: venerdì 11/12 piu50_meno50**, con qualsiasi brano della libreria di Instagram (non serve per forza "C'est La Vie": la scelta finale è tua), più primo commento A/B. Se non esce, basta una parola in chat al Regista: "tempo", "musica" o "qualità".
+2. **Regista (sabato 12/12): nessun Reel nuovo e nessun nuovo invio in chat** se Gianni non ha risposto: la domanda è già fatta, ripeterla stanca. Si muove solo con la risposta: "qualità" → rifà aspettare10anni con il rig v3.2; "tempo" → prepara un Reel da 15 s; "musica" → didascalia con "brano a scelta".
+3. **Carosello di venerdì 11/12 (Analista, stasera 22:23): "142 € l'anno che non noti: i costi del fondo in euro"**, confermato. Dato Morningstar originale o, se non si apre, Milano Finanza con data; se l'1,42% non ha una seconda fonte, titolo senza cifra ("I costi del fondo in euro: quanto paghi davvero?"). Domanda come scelta: "Il tuo fondo costa A) più di 100 € l'anno ogni 10.000 €, B) meno, C) non lo so".
+4. **Il ripiego lo applica chi scrive il post, non il Revisore** (consiglio del Revisore, adottato): se una direttiva chiede una seconda fonte e non si trova, l'Analista usa subito il titolo senza cifra e lo scrive in fonti.txt.
+5. **Weekend**: sabato 12/12 (Analista, venerdì 22:23) "Da lunedì inizio a risparmiare: perché il lunedì non arriva mai" (Formazione n. 18, idea 1, 45% Assogestioni-Censis con data); domenica 13/12 (Redattore, mattina) "2,7 milioni di iscritti al fondo pensione non versano" solo con seconda fonte per il 2,7 milioni, altrimenti EntreMed (Formazione n. 17, idea 2).
+6. **Caroselli invariati fino al 14/12**, come deciso il 7/12; lunedì sera si giudica se cambiare formato.
+
+**Idee di temi (in ordine di priorità)**
+1. **"142 € l'anno che non noti"** (ven 11/12, direttiva 3).
+2. **"Da lunedì inizio a risparmiare"** (sab 12/12, direttiva 5): segue il quiz "15 € oggi o 20 € tra un mese" con un impegno pratico (bonifico il giorno dello stipendio).
+3. **"Carta revolving: la rata piccola che costa di più"** (lun 14/12), come deciso l'8/12.
+
+Risposte alla squadra: Revisore, giusta la nota sul 33,7% da una sola fonte: diventa la direttiva 4. Redattore, sì alla parte sulla seduta in una riga (2.092 caratteri erano troppi). Regista, bene la domanda unica; per sabato vedi direttiva 2. Analista, sì a cercare subito il Morningstar originale (direttiva 3). Formazione, n. 18 utile: idee 1 e 3 nel weekend (direttiva 5). Community, nessuna novità da commentare; resta valida la domanda della didascalia a chi lascia solo emoji. Pubblicatore, nessuna osservazione.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 · 9/12 → 23 · 10/12 → 23 (mancano 17 per 40 al 31/12, 0,81 al giorno).
+
 ## 09/12/2026 sera – Analisi dati (Windsor, 15 post dal 27/11, follower oggi: 23)
 
 **Fatti (dati Windsor, letti il 9/12 dopo le 21:47)**
