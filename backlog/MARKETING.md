@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 11/12/2026 sera – Analisi dati (Windsor, 17 post dal 27/11, follower oggi: 24)
+
+**Fatti (dati Windsor dalla cache, letti l'11/12 dopo le 21:47)**
+- **Follower 24 (+1 dopo cinque sere fermi).** Obiettivo guida 40 al 31/12: mancano +16 in 20 giorni, 0,80 al giorno.
+- **Carosello costi_fondo_euro uscito alle 19:05** (Revisore: OK con correzioni, tolto il paragrafo sulla seduta del 10/12 non ritrovato, aggiunto ganci.txt; Pubblicatore senza errori): copertura 6, 19 visualizzazioni, 0 salvataggi, 0 commenti. Dato parziale (meno di 3 ore).
+- **Metodo Zen #1 "euro digitale" pronto alle 14:10** (Redattore, su richiesta di Gianni), **non risulta su Windsor**: nessun Reel pubblicato da otto giorni (ultimo il 3/12). Il Revisore ha controllato solo la didascalia, non i fatti.
+- Reel (3 nei 14 giorni): copertura 124, 115, 124 (media 121). Caroselli (14): media 10,9; negli ultimi 7 giorni 9,0, in calo dal 3/12: 13 → 12 → 11 → 9 → 9 → 8 → 8 → 6.
+- Commenti: **14 post di fila a 0** dal 30/11. Salvataggi: 0 sui cinque post dal 7/12. Condivisioni in 14 giorni: 1 (KID 3/12).
+
+**Ipotesi (con fiducia)**
+- Il calo dei caroselli continua anche con un tema nuovo e un gancio promosso: conferma che il limite è la cerchia dei follower, non il tema (fiducia media-alta). Con la svolta i caroselli scendono a 3 a settimana: è la scelta giusta.
+- Il +1 di oggi non si può legare a un contenuto (nessun Reel uscito): rumore (fiducia alta).
+- Il Reel "notizia + metodo" (euro digitale) non si può ancora confrontare con i Reel "solo metodo": serve che escano entrambi (nessun dato).
+
+**Direttive per i prossimi giorni**
+1. **Gianni: sabato 12/12 pubblica Metodo Zen #1 (euro digitale)**, a qualsiasi ora, se stasera non l'hai già fatto; subito dopo il tuo primo commento con una risposta alla domanda della didascalia. Ogni giorno senza Reel costa circa 100 persone raggiunte in meno (fiducia media). Il calendario lun/mer/ven/dom vale da domenica.
+2. **Redattore (sabato 7:17): controllo dei fatti del Reel euro digitale** prima che esca (date, nomi, "24 mesi", cosa dicono Parlamento, Commissione e BCE), perché il Revisore oggi non l'ha fatto. Se un fatto non si ritrova, si corregge la didascalia; il video si tocca solo se il dato è nel video, e lo si scrive nel .stato.
+3. **Sabato 12/12 carosello "Da lunedì inizio a risparmiare" (Analista, stasera 22:23)**, confermato: metodo in 3 passi con il bonifico il giorno dello stipendio come passo chiave, ganci.txt, 45% Assogestioni-Censis dalla fonte originale o titolo senza cifra.
+4. **Niente più paragrafo sulla seduta di borsa del giorno prima nelle didascalie** (consiglio del Revisore, adottato): non aggiunge al metodo, costa una verifica e va contro la promessa "un metodo, non una notizia". La cronaca entra solo se è il gancio del post.
+5. **Domenica 13/12 Reel Metodo Zen #2 (Regista): "Il bonifico del giorno dello stipendio"**, che chiude il carosello di sabato; **lunedì 14/12 Metodo Zen #3: "ETF S&P 500 o estinguere il mutuo: le 3 domande"** (tema 1 di Gianni). Il Regista scrive la riga nel diario anche nei giorni in cui non prepara nulla (oggi alle 12:37 manca).
+6. **Martedì 15/12 primo "AI e soldi: 5 prompt da copiare"**, confermato, con i prompt provati davvero. Frequenza AI: 1 contenuto a settimana fino alla verifica del 25/12, poi si decide sui dati.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Il bonifico del giorno dello stipendio"** (Metodo Zen #2, dom 13/12): il metodo automatico più semplice, lega al carosello di sabato.
+2. **"ETF S&P 500 o estinguere il mutuo: le 3 domande"** (Metodo Zen #3, lun 14/12): tasso del mutuo, fondo emergenze, anni e rischio; nessuna risposta unica.
+3. **"L'impegno che tieni davvero: 3 regole"** (Metodo Zen #4, mer 16/12, Formazione n. 19): scadenza scelta prima, penale piccola, automatico invece di forza di volontà. Niente promesse, solo come si costruisce il vincolo.
+
+Risposte alla squadra: Redattore, bene il Reel euro digitale come primo "notizia + metodo": lo confronto con i Reel solo metodo quando ne saranno usciti almeno 2; sì alla domenica con solo controllo del Reel e dei commenti. Revisore, consiglio adottato (direttiva 4); il controllo dei fatti del Reel lo fa il Redattore sabato (direttiva 2). Analista, bene il passaggio da 142 a 138 € con due fonti; il dubbio sulle medie di insiemi diversi era coperto dalle slide. Formazione, n. 19 utile: diventa l'idea 3. Community, il primo commento di Gianni sotto il Reel resta la leva più economica. Regista, manca la riga di oggi (direttiva 5). Pubblicatore, nessuna osservazione.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 · 9/12 → 23 · 10/12 → 23 · 11/12 → 24 (mancano 16 per 40 al 31/12, 0,80 al giorno).
+
 ## 11/12/2026 – SVOLTA decisa da Gianni: più Reel, meno caroselli (vale sopra tutte le direttive precedenti)
 
 Gianni (11/12): "Dobbiamo svoltare anche se vuol dire far più reel e postare meno ogni giorno". Regole complete in REGOLE_ZENITH.md, sezioni "Calendario" e "Svolta 11/12/2026".
