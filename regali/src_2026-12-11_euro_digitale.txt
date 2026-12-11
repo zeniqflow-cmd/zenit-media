@@ -1,0 +1,35 @@
+Euro digitale: la guida in 3 domande, con rischi e anti-truffa
+Cosa prevede l'accordo Ue del 10 dicembre 2026, cosa resta incerto e come non farsi fregare. @zeni_thdigital, dicembre 2026.
+
+## 1. Cos'è?
+- È moneta emessa dalla banca centrale (Eurosistema), come le banconote, ma in forma digitale: la tieni in un portafoglio sul telefono o su una carta.
+- Non è una criptovaluta: vale sempre 1 euro.
+- Non è un investimento e non è un conto deposito: serve a pagare.
+- Funzionerà online e offline: offline si paga da dispositivo a dispositivo, in modo simile al contante.
+
+## 2. Cosa resta (secondo l'accordo)
+- Il contante: un regolamento separato obbliga gli Stati dell'area euro a garantirne l'accesso e i negozi non potranno rifiutarlo (niente cartelli "no cash").
+- Servizi di base gratis: aprire il portafoglio, gestire i fondi, almeno uno strumento di pagamento.
+- Pagamenti tra privati: gratis.
+- Per i negozi: niente commissioni sui pagamenti fino a 10 €; sui pagamenti offline niente commissioni per almeno i primi due anni. Sugli altri, commissioni con un tetto.
+
+## 3. Chi te lo chiede oggi? Nessuno
+- Oggi l'euro digitale non esiste ancora: l'accordo del 10/12/2026 è politico, Parlamento e Consiglio devono ancora approvarlo formalmente.
+- Poi la BCE deve decidere l'emissione; da lì servono almeno 24 mesi di preparazione. Nel 2027 è previsto un pilota con transazioni reali tra i dipendenti della BCE e delle banche centrali nazionali.
+- Quindi SMS, email, chiamate o siti che ti chiedono di "attivare", "registrare" o "convertire" i tuoi soldi in euro digitale sono truffe.
+- Regola pratica: non toccare link, non dare codici, chiama la tua banca dal numero sul sito ufficiale.
+
+## 4. I punti critici
+- Tetto al saldo: lo fissa la BCE entro un limite deciso dal Consiglio, rivedibile ogni due anni. La cifra non è ancora decisa: le stime di stampa (3.000 €) non sono ufficiali.
+- Privacy: la BCE non può collegare i pagamenti alla tua identità. Offline i dati restano tra chi paga e chi incassa; online banche e intermediari li vedono per gli obblighi di legge (antiriciclaggio).
+- Banche: meno depositi vuol dire meno raccolta; per questo c'è il tetto. La BCE stima per le banche investimenti tra 4 e 5,8 miliardi di euro in quattro anni.
+- Negozi: un POS contactless non garantisce da solo di accettare l'euro digitale; gli standard per l'offline sono ancora in definizione.
+- Utilità: dipenderà da quanti negozi lo accetteranno e da quanto sarà semplice da usare.
+
+## 5. Le tue domande da tenere pronte
+- Mi serve davvero, se pago già con carta e app?
+- Quanto voglio tenerci, sapendo che serve a pagare e non a far crescere i risparmi?
+- Quale app o banca userò, e quali dati vedrà?
+- Se qualcuno mi chiede di attivarlo, l'ho verificato sul sito della BCE o della Banca d'Italia?
+
+Fonti: Parlamento europeo, comunicato stampa 10/12/2026; Commissione europea IP/26/2481; Eunews 10/12/2026; PagamentiDigitali, R. Garavaglia, 10/12/2026; BCE, intervista a P. Cipollone, 24/10/2026. Situazione all'11/12/2026: le regole possono cambiare con il testo finale. Esempio didattico. Non è consulenza finanziaria.

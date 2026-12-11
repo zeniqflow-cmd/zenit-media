@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 11/12/2026 | Reel Metodo Zen #1: Euro digitale, cosa cambia per te in 3 domande | [Euro digitale: la guida in 3 domande, con rischi e anti-truffa (PDF)](2026-12-11_euro_digitale.pdf) |
 | 11/12/2026 | 138 € l'anno che non noti: i costi del fondo in euro | [Quanto ti costa il tuo fondo in euro: il calcolo in 5 minuti (PDF)](2026-12-11_costi_fondo_euro.pdf) |
 | 10/12/2026 | Fondo pensione: 1 iscritto su 3 è nel garantito. L'hai scelto tu? | [Fondo pensione: la tua linea è giusta? Il controllo in 10 minuti (PDF)](2026-12-10_fondo_garantito.pdf) |
 | 09/12/2026 | Terremoto: meno di 1 casa su 10 è assicurata | [La tua casa è coperta? Il controllo in 5 minuti (PDF)](2026-12-09_casa_terremoto.pdf) |
