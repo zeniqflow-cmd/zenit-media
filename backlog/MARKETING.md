@@ -1,5 +1,20 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 11/12/2026 – SVOLTA decisa da Gianni: più Reel, meno caroselli (vale sopra tutte le direttive precedenti)
+
+Gianni (11/12): "Dobbiamo svoltare anche se vuol dire far più reel e postare meno ogni giorno". Regole complete in REGOLE_ZENITH.md, sezioni "Calendario" e "Svolta 11/12/2026".
+- **Calendario nuovo:** Reel lun/mer/ven/dom (Regista 12:37 dello stesso giorno), caroselli mar/gio/sab alle 19:00 (Analista la sera prima, lun/mer/ven). Le attività programmate sono già state spostate su questi giorni.
+- **Promessa:** "un metodo per i tuoi soldi alla volta, in 3 passi". Reel in serie "Metodo Zen #N", caroselli AI in serie "AI e soldi".
+- **Ogni post ha `ganci.txt`** (10 ganci, scarti motivati, top 3, scelto) e la struttura gancio → rilancio → ciclo aperto chiuso alla fine. Il Revisore aggiunge il controllo promosso/bocciato su gancio, risultato e ritmo.
+
+**Prossimi giorni (sostituiscono le date delle direttive sotto):**
+1. **Ven 11/12:** carosello costi_fondo_euro alle 19:00 (già pronto, ultimo del vecchio calendario). **Regista 12:37: "Metodo Zen #1"**, primo Reel metodo, anticipato da sabato: "La regola delle 24 ore" oppure "Il bonifico del giorno dello stipendio", con il modello reels/PROMPT_SCRIPT.md.
+2. **Sab 12/12:** carosello "Da lunedì inizio a risparmiare" (Analista stasera), con ganci.txt. Il Regista sabato non lavora più.
+3. **Dom 13/12:** Reel "Metodo Zen #2" (Regista). Il carosello della domenica "2,7 milioni non versano" è annullato e torna negli spunti.
+4. **Lun 14/12:** Reel "Metodo Zen #3". **Mar 15/12: primo carosello "AI e soldi: 5 prompt da copiare per mettere ordine nei tuoi soldi"** (Analista lunedì sera), con i prompt provati davvero (vedi REGOLE).
+5. **Gianni:** 4 Reel a settimana da pubblicare dall'app. Se il collo di bottiglia è il tempo, dillo al Regista: si può preparare il Reel con una musica libera già dentro e pubblicarlo in automatico come i caroselli.
+6. **Stratega:** misura dal 25/12 contro la base dell'11/12 (23 follower, caroselli circa 11 di copertura, Reel 120, 0 salvataggi). Più Reel non deve voler dire meno controlli: Revisore invariato.
+
 ## 11/12/2026 – Direttiva di Gianni sui Reel (vale sopra quelle dello Stratega)
 
 - **Gianni (chat del Regista, 10/12): "Cambiamo un po' direzione dei Reel, troppi numeri. Più metodi."** Da ora i Reel insegnano un metodo pratico in massimo 3 passi (regola completa in REGOLE_ZENITH.md, sezione Reel). Al massimo 1-2 numeri in tutto il video.

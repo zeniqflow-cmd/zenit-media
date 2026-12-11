@@ -1,9 +1,40 @@
 # Regole operative ZenithDigital (lette da tutte le attività automatiche)
 
 ## Squadra
-- Redattore (7:17, unica notifica del mattino), Regista (12:37 mar/gio/sab, Reel), Revisore (18:31, può bloccare il post), Pubblicatore (19:00), Formazione (19:43), Stratega + recap (21:47, unica notifica della sera), Analista (22:23 lun-ven, post del giorno dopo), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
+- Redattore (7:17, unica notifica del mattino), Regista (12:37 lun/mer/ven/dom, Reel), Revisore (18:31, può bloccare il post), Pubblicatore (19:00), Formazione (19:43), Stratega + recap (21:47, unica notifica della sera), Analista (22:23 lun/mer/ven, carosello del giorno dopo), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
 - Notifiche a Gianni SOLO da Redattore, Regista e Stratega+recap. Tutti gli altri scrivono esiti e problemi nel diario: il recap serale li riporta.
 - PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
+
+## Calendario (Gianni, 11/12/2026: "più Reel, postare meno ogni giorno")
+- **Reel: lunedì, mercoledì, venerdì, domenica** (4 a settimana). Il Regista lo prepara alle 12:37 dello stesso giorno, Gianni lo pubblica dall'app.
+- **Caroselli: martedì, giovedì, sabato** (3 a settimana), alle 19:00. L'Analista li prepara la sera prima (lun/mer/ven).
+- Nei giorni Reel non esce nessun carosello: il Redattore non ne crea uno di riserva. Il carosello di venerdì 11/12 resta (era già pronto).
+- Almeno uno dei 7 contenuti della settimana è sull'AI per la finanza personale (pilastro fisso).
+
+## Svolta 11/12/2026: promessa, ganci, struttura (approvata da Gianni)
+**Promessa del brand (una riga, vale per ogni post):** "Budget Zen: un metodo per i tuoi soldi alla volta, in 3 passi, spiegato semplice." Chi ci vede nel feed deve sapere cosa riceve: un metodo da usare, non una notizia. Angolo principale: padronanza ("dopo questo post sai fare X"); la tensione ("l'errore che ti costa") solo come gancio. Nome, colori e omino non cambiano.
+- Serie riconoscibili: i Reel si chiamano "Metodo Zen #N" (numero progressivo, scritto piccolo in alto nel primo fotogramma e nella prima riga della didascalia); i caroselli AI si chiamano "AI e soldi".
+
+**Laboratorio dei ganci (Analista, Regista, Redattore se crea un post): file `ganci.txt` nella cartella del post o accanto al Reel (`reels/<data>_<slug>_ganci.txt`).**
+1. Scrivi 10 ganci con meccanismi diversi, ognuno etichettato: errore comune, domanda diretta, contrasto prima/dopo, mito da smontare, sfida ("scommetto che…"), storia in una riga, numero sorprendente, "se fai X, fermati", promessa di metodo ("in 3 passi…"), curiosità ("quasi nessuno sa che…").
+2. Scarta (con il motivo) quelli che svelano già la risposta, quelli che promettono guadagni e quelli con un dato non verificato.
+3. Scegli i 3 migliori e poi 1, con una riga sul perché. Il gancio scelto: massimo 8 parole sulla copertina, si capisce in 1 secondo sul telefono.
+4. Copertina: un solo punto focale (l'omino o una parola-chiave grande), contrasto forte (crema o oro su blu notte), niente tabelle o grafici nella slide 1.
+
+**Struttura che tiene l'attenzione**
+- Reel (25-30 s): 0-3 s gancio + promessa ("In 30 secondi impari…"); un ciclo aperto subito ("il passo 3 è quello che quasi tutti saltano") che si chiude solo al passo 3; un rilancio a metà (13-16 s: cambio scena, domanda o "ma attenzione…"); cambio di inquadratura o cartello almeno ogni 2 s; finale: risultato con emozione + "Prossimo Metodo Zen: <tema>" (solo se è davvero il prossimo in MARKETING.md, altrimenti "Segui per il prossimo metodo") + "Commenta ZEN".
+- Carosello: slide 1 gancio, slide 2 rilancio (perché ti riguarda + cosa saprai fare alla fine), un ciclo aperto chiuso nella penultima slide, al massimo circa 30 parole per slide, ultima slide con la CTA solita.
+- Modello di testo per i Reel: `reels/PROMPT_SCRIPT.md`.
+
+**Controllo promosso/bocciato (Revisore, oltre ai controlli sui fatti)**
+- Gancio: si capisce in 1 s? Non svela la risposta? Nessuna promessa di guadagno? C'è `ganci.txt`?
+- Risultato: la promessa della slide 1 / dei primi 3 s è mantenuta entro la fine?
+- Ritmo: Reel con un cambio almeno ogni 2 s; slide con al massimo circa 30 parole.
+- Bocciato su gancio o ritmo = errore piccolo: il Revisore corregge (copertina/didascalia) e annota; non blocca il post per questo.
+
+**Formato "prompt da copiare" (pilastro AI):** carosello con 5 prompt pronti per mettere ordine nei soldi con un assistente AI (budget del mese, leggere un KID, confrontare i costi di un fondo, preparare le domande per il consulente, capire il piano del mutuo). Ogni prompt va provato davvero prima di pubblicarlo (l'output di prova finisce in fonti.txt); nessun prompt chiede di scegliere titoli o fondi; avvertenza "non inserire dati personali sensibili (IBAN, codice fiscale)". Regalo: PDF con tutti i prompt.
+
+**Misura (Stratega):** base all'11/12: 23 follower, caroselli circa 11 di copertura media, Reel 120, 0 salvataggi dal 7/12. Verifica il 25/12: salvataggi, copertura dei non follower, follower. Se dopo 2 settimane non migliora nulla, si cambia leva, non si torna indietro.
 
 ## Pubblico e tono
 - Investitori e risparmiatori italiani, soprattutto giovani.
