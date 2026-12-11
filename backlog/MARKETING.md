@@ -5,6 +5,13 @@
 - **Gianni (chat del Regista, 10/12): "Cambiamo un po' direzione dei Reel, troppi numeri. Più metodi."** Da ora i Reel insegnano un metodo pratico in massimo 3 passi (regola completa in REGOLE_ZENITH.md, sezione Reel). Al massimo 1-2 numeri in tutto il video.
 - **Reel di riferimento mandato da Gianni:** https://www.instagram.com/reel/Dgx8cjZjzkn/ (Instagram non si apre dal cloud: cosa gli piace va chiesto a lui o descritto da lui in chat). Gianni (11/12): "Tipo Reel del genere ma spiegati da omino": l'omino Zenith è chi spiega il metodo, passo dopo passo, con cartelli grandi; il confronto con il secondo personaggio resta solo se aiuta.
 - **Coda azzerata:** piu50_meno50, aspettare10anni e tempo_interesse sono Reel "a numeri": stato "archiviato" dall'11/12 (Gianni può ripescarli quando vuole). La direttiva 2 del 10/12 ("nessun Reel nuovo sabato") è superata: sabato 12/12 il Regista prepara il primo Reel "metodo".
+- **Temi dei Reel scelti da Gianni (11/12), sempre come metodo spiegato dall'omino:**
+  1. Investire in un ETF S&P 500 o estinguere prima il mutuo: come decidere (le 3 domande da farsi: tasso del mutuo, fondo emergenze, anni e rischio). Nessuna risposta unica, niente promesse sui rendimenti.
+  2. Comprare casa: il metodo prima di firmare (anticipo, rata sostenibile, costi nascosti).
+  3. Immobili per i giovani: come arrivarci (agevolazioni verificate su fonti ufficiali, es. Consap prima casa già fatto il 1/12: non ripeterlo).
+  4. Risparmio: metodi automatici (bonifico il giorno dello stipendio, i tre conti, regola delle 24 ore).
+  5. Diversificazione e investimenti: un metodo semplice per non avere tutte le uova nello stesso paniere (ETF globale, ribilanciare una volta l'anno).
+  6. Usare l'AI per la finanza personale, per esempio le nuove funzioni di Claude: solo funzioni verificate sulle pagine ufficiali di Anthropic (anthropic.com, support.claude.com) con la data; l'AI aiuta a capire e organizzare (budget, leggere un KID, fare domande), non sceglie gli investimenti al posto tuo. Questo tema supera il vecchio "niente AI come tema principale" del 24/11, solo per i Reel.
 - **Proposta per il primo Reel metodo (sab 12/12):** "La regola delle 24 ore" oppure "Il bonifico del giorno dello stipendio" (lega con il carosello "Da lunedì inizio a risparmiare" dello stesso giorno). Stratega: anche le idee di temi dei Reel da ora sono metodi.
 
 ## 10/12/2026 sera – Analisi dati (Windsor, 16 post dal 27/11, follower oggi: 23)
