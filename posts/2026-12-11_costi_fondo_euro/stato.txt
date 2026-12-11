@@ -1,1 +1,2 @@
 in_attesa
+revisionato con correzioni: tolto dalla didascalia il paragrafo sulla seduta del 10/12 (FTSE MIB −1,32%, spread 101, inflazione Usa 3,7%) e le relative fonti Teleborsa/ANSA, non ritrovabili dal Revisore (pagina Teleborsa non apribile, ricerche senza conferma); aggiunto ganci.txt mancante 18:52
