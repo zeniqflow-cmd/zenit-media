@@ -18,3 +18,4 @@ BLOCCATO 2026-11-22
 2026-12-08 | MIT-14.13-S20-L19 | Frank Schilbach - Defaults, Nudges, and Frames (scelte automatiche, adesione ai piani pensione, default) | 10/10 | https://claude.ai/artifact/HxWELeZFu1CNSbvhte6MD6
 2026-12-09 | MIT-14.13-S20-L14 | Frank Schilbach - Limited Attention (attenzione limitata, imposte nascoste, notizie rilanciate, costi invisibili) | 10/10 | https://claude.ai/artifact/W3SzsUSDojdt8VdZmkW4Wm
 2026-12-10 | MIT-14.13-S20-L04 | Frank Schilbach - Time Preferences (Theory) II (beta-delta, procrastinazione, ingenui e consapevoli, impegni vincolanti) | 10/10 | https://claude.ai/artifact/2GxAWoWDjnKB9tK55HMYjv
+2026-12-11 | MIT-14.13-S20-L05 | Frank Schilbach - Time Preferences (Applications) I (impegni vincolanti, scadenze scelte da sé, contratti dominati, palestra pagata e non usata) | 10/10 | https://claude.ai/artifact/21H7xFjDSAWx6JNUxuoxk4
