@@ -6,7 +6,8 @@
 - PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
 
 ## Pubblico e tono
-- Investitori e risparmiatori italiani, soprattutto giovani. Concetti di alta finanza spiegati in modo semplice: forti ma chiari. Mai consigli "da bambini".
+- Investitori e risparmiatori italiani, soprattutto giovani.
+- **Pilastro fisso (Gianni, 11/12/2026): l'AI per ottimizzare e automatizzare la finanza personale**, in Reel e caroselli, almeno una volta a settimana. Solo strumenti e funzioni verificati su fonti ufficiali; l'AI aiuta a capire e organizzare, non sceglie investimenti né promette guadagni. Concetti di alta finanza spiegati in modo semplice: forti ma chiari. Mai consigli "da bambini".
 - Numeri sempre ricalcolati in Python; scenari ipotetici dichiarati come tali. Mai promesse di guadagno ("da 10k a 100k" solo come esempio matematico con ipotesi e rischi esplicitati).
 
 ## Ogni post (carosello o Reel)
