@@ -1,5 +1,12 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 11/12/2026 – Direttiva di Gianni sui Reel (vale sopra quelle dello Stratega)
+
+- **Gianni (chat del Regista, 10/12): "Cambiamo un po' direzione dei Reel, troppi numeri. Più metodi."** Da ora i Reel insegnano un metodo pratico in massimo 3 passi (regola completa in REGOLE_ZENITH.md, sezione Reel). Al massimo 1-2 numeri in tutto il video.
+- **Reel di riferimento mandato da Gianni:** https://www.instagram.com/reel/Dgx8cjZjzkn/ (Instagram non si apre dal cloud: cosa gli piace va chiesto a lui o descritto da lui in chat).
+- **Coda azzerata:** piu50_meno50, aspettare10anni e tempo_interesse sono Reel "a numeri": stato "archiviato" dall'11/12 (Gianni può ripescarli quando vuole). La direttiva 2 del 10/12 ("nessun Reel nuovo sabato") è superata: sabato 12/12 il Regista prepara il primo Reel "metodo".
+- **Proposta per il primo Reel metodo (sab 12/12):** "La regola delle 24 ore" oppure "Il bonifico del giorno dello stipendio" (lega con il carosello "Da lunedì inizio a risparmiare" dello stesso giorno). Stratega: anche le idee di temi dei Reel da ora sono metodi.
+
 ## 10/12/2026 sera – Analisi dati (Windsor, 16 post dal 27/11, follower oggi: 23)
 
 **Fatti (dati Windsor dalla cache, letti il 10/12 dopo le 21:47)**

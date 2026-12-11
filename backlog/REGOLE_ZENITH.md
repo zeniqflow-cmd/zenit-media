@@ -18,7 +18,8 @@
 
 ## Reel (formato omino)
 - Stile Zenith: blu notte #1F2A44, crema #F5F1E8, oro #C9A44C, font Inter. Modello: reels/src/reel_costi_fondo_beat.py.
-- Due personaggi, stessa situazione, una sola differenza; emozioni visibili (testa bassa + nuvola / salto con braccia alzate); contatori in movimento; sottotitoli integrati; 25-30 s; 1080x1920 con traccia audio muta.
+- **Direzione di Gianni (10/12/2026): "troppi numeri, più metodi".** Ogni Reel insegna UN metodo pratico in massimo 3 passi con un nome facile da ricordare (es. regola delle 24 ore, i tre conti, PAC il giorno dello stipendio, ribilanciare una volta l'anno). Sullo schermo vanno i passi, non i calcoli: al massimo 1-2 numeri in tutto il video, niente tabelle né percentuali a raffica.
+- Due personaggi, stessa situazione, una sola differenza (uno usa il metodo, l'altro no); emozioni visibili (testa bassa + nuvola / salto con braccia alzate); sottotitoli integrati; 25-30 s; 1080x1920 con traccia audio muta.
 - Brano scelto: "C'est La Vie" (Jennah Bell), aggiunto da Gianni dall'app. Griglia ritmica: vedi backlog/MARKETING.md (se manca, usa giri regolari da 1,7 s finché non viene misurata).
 - Il brano lo aggiunge Gianni dall'app: il Reel NON si pubblica in automatico, si manda a Gianni con notifica.
 
