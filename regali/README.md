@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 12/12/2026 | Reel Metodo Zen #2: Scegli, Programma, Dimentica (il bonifico del giorno dello stipendio) | [Scegli, Programma, Dimentica: la checklist del risparmio automatico (PDF)](2026-12-12_bonifico_stipendio.pdf) |
 | 12/12/2026 | "Da lunedì inizio a risparmiare": il metodo in 3 passi | [Il risparmio che parte da solo: impostalo in 10 minuti (PDF)](2026-12-12_da_lunedi.pdf) |
 | 11/12/2026 | Reel Metodo Zen #1: Euro digitale, cosa cambia per te in 3 domande | [Euro digitale: la guida in 3 domande, con rischi e anti-truffa (PDF)](2026-12-11_euro_digitale.pdf) |
 | 11/12/2026 | 138 € l'anno che non noti: i costi del fondo in euro | [Quanto ti costa il tuo fondo in euro: il calcolo in 5 minuti (PDF)](2026-12-11_costi_fondo_euro.pdf) |
