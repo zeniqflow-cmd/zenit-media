@@ -1,0 +1,179 @@
+{
+ "voice": "im_nicola",
+ "speed": 1.1,
+ "scenes": [
+  0.0,
+  5.249,
+  10.07,
+  15.903,
+  21.465,
+  29.398,
+  31.896,
+  34.879,
+  37.879
+ ],
+ "subs": [
+  [
+   0.0,
+   2.466,
+   "Risparmi quello che avanza a fine mese?"
+  ],
+  [
+   2.466,
+   5.249,
+   "3 passi. Il terzo quasi tutti lo saltano."
+  ],
+  [
+   5.249,
+   7.733,
+   "Passo 1: scegli una cifra che non ti pesa."
+  ],
+  [
+   7.733,
+   10.07,
+   "Piccola va benissimo. Conta partire."
+  ],
+  [
+   10.07,
+   12.868,
+   "Passo 2: programma un bonifico automatico."
+  ],
+  [
+   12.868,
+   15.903,
+   "Il giorno dopo lo stipendio, su un conto a parte."
+  ],
+  [
+   15.903,
+   18.772,
+   "Ma attenzione: se quei soldi li vedi ogni giorno…"
+  ],
+  [
+   18.772,
+   21.465,
+   "…prima o poi trovi un motivo per spenderli."
+  ],
+  [
+   21.465,
+   24.23,
+   "Passo 3, quello che tutti saltano: dimenticalo."
+  ],
+  [
+   24.23,
+   26.979,
+   "Niente carta, fuori dalla schermata dell'app."
+  ],
+  [
+   26.979,
+   29.398,
+   "Lo riapri solo per alzare la cifra."
+  ],
+  [
+   29.398,
+   31.896,
+   "Scegli, programma, dimentica. Salvalo."
+  ],
+  [
+   31.896,
+   34.879,
+   "Lei ha già risparmiato. Lui aspetta che avanzi."
+  ],
+  [
+   34.879,
+   37.879,
+   "Tu come risparmi? Scrivi A o B."
+  ]
+ ],
+ "b1": [
+  2.466,
+  2.484,
+  2.799,
+  2.869,
+  2.766,
+  1.249,
+  1.492,
+  1.5
+ ],
+ "b2": [
+  3.937,
+  3.615,
+  4.375,
+  4.172,
+  5.514,
+  1.873,
+  2.237,
+  2.25
+ ],
+ "phonemes": [
+  [
+   "Risparmi quello che avanza a fine mese?",
+   "rispˈarmi kwˈello ke avˈantsa a fˈine mˈɛze?",
+   2.31
+  ],
+  [
+   "3 passi. Il terzo quasi tutti lo saltano.",
+   "trˈe pˈassi. il tˈɛrtso, kwˈazi tˈutːi lo sˈaltano.",
+   2.5
+  ],
+  [
+   "Passo 1: scegli una cifra che non ti pesa.",
+   "pˈasso ˈuno: ʃˈeʎi una tʃˈifra ke non ti pˈeza.",
+   2.32
+  ],
+  [
+   "Piccola va benissimo. Conta partire.",
+   "pˈikːola vˈa benˈissimo. kˈonta partˈire.",
+   2.06
+  ],
+  [
+   "Passo 2: programma un bonifico automatico.",
+   "pˈasso dˈue: proɡrˈamma un bonˈifiko awtomˈatiko.",
+   2.64
+  ],
+  [
+   "Il giorno dopo lo stipendio, su un conto a parte.",
+   "il dʒˈorno dˈopo lo stipˈendio, su un kˈonto a pˈarte.",
+   2.75
+  ],
+  [
+   "Ma attenzione: se quei soldi li vedi ogni giorno…",
+   "ma attentsjˈone: se kwˈei sˈɔldi li vˈedi ˈoɲɲi dʒˈorno",
+   2.71
+  ],
+  [
+   "…prima o poi trovi un motivo per spenderli.",
+   "prˈima ɔ pˈɔj trˈɔvi un motˈivo per spˈɛnderli.",
+   2.41
+  ],
+  [
+   "Passo 3, quello che tutti saltano: dimenticalo.",
+   "pˈasso trˈe, kwˈello ke tˈutːi sˈaltano: dimˈentikalo.",
+   2.61
+  ],
+  [
+   "Niente carta, fuori dalla schermata dell'app.",
+   "njˈɛnte kˈarta, fwˈɔri dalla skermˈata dellˈapː.",
+   2.59
+  ],
+  [
+   "Lo riapri solo per alzare la cifra.",
+   "lo riˈapri sˈolo per altsˈare la tʃˈifra.",
+   2.14
+  ],
+  [
+   "Scegli, programma, dimentica. Salvalo.",
+   "ʃˈeʎi, proɡrˈamma, dimˈentika. sˈalvalo.",
+   2.22
+  ],
+  [
+   "Lei ha già risparmiato. Lui aspetta che avanzi.",
+   "lˈɛj ˈa dʒˈa risparmjˈato. lˈuj aspˈɛtːa ke avˈantsi.",
+   2.7
+  ],
+  [
+   "Tu come risparmi? Scrivi A o B.",
+   "e tˈu, kˈome rispˈarmi? skrˈivi ˈaː, opːˈure bˈi.",
+   2.33
+  ]
+ ]
+}

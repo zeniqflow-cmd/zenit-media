@@ -12,15 +12,20 @@ from omino_rig import (Character, SARA, MARCO, NAVY, CREMA, GOLD, GOLD_D, SAGE, 
                        dotted_background, rain_cloud, sparkles, _paint, _ease_out, _smooth, _clamp, impact)
 
 W, H, FPS = 1080, 1920, 30
-BEAT = float(os.environ.get("BEAT", "1.7"))         # 1.7 = griglia regolare; BEAT=2.0 per la versione con voce
+BEAT = 1.7                                         # griglia regolare (versione muta)
 NB = [2, 2, 2, 2, 3, 2, 2, 2]                      # battute per scena
 SC = [0.0]
 for n in NB: SC.append(SC[-1] + n * BEAT)
-DUR = SC[-1]                                       # 17 battute = 28,9 s (34 s con BEAT=2.0)
+B1 = [BEAT] * 8; B2 = [2 * BEAT] * 8               # inizio del 2o e 3o sottotitolo dentro la scena
+VOCE = os.environ.get("VOCE")                      # timeline.json di voce_reel.py: i tempi li decide la voce
+if VOCE:
+    import json
+    _v = json.load(open(VOCE)); SC = _v["scenes"]; B1 = _v["b1"]; B2 = _v["b2"]
+DUR = SC[-1]                                       # muta: 17 battute = 28,9 s
 RED, RED_D = (184, 104, 90), (140, 76, 66)
 GREY = (150, 160, 180)
 PANEL = (24, 33, 54)
-assert abs(DUR - 17 * BEAT) < 1e-9
+assert VOCE or abs(DUR - 28.9) < 1e-9
 
 FONT = "/usr/share/fonts/opentype/inter/"
 _tf = {}
@@ -84,20 +89,20 @@ MX, SX = 290, 760
 omino_rig.JUMP_HEIGHT = 70
 
 marco = Character(MARCO, facing=1, timeline=[
-    (0, "count_coins"), (BEAT, "sad"),
-    (SC[1], "think", 0), (SC[1] + BEAT, "pleased"),
-    (SC[2], "think", 0), (SC[2] + BEAT, "pleased"),
-    (SC[3], "idle", 0), (SC[3] + 0.3, "surprised"), (SC[3] + BEAT, "think"),
-    (SC[4], "think", 0), (SC[4] + BEAT, "pleased"), (SC[4] + 2 * BEAT, "surprised"),
+    (0, "count_coins"), (B1[0], "sad"),
+    (SC[1], "think", 0), (SC[1] + B1[1], "pleased"),
+    (SC[2], "think", 0), (SC[2] + B1[2], "pleased"),
+    (SC[3], "idle", 0), (SC[3] + 0.3, "surprised"), (SC[3] + B1[3], "think"),
+    (SC[4], "think", 0), (SC[4] + B1[4], "pleased"), (SC[4] + B2[4], "surprised"),
     (SC[5], "pleased", 0),
     (SC[6], "idle", 0), (SC[6] + 0.3, "sad"),
     (SC[7], "think", 0)])
 sara = Character(SARA, facing=-1, timeline=[
-    (0, "idle"), (BEAT, "explain"),
-    (SC[1], "point_up", 0), (SC[1] + BEAT, "explain"),
-    (SC[2], "idle", 0), (SC[2] + 0.2, "press_button"), (SC[2] + BEAT, "explain"),
-    (SC[3], "explain", 0), (SC[3] + BEAT, "point"),
-    (SC[4], "point_up", 0), (SC[4] + BEAT, "explain"), (SC[4] + 2 * BEAT, "pleased"),
+    (0, "idle"), (B1[0], "explain"),
+    (SC[1], "point_up", 0), (SC[1] + B1[1], "explain"),
+    (SC[2], "idle", 0), (SC[2] + 0.2, "press_button"), (SC[2] + B1[2], "explain"),
+    (SC[3], "explain", 0), (SC[3] + B1[3], "point"),
+    (SC[4], "point_up", 0), (SC[4] + B1[4], "explain"), (SC[4] + B2[4], "pleased"),
     (SC[5], "point_up", 0),
     (SC[6], "idle", 0), (SC[6] + 0.3, "happy_jump"), (SC[6] + 0.3 + 1.2, "happy"),
     (SC[7], "explain", 0)])
@@ -116,13 +121,14 @@ SUBS = [(SC[0], SC[0] + BEAT, "Risparmi quello che avanza a fine mese?"),
         (SC[5], SC[6], "Scegli, programma, dimentica. Salvalo."),
         (SC[6], SC[7], "Lei ha già risparmiato. Lui aspetta che avanzi."),
         (SC[7], SC[8], "Tu come risparmi? Scrivi A o B.")]
+if VOCE: SUBS = [tuple(x) for x in _v["subs"]]
 for a, b, s in SUBS: assert b - a >= 1.5, s
 # testo letto dalla voce (tools: reels/src/voce_reel.py), quando diverso dal sottotitolo
 SPOKEN = {"3 passi. Il terzo quasi tutti lo saltano.": "Tre passi. Il terzo, quasi tutti lo saltano.",
           "Passo 1: scegli una cifra che non ti pesa.": "Passo uno: scegli una cifra che non ti pesa.",
           "Passo 2: programma un bonifico automatico.": "Passo due: programma un bonifico automatico.",
           "Passo 3, quello che tutti saltano: dimenticalo.": "Passo tre, quello che tutti saltano: dimenticalo.",
-          "Tu come risparmi? Scrivi A o B.": "E tu, come risparmi? Scrivi A, o B."}
+          "Tu come risparmi? Scrivi A o B.": "E tu, come risparmi? Scrivi A, oppure B."}
 
 
 def wrap(s, f, maxw=980):
@@ -246,16 +252,16 @@ def frame(cv, t, bg):
         a = _ease_out(_clamp(tl / 0.4)) * (1 + impact(tl - 0.4, 0.06, rise=0.06, decay=7, freq=12))
         text(cv, "Risparmi quello", W / 2, 320, max(1, 96 * a), CREMA)
         text(cv, "che avanza?", W / 2, 425, max(1, 96 * a), GOLD)
-        if tl > BEAT: tag(cv, W / 2, 570, "3 PASSI IN 30 SECONDI", True, GOLD, 34 * pop(tl - BEAT, 0.3))
+        if tl > B1[sc]: tag(cv, W / 2, 570, ("IL METODO IN 3 PASSI" if VOCE else "3 PASSI IN 30 SECONDI"), True, GOLD, 34 * pop(tl - B1[sc], 0.3))
         figs(cv, t)
-        if tl > BEAT: cloud_over(cv, marco, MX, t, BEAT + 0.3)
+        if tl > B1[sc]: cloud_over(cv, marco, MX, t, B1[sc] + 0.3)
     elif sc == 1:                                  # passo 1: scegli
         step_head(cv, 1, "SCEGLI", "una cifra piccola", tl)
         if tl > 0.5:
             for i, (dx, r) in enumerate([(-200, 70), (0, 54), (180, 38)]):
                 if tl > 0.5 + 0.15 * i: coin(cv, W / 2 + dx, 560, r * pop(tl - 0.5 - 0.15 * i, 0.3))
-        if tl > BEAT:                              # la piccola e' quella giusta
-            a = pop(tl - BEAT, 0.3)
+        if tl > B1[sc]:                              # la piccola e' quella giusta
+            a = pop(tl - B1[sc], 0.3)
             rrect(cv, W / 2 + 180, 560, 108 * a, 108 * a, 54 * a, CREMA, stroke=6)
             check(cv, W / 2 + 180 + 70, 500, 34 * a, GOLD)
             text(cv, "che non ti pesa", W / 2, 670, 36 * a, CREMA, "Inter-SemiBold.otf")
@@ -274,11 +280,11 @@ def frame(cv, t, bg):
     elif sc == 4:                                  # passo 3: dimentica -> chiude il ciclo
         step_head(cv, 3, "DIMENTICA", "il conto dei risparmi", tl, " · QUELLO CHE TUTTI SALTANO")
         safe_box(cv, W / 2, 560, tl)
-        if BEAT <= tl < 2 * BEAT:
+        if B1[sc] <= tl < B2[sc]:
             tag(cv, 190, 580, "SENZA CARTA", False, size=30)
-            if tl > BEAT + 0.3: tag(cv, 885, 580, "FUORI DALL'APP", False, size=30)
-        elif tl >= 2 * BEAT:
-            tag(cv, W / 2, 695, "LO RIAPRI SOLO PER ALZARE LA CIFRA", True, GOLD, int(30 * pop(tl - 2 * BEAT, 0.3)) + 1)
+            if tl > B1[sc] + 0.3: tag(cv, 885, 580, "FUORI DALL'APP", False, size=30)
+        elif tl >= B2[sc]:
+            tag(cv, W / 2, 695, "LO RIAPRI SOLO PER ALZARE LA CIFRA", True, GOLD, int(30 * pop(tl - B2[sc], 0.3)) + 1)
         figs(cv, t)
     elif sc == 5:                                  # riepilogo del metodo
         spaced(cv, "IL METODO IN 3 PASSI", W / 2, 215, 30, SAGE, 0.3)
