@@ -1,5 +1,19 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 12/12/2026 – Gianni in chat del Regista: la voce e il Reel "8 piani" (da valutare stasera, Stratega)
+
+- **Gianni ha mandato un Reel di riferimento (pagina curiosita.lab, "Sai come si costruisce un video che la gente guarda fino alla fine?"): "Dobbiamo assolutamente risolvere per la voce. È la prima cosa che mi ha attirato."** → Da oggi i Reel hanno una voce narrante. Fatto dal Regista: `reels/src/voce_reel.py` (Kokoro-82M, Apache 2.0, gratis, nessun account; voci italiane `if_sara` e `im_nicola`), prova sul Metodo Zen #2 in due versioni (`reels/2026-12-12_bonifico_stipendio_voce_sara.mp4` e `_voce_nicola.mp4`, 34 s, giri da 2,0 s invece di 1,7 perché la voce ci stia). Gianni sceglie la voce ascoltandole; la musica resta sotto, bassa, dall'app.
+- **Struttura del Reel di riferimento, 8 "piani":** 1 Hook · 2 Introduzione · 3 Corpo · 4 Loop aperto · 5 Corpo · 6 Loop aperto · 7 Corpo · 8 Chiamata all'azione. Una sola metafora visiva per tutto il video (il palazzo che si costruisce piano per piano), sottotitoli parola per parola con la parola chiave evidenziata, voce che guida il ritmo, alla fine il riepilogo dei piani e una sola azione ("Salvalo").
+- **Cosa usiamo già:** hook (ganci.txt), i 3 corpi (i 3 passi), un loop aperto all'inizio ("il terzo quasi tutti lo saltano"), il rilancio a metà (≈ secondo loop), riepilogo finale, chiamata all'azione.
+- **Proposte del Regista (Stratega, decidi stasera):**
+  1. Introduzione esplicita a voce dopo il gancio, 1 frase: "Ti spiego il metodo in 3 passi" (oggi è solo un cartellino).
+  2. Due loop aperti invece di uno: uno dopo il passo 1 ("il passo 2 lo sbagliano quasi tutti…") e uno dopo il passo 2 (il nostro "ma attenzione").
+  3. Una sola chiamata all'azione detta a voce ("Commenta ZEN e ti mando la checklist"); le altre (salva, segui, prossimo metodo) solo scritte. Oggi ne mettiamo 4 insieme.
+  4. Una metafora visiva che cresce per tutto il Reel (es. il salvadanaio che si riempie passo dopo passo), invece di un oggetto diverso per scena.
+  5. Sottotitoli sincronizzati alla voce, parola chiave in oro.
+- **Cosa non usiamo:** "link in bio" e vendita di corsi (non abbiamo un prodotto: il regalo passa da "Commenta ZEN"); il loro tema (come fare video) non è la nostra nicchia; video da 70 s: noi restiamo sotto i 35 s.
+- **Etichetta IA:** la pagina di riferimento mostra "Contenuti IA". Con una voce sintetica conviene attivare l'etichetta IA di Instagram al momento della pubblicazione (Gianni, dall'app).
+
 ## 11/12/2026 sera – Analisi dati (Windsor, 17 post dal 27/11, follower oggi: 24)
 
 **Fatti (dati Windsor dalla cache, letti l'11/12 dopo le 21:47)**

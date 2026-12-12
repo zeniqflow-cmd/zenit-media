@@ -15,3 +15,8 @@ Note
 - La voce è sintetica e non imita una persona reale.
 - Hash SHA-256 dei file usati: `kokoro-v1.0.onnx` 7d5df8ec…3636a6c5, `voices-v1.0.bin` bca610b8…29f1fbf7d.
 - Rigenerare: `python reels/src/voce_kokoro.py <cartella_modello> <out>` poi `python reels/src/reel_aspettare10anni.py <out> reels/2026-11-22_aspettare10anni.mp4` (prima `reels/src/zenone_varianti.py reels/zenone.svg <out>`).
+
+## Aggiornamento 12/12/2026 (Regista)
+- Voce aggiunta: **`if_sara`** (italiano, femminile), nello stesso pacchetto `voices-v1.0.bin` di Kokoro-82M v1.0: Apache 2.0, uso commerciale sì.
+- Nuovo strumento `reels/src/voce_reel.py`: legge i sottotitoli dello script del Reel e mette ogni frase al suo posto (accelera con atempo se serve). Modello scaricato dalla release GitHub thewh1teagle/kokoro-onnx, `model-files-v1.0` (i file non stanno nel repo: 350 MB).
+- La voce è sintetica: su Instagram conviene attivare l'etichetta IA.

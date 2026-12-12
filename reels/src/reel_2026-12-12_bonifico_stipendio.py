@@ -12,15 +12,15 @@ from omino_rig import (Character, SARA, MARCO, NAVY, CREMA, GOLD, GOLD_D, SAGE, 
                        dotted_background, rain_cloud, sparkles, _paint, _ease_out, _smooth, _clamp, impact)
 
 W, H, FPS = 1080, 1920, 30
-BEAT = 1.7                                         # griglia regolare: C'est La Vie non ancora misurata
+BEAT = float(os.environ.get("BEAT", "1.7"))         # 1.7 = griglia regolare; BEAT=2.0 per la versione con voce
 NB = [2, 2, 2, 2, 3, 2, 2, 2]                      # battute per scena
 SC = [0.0]
 for n in NB: SC.append(SC[-1] + n * BEAT)
-DUR = SC[-1]                                       # 17 battute = 28,9 s
+DUR = SC[-1]                                       # 17 battute = 28,9 s (34 s con BEAT=2.0)
 RED, RED_D = (184, 104, 90), (140, 76, 66)
 GREY = (150, 160, 180)
 PANEL = (24, 33, 54)
-assert abs(DUR - 28.9) < 1e-9
+assert abs(DUR - 17 * BEAT) < 1e-9
 
 FONT = "/usr/share/fonts/opentype/inter/"
 _tf = {}
@@ -117,6 +117,12 @@ SUBS = [(SC[0], SC[0] + BEAT, "Risparmi quello che avanza a fine mese?"),
         (SC[6], SC[7], "Lei ha già risparmiato. Lui aspetta che avanzi."),
         (SC[7], SC[8], "Tu come risparmi? Scrivi A o B.")]
 for a, b, s in SUBS: assert b - a >= 1.5, s
+# testo letto dalla voce (tools: reels/src/voce_reel.py), quando diverso dal sottotitolo
+SPOKEN = {"3 passi. Il terzo quasi tutti lo saltano.": "Tre passi. Il terzo, quasi tutti lo saltano.",
+          "Passo 1: scegli una cifra che non ti pesa.": "Passo uno: scegli una cifra che non ti pesa.",
+          "Passo 2: programma un bonifico automatico.": "Passo due: programma un bonifico automatico.",
+          "Passo 3, quello che tutti saltano: dimenticalo.": "Passo tre, quello che tutti saltano: dimenticalo.",
+          "Tu come risparmi? Scrivi A o B.": "E tu, come risparmi? Scrivi A, o B."}
 
 
 def wrap(s, f, maxw=980):
