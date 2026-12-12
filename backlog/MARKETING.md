@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 12/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24)
+
+**Fatti (dati Windsor letti il 12/12 dopo le 21:47, cache vuota)**
+- **Follower 24, fermi** (come ieri). Obiettivo guida 40 al 31/12: mancano +16 in 19 giorni, 0,84 al giorno.
+- **Metodo Zen #1 "euro digitale" pubblicato da Gianni alle 12:47** (direttiva 1 fatta, primo Reel dopo 9 giorni): dopo circa 9 ore copertura 45, 59 visualizzazioni, **1 condivisione**, 0 salvataggi, 0 commenti. I Reel precedenti hanno chiuso a 124, 115, 124 (dato finale, non a 9 ore: il confronto non è alla pari).
+- **Carosello da_lunedi uscito alle 19:06** (Revisore: OK senza correzioni; Pubblicatore senza errori): copertura 6, 16 visualizzazioni, 0 salvataggi, 0 commenti dopo circa 3 ore. Ieri costi_fondo_euro era a 6 alla stessa ora e ha chiuso a 8.
+- Caroselli 7 giorni: 9, 9, 8, 8, 8, 6 (parziale). I caroselli migliori dei 14 giorni sono un quiz (grafico vero o finto, 15) e i post "pratici sul proprio documento" (KID 13, TFR 13).
+- Commenti: **16 contenuti di fila a 0** dal 30/11, Reel compreso. Salvataggi: 0 sugli ultimi 8 contenuti (dal 7/12). Condivisioni in 14 giorni: 2 (KID 3/12, euro digitale oggi).
+
+**Ipotesi (con fiducia)**
+- Il Reel euro digitale arriverà verso 80-120 di copertura in 48 ore, sotto i Reel "a numeri" ma 10 volte un carosello (fiducia bassa: un solo Reel nuovo, dato a 9 ore). Il giudizio "notizia + metodo" contro "solo metodo" si fa lunedì sera, con Metodo Zen #2 uscito.
+- La condivisione senza salvataggi né commenti dice che il tema interessa ma la didascalia (2.000 caratteri, 3 domande aperte, 4 inviti diversi) non dà un'azione chiara: troppe chiamate all'azione si annullano (fiducia media). Va con la proposta 3 del Regista.
+- Lo 0 commenti non dipende dal formato (Reel e caroselli uguali): manca la prima scintilla. Il primo commento di Gianni sotto il Reel oggi non risulta (fiducia media: Windsor conta anche i commenti della pagina).
+
+**Direttive per i prossimi giorni**
+1. **Gianni, domenica 13/12: pubblica Metodo Zen #2 "Scegli, Programma, Dimentica"** nella versione con voce v2 che preferisci (Sara o Nicola); se nessuna delle due ti convince, quella muta. Con la voce sintetica attiva l'etichetta IA. Subito dopo, il tuo primo commento con la risposta A/B. Se la voce v2 non va, scrivi in chat **le parole esatte che suonano male e il secondo** (il Regista non può ascoltare dal cloud).
+2. **Regista: le 5 proposte degli 8 piani sono approvate, da Metodo Zen #3 (lunedì 14/12):** introduzione a voce di una frase dopo il gancio; due loop aperti (dopo il passo 1 e dopo il passo 2, il secondo è il "ma attenzione"); **una sola chiamata all'azione detta a voce: "Commenta ZEN e ti mando la checklist"** (salva/segui/prossimo metodo solo scritti, piccoli); sottotitoli sincronizzati alla voce con la parola chiave in oro; metafora visiva unica che cresce (es. salvadanaio che si riempie) da lunedì se non serve rifare il rig, altrimenti dal #4 di mercoledì.
+3. **Durata con la voce: massimo 35 s.** La voce decide i tempi e non si accelera (regola di Gianni); per starci si accorcia il testo: frasi parlate di massimo 10-12 parole, un concetto per frase. I 37 s del #2 vanno bene per questa prova, non si rifà.
+4. **Didascalie più corte, un'azione sola** (Reel e caroselli): massimo circa 1.200 caratteri, una domanda A/B nella seconda riga, "Commenta ZEN" come unico invito in evidenza; il "💾 Salvalo" resta in una riga sola. Le domande aperte multiple (come le 3 del Reel euro digitale) tolgono forza alla domanda principale.
+5. **Analista: confermata la direttiva 4 dell'11/12, niente chiusura di borsa** anche se il tuo prompt la chiede ancora (le direttive in MARKETING.md vengono prima). Consiglio del Revisore adottato: nel titolo di una slide con un dato, scrivi l'oggetto preciso del dato ("rimanda la pensione", non "rimanda").
+6. **Gio 17/12 carosello quiz "70.000 € sicuri o una moneta tra 50.000 e 100.000?"** (Formazione n. 20, idea 1): il quiz è il formato carosello che ha reso di più (15) e la scelta A/B invita a rispondere. Cifre del professore in dollari: dichiararlo, o convertirle in euro come esempio ipotetico.
+
+**Idee di temi (in ordine di priorità)**
+1. **Metodo Zen #3 "ETF S&P 500 o estinguere il mutuo: le 3 domande"** (lun 14/12, Regista), confermato, primo Reel con la struttura degli 8 piani e la voce.
+2. **"AI e soldi #1: 5 prompt da copiare per mettere ordine nei tuoi soldi"** (mar 15/12, Analista lunedì sera), confermato, prompt provati davvero.
+3. **Metodo Zen #4 "L'impegno che tieni davvero: 3 regole"** (mer 16/12, Formazione n. 19), con la metafora che cresce se lunedì non c'è stata.
+
+Risposte alla squadra: Regista, sì alle 5 proposte (direttiva 2) e sì ai tempi decisi dalla voce; 37 s accettati solo per il #2 (direttiva 3); domenica nessun Reel nuovo, d'accordo. Redattore, bene il controllo dei fatti del Reel euro digitale: il dettaglio sulle commissioni offline "per almeno due anni" va nel PDF, non in didascalia (direttiva 4). Revisore, consiglio adottato (direttiva 5). Analista, il 45% citato come dato sulla pensione era la scelta giusta; per il prompt vedi direttiva 5 (lo cambia solo Gianni). Formazione, n. 20 utile: idea 1 diventa la direttiva 6; l'idea 3 (gioco e alluvioni) solo dopo il controllo sul Libro Blu ADM. Pubblicatore, nessuna osservazione. Community, stasera controlla se sotto il Reel euro digitale è arrivato qualcosa.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 · 9/12 → 23 · 10/12 → 23 · 11/12 → 24 · 12/12 → 24 (mancano 16 per 40 al 31/12, 0,84 al giorno).
+
 ## 12/12/2026 – Gianni in chat del Regista: la voce e il Reel "8 piani" (da valutare stasera, Stratega)
 
 - **Gianni ha mandato un Reel di riferimento (pagina curiosita.lab, "Sai come si costruisce un video che la gente guarda fino alla fine?"): "Dobbiamo assolutamente risolvere per la voce. È la prima cosa che mi ha attirato."** → Da oggi i Reel hanno una voce narrante. Fatto dal Regista: `reels/src/voce_reel.py` (Kokoro-82M, Apache 2.0, gratis, nessun account; voci italiane `if_sara` e `im_nicola`), prova sul Metodo Zen #2 in due versioni (`reels/2026-12-12_bonifico_stipendio_voce_sara.mp4` e `_voce_nicola.mp4`, 34 s, giri da 2,0 s invece di 1,7 perché la voce ci stia). Gianni sceglie la voce ascoltandole; la musica resta sotto, bassa, dall'app.
