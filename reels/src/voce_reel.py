@@ -13,7 +13,8 @@ from kokoro_onnx import Kokoro
 
 # parole che espeak accenta male (fonemi Kokoro/espeak, ˈ prima della vocale tonica)
 FIX = {"dimenticalo": "dimˈentikalo", "automatico": "awtomˈatiko", "fuori": "fwˈɔri", "poi": "pˈɔj",
-       "lei": "lˈɛj", "lui": "lˈuj", "zen": "dzˈɛn", "attenzione": "attentsjˈone"}
+       "lei": "lˈɛj", "lui": "lˈuj", "zen": "dzˈɛn", "attenzione": "attentsjˈone",
+       "desideri": "dezidˈɛri", "tuoi": "twˈɔj", "insieme": "insjˈɛme", "occhio": "ˈɔkkjo"}
 # parole senza accento proprio: in italiano si appoggiano alla parola dopo
 ATONE = {"il", "lo", "la", "i", "gli", "le", "un", "una", "a", "e", "o", "di", "da", "in", "su", "per",
          "con", "che", "se", "non", "ti", "mi", "ci", "si", "li", "ne", "dal", "dalla", "del", "della", "al", "alla", "ma"}

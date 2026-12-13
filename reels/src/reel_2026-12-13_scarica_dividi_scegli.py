@@ -1,8 +1,8 @@
-# Reel "Metodo Zen #1: Scarica, Dividi, Scegli" (13/12/2026) - rig v3.2 (reels/src/omino_rig.py).
+# Reel "Metodo Zen #3: Scarica, Dividi, Scegli" (13/12/2026) - rig v3.2 (reels/src/omino_rig.py).
 # Metodo: scoprire dove vanno i soldi del mese in 3 passi. Sara usa il metodo e lo spiega,
 # Marco non sa dove finiscono i soldi e lo impara insieme a chi guarda.
 # Copione: Claude Doc "Metodo Zen #1 - Scarica, Dividi, Scegli" (12/12/2026).
-# Nessun dato numerico: solo "30 secondi" nella promessa, "#1" della serie e i numeri dei passi.
+# Nessun dato numerico: solo "#3" della serie e i numeri dei passi.
 # Uso: python3 reel_2026-12-13_scarica_dividi_scegli.py OUT.mp4
 #      python3 reel_2026-12-13_scarica_dividi_scegli.py --snap CARTELLA 1.0,5.0,...
 import os, sys, math, subprocess, time
@@ -18,11 +18,15 @@ NB = [2, 2, 2, 2, 3, 2, 2, 2]                      # battute per scena
 SC = [0.0]
 for n in NB: SC.append(SC[-1] + n * BEAT)
 B1 = [BEAT] * 8; B2 = [2 * BEAT] * 8               # inizio del 2o e 3o sottotitolo dentro la scena
-DUR = SC[-1]                                       # 17 battute = 28,9 s
+VOCE = os.environ.get("VOCE")                      # timeline.json di voce_reel.py: i tempi li decide la voce
+if VOCE:
+    import json
+    _v = json.load(open(VOCE)); SC = _v["scenes"]; B1 = _v["b1"]; B2 = _v["b2"]
+DUR = SC[-1]                                       # muta: 17 battute = 28,9 s
 RED, RED_D = (184, 104, 90), (140, 76, 66)
 GREY = (150, 160, 180)
 PANEL = (24, 33, 54)
-assert abs(DUR - 28.9) < 1e-9
+assert VOCE or abs(DUR - 28.9) < 1e-9
 
 FONT = "/usr/share/fonts/opentype/inter/"
 _tf = {}
@@ -104,21 +108,28 @@ sara = Character(SARA, facing=-1, timeline=[
     (SC[6], "idle", 0), (SC[6] + 0.3, "happy_jump"), (SC[6] + 0.3 + 1.2, "happy"),
     (SC[7], "explain", 0)])
 
-SUBS = [(SC[0], SC[0] + BEAT, "Sara sa dove vanno i soldi. Marco no."),
-        (SC[0] + BEAT, SC[1], "In 30 secondi lo scopri anche tu. Occhio al terzo passo."),
+SUBS = [(SC[0], SC[0] + BEAT, "Lo stipendio sparisce? Ecco dove va."),
+        (SC[0] + BEAT, SC[1], "Ti spiego il metodo in 3 passi."),
         (SC[1], SC[1] + BEAT, "Passo 1: scarica l'estratto conto."),
-        (SC[1] + BEAT, SC[2], "Dall'app della banca, le spese dell'ultimo mese."),
+        (SC[1] + BEAT, SC[2], "Quello dell'ultimo mese, dall'app."),
         (SC[2], SC[2] + BEAT, "Passo 2: dividi tra necessità e desideri."),
-        (SC[2] + BEAT, SC[3], "Bollette e spesa di qua, aperitivi e abbonamenti di là."),
+        (SC[2] + BEAT, SC[3], "Bollette di qua, aperitivi di là."),
         (SC[3], SC[3] + BEAT, "E adesso tagli tutto?"),
-        (SC[3] + BEAT, SC[4], "Ma attenzione: è l'errore che fanno quasi tutti."),
+        (SC[3] + BEAT, SC[4], "Ma attenzione: è l'errore di quasi tutti."),
         (SC[4], SC[4] + BEAT, "Passo 3: scegli un solo desiderio."),
         (SC[4] + BEAT, SC[4] + 2 * BEAT, "Riducine solo uno, il mese prossimo."),
         (SC[4] + 2 * BEAT, SC[5], "Tagliare tutto insieme dura poco."),
-        (SC[5], SC[6], "Scarica, dividi, scegli. Salvalo."),
+        (SC[5], SC[6], "Scarica, dividi, scegli."),
         (SC[6], SC[7], "Sai dove vanno i tuoi soldi, e decidi tu."),
-        (SC[7], SC[8], "Commenta ZEN e ti mando il regalo.")]
+        (SC[7], SC[8], "Commenta ZEN e ti mando il PDF.")]
+if VOCE: SUBS = [tuple(x) for x in _v["subs"]]
 for a, b, s in SUBS: assert b - a >= 1.5, s
+# testo letto dalla voce (reels/src/voce_reel.py), quando diverso dal sottotitolo
+SPOKEN = {"Ti spiego il metodo in 3 passi.": "Ti spiego il metodo in tre passi.",
+          "Passo 1: scarica l'estratto conto.": "Passo uno: scarica l'estratto conto.",
+          "Passo 2: dividi tra necessità e desideri.": "Passo due: dividi tra necessità e desideri.",
+          "Passo 3: scegli un solo desiderio.": "Passo tre: scegli un solo desiderio.",
+          "Commenta ZEN e ti mando il PDF.": "Commenta zen, e ti mando il pdf."}
 
 
 def wrap(s, f, maxw=980):
@@ -223,13 +234,13 @@ def columns(cv, tl):
 def frame(cv, t, bg):
     cv.drawImage(bg, 0, 0)
     sc = max(i for i in range(8) if t >= SC[i]); tl = t - SC[sc]
-    spaced(cv, "METODO ZEN #1", W / 2, 130, 24, GOLD, 0.3, "Inter-SemiBold.otf")
+    spaced(cv, "METODO ZEN #3", W / 2, 130, 24, GOLD, 0.3, "Inter-SemiBold.otf")
     if sc == 0:                                    # gancio + promessa + ciclo aperto
-        spaced(cv, "DOVE VANNO I SOLDI DEL MESE", W / 2, 215, 26, SAGE, 0.18)
+        spaced(cv, "SARA LO SA. MARCO NO.", W / 2, 215, 26, SAGE, 0.18)
         a = _ease_out(_clamp(tl / 0.4)) * (1 + impact(tl - 0.4, 0.06, rise=0.06, decay=7, freq=12))
-        text(cv, "Sara sa dove", W / 2, 320, max(1, 96 * a), CREMA)
-        text(cv, "vanno i soldi.", W / 2, 425, max(1, 96 * a), CREMA)
-        if tl > 0.6: text(cv, "Marco no.", W / 2, 540, max(1, 96 * pop(tl - 0.6, 0.3)), GOLD)
+        text(cv, "Lo stipendio", W / 2, 320, max(1, 96 * a), CREMA)
+        text(cv, "sparisce?", W / 2, 425, max(1, 96 * a), CREMA)
+        if tl > 0.6: text(cv, "Ecco dove va.", W / 2, 540, max(1, 96 * pop(tl - 0.6, 0.3)), GOLD)
         if tl > B1[sc]: tag(cv, W / 2, 660, "OCCHIO AL TERZO PASSO", True, GOLD, 34 * pop(tl - B1[sc], 0.3))
         figs(cv, t)
         if tl < B1[sc] + 0.6: cloud_over(cv, marco, MX, t, 0.6)
@@ -286,11 +297,11 @@ def frame(cv, t, bg):
     else:                                          # CTA
         a = pop(tl)
         text(cv, "Commenta ZEN", W / 2, 250, 84 * a, GOLD)
-        text(cv, "e ti mando il regalo", W / 2, 345, 50 * a, CREMA, "Inter-SemiBold.otf")
+        text(cv, "e ti mando il PDF", W / 2, 345, 50 * a, CREMA, "Inter-SemiBold.otf")
         rrect(cv, W / 2, 470, 820, 110, 55, GOLD, stroke=5)
         text(cv, "PDF: Il primo budget mensile in 3 passi", W / 2, 470, 36, CREMA, "Inter-SemiBold.otf")
         text(cv, "Salva e segui @zeni_thdigital", W / 2, 585, 40, SAGE, "Inter-SemiBold.otf")
-        text(cv, "Prossimo Metodo Zen: Scegli, Programma, Dimentica", W / 2, 650, 30, GREY, "Inter-SemiBold.otf")
+        text(cv, "Prossimo Metodo Zen: ETF o mutuo?", W / 2, 650, 32, GREY, "Inter-SemiBold.otf")
         figs(cv, t)
     subtitle(cv, t)
     text(cv, "Esempio didattico. Non è consulenza finanziaria.", W / 2, 1700, 25, GREY, "Inter-Regular.otf")
