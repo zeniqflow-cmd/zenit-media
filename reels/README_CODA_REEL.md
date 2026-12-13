@@ -19,6 +19,9 @@ Instagram via API non permette di aggiungere un brano della libreria: l'audio è
 Chi prepara un Reel (Regista o altri) aggiunge la riga in coda con la prima data libera e stato `in_attesa`.
 
 ## Voce (dal 13/12/2026)
-Voce ufficiale: **Google Gemini TTS** con `reels/src/voce_gemini.py <script> <out> Kore` (stesso timeline.json di voce_reel.py; file finale `_voce_sara.mp4`).
+Voce ufficiale: **Google Gemini TTS, voce Leda** (scelta da Gianni il 13/12/2026 tra Aoede, Leda e Sulafat):
+`python3 reels/src/voce_gemini.py <script> <out> Leda gemini-3.1-flash-tts-preview` (stesso timeline.json di voce_reel.py; file finale `_voce_sara.mp4`).
+Il piano gratuito concede circa 10 richieste al giorno per modello: lo script fa UNA richiesta per Reel e taglia le frasi sulle pause. Se dice "finite le richieste gratuite di oggi", riprova il giorno dopo.
+Dopo il render controlla che i sottotitoli cadano sulle frasi giuste (lo script stampa la durata di ogni frase).
 Kokoro (voce_reel.py) NON si usa più: Gianni l'ha trovata troppo artefatta. Se Gemini non risponde (chiave o rete), non pubblicare con Kokoro: segnalalo.
-Serve l'ambiente cloud "zenit-media" con il segreto di rete su generativelanguage.googleapis.com (header x-goog-api-key).
+Serve l'ambiente cloud "zenit-media" con la variabile d'ambiente GEMINI_API_KEY (il segreto di rete non funziona: il modulo non accetta l'header senza prefisso).

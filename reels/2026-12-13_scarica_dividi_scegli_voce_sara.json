@@ -1,179 +1,166 @@
 {
- "voice": "if_sara",
- "speed": 1.1,
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
  "scenes": [
   0.0,
-  4.501,
-  9.051,
-  14.022,
-  18.214,
-  25.026,
-  26.847,
-  29.518,
-  32.518
+  4.55,
+  9.07,
+  14.26,
+  18.665,
+  26.255,
+  27.96,
+  30.62,
+  33.62
  ],
  "subs": [
   [
    0.0,
-   2.327,
+   2.35,
    "Lo stipendio sparisce? Ecco dove va."
   ],
   [
-   2.327,
-   4.501,
+   2.35,
+   4.55,
    "Ti spiego il metodo in 3 passi."
   ],
   [
-   4.501,
-   6.857,
+   4.55,
+   6.9,
    "Passo 1: scarica l'estratto conto."
   ],
   [
-   6.857,
-   9.051,
+   6.9,
+   9.07,
    "Quello dell'ultimo mese, dall'app."
   ],
   [
-   9.051,
-   11.809,
+   9.07,
+   12.11,
    "Passo 2: dividi tra necessità e desideri."
   ],
   [
-   11.809,
-   14.022,
+   12.11,
+   14.26,
    "Bollette di qua, aperitivi di là."
   ],
   [
-   14.022,
-   15.728,
+   14.26,
+   15.765,
    "E adesso tagli tutto?"
   ],
   [
-   15.728,
-   18.214,
+   15.765,
+   18.665,
    "Ma attenzione: è l'errore di quasi tutti."
   ],
   [
-   18.214,
-   20.441,
+   18.665,
+   21.055,
    "Passo 3: scegli un solo desiderio."
   ],
   [
-   20.441,
-   22.812,
+   21.055,
+   23.455,
    "Riducine solo uno, il mese prossimo."
   ],
   [
-   22.812,
-   25.026,
+   23.455,
+   26.255,
    "Tagliare tutto insieme dura poco."
   ],
   [
-   25.026,
-   26.847,
+   26.255,
+   27.96,
    "Scarica, dividi, scegli."
   ],
   [
-   26.847,
-   29.518,
+   27.96,
+   30.62,
    "Sai dove vanno i tuoi soldi, e decidi tu."
   ],
   [
-   29.518,
-   32.518,
+   30.62,
+   33.62,
    "Commenta ZEN e ti mando il PDF."
   ]
  ],
  "b1": [
-  2.327,
-  2.355,
-  2.758,
-  1.706,
-  2.228,
-  0.911,
-  1.335,
+  2.35,
+  2.35,
+  3.04,
+  1.505,
+  2.39,
+  0.853,
+  1.33,
   1.5
  ],
  "b2": [
-  3.376,
   3.412,
-  3.728,
-  3.144,
-  4.598,
-  1.366,
-  2.003,
+  3.39,
+  3.892,
+  3.304,
+  4.79,
+  1.279,
+  1.995,
   2.25
  ],
- "phonemes": [
+ "frasi": [
   [
    "Lo stipendio sparisce? Ecco dove va.",
-   "lo stipˈendio sparˈiʃe? ˈɛkːo dˈove vˈa.",
-   2.17
+   2.27
   ],
   [
    "Ti spiego il metodo in 3 passi.",
-   "ti spjˈeɡo il mˈɛtodo in trˈe pˈassi.",
-   1.89
+   1.92
   ],
   [
    "Passo 1: scarica l'estratto conto.",
-   "pˈasso ˈuno: skˈarika lestrˈatːo kˈonto.",
-   2.2
+   2.27
   ],
   [
    "Quello dell'ultimo mese, dall'app.",
-   "kwˈello dellˈultimo mˈɛze, dallˈapː.",
-   1.91
+   1.89
   ],
   [
    "Passo 2: dividi tra necessità e desideri.",
-   "pˈasso dˈue: divˈidi trˈa netʃessitˈa e dezidˈɛri.",
-   2.6
+   2.96
   ],
   [
    "Bollette di qua, aperitivi di là.",
-   "bollˈetːe di kwˈa, aperitˈivi di lˈa.",
-   1.93
+   1.87
   ],
   [
    "E adesso tagli tutto?",
-   "e adˈɛsso tˈaʎi tˈutːo?",
-   1.55
+   1.26
   ],
   [
    "Ma attenzione: è l'errore di quasi tutti.",
-   "ma attentsjˈone: ˈɛː lerɾˈore di kwˈazi tˈutːi.",
-   2.21
+   2.62
   ],
   [
    "Passo 3: scegli un solo desiderio.",
-   "pˈasso trˈe: ʃˈeʎi un sˈolo dezidˈɛrio.",
-   2.07
+   2.31
   ],
   [
    "Riducine solo uno, il mese prossimo.",
-   "ridˈutʃine sˈolo ˈuno, il mˈɛze prˈɔssimo.",
-   2.21
+   2.32
   ],
   [
    "Tagliare tutto insieme dura poco.",
-   "taʎˈare tˈutːo insjˈɛme dˈura pˈɔko.",
-   1.93
+   2.52
   ],
   [
    "Scarica, dividi, scegli.",
-   "skˈarika, divˈidi, ʃˈeʎi.",
-   1.54
+   1.28
   ],
   [
    "Sai dove vanno i tuoi soldi, e decidi tu.",
-   "sˈaj dˈove vˈanno i twˈɔj sˈɔldi, e detʃˈidi tˈu.",
-   2.39
+   2.38
   ],
   [
    "Commenta ZEN e ti mando il PDF.",
-   "kommˈenta dzˈɛn, e ti mˈando il pˌidˌiːˈɛffe.",
-   2.02
+   2.17
   ]
  ]
 }

@@ -9,7 +9,6 @@ Uso: python3 voce_reel.py <script_reel.py> <cartella_modello> <out_dir> [voce] [
      -> out_dir/voce.wav e out_dir/timeline.json; poi VOCE=out_dir/timeline.json python3 <script_reel.py> video.mp4
      e ffmpeg -i video.mp4 -i out_dir/voce.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 160k -shortest video_voce.mp4"""
 import sys, os, re, json, importlib.util, numpy as np, soundfile as sf
-from kokoro_onnx import Kokoro
 
 # parole che espeak accenta male (fonemi Kokoro/espeak, ˈ prima della vocale tonica)
 FIX = {"dimenticalo": "dimˈentikalo", "automatico": "awtomˈatiko", "fuori": "fwˈɔri", "poi": "pˈɔj",
@@ -52,6 +51,7 @@ if __name__ == "__main__":
     script, mdir, out = sys.argv[1], sys.argv[2], sys.argv[3]
     voice = sys.argv[4] if len(sys.argv) > 4 else "if_sara"
     speed = float(sys.argv[5]) if len(sys.argv) > 5 else 1.1
+    from kokoro_onnx import Kokoro   # import qui: voce_gemini.py usa load() senza Kokoro installato
     os.makedirs(out, exist_ok=True)
     r = load(script); spoken = getattr(r, "SPOKEN", {})
     k = Kokoro(os.path.join(mdir, "kokoro-v1.0.onnx"), os.path.join(mdir, "voices-v1.0.bin"))
