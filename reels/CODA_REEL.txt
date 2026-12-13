@@ -1,2 +1,2 @@
-2026-12-13 | 2026-12-12_bonifico_stipendio_voce_sara.mp4 | 2026-12-12_bonifico_stipendio.txt | in_attesa
-2026-12-14 | 2026-12-13_scarica_dividi_scegli_voce_sara.mp4 | 2026-12-13_scarica_dividi_scegli.txt | in_attesa
+2026-12-13 | 2026-12-12_bonifico_stipendio_voce_sara.mp4 | 2026-12-12_bonifico_stipendio.txt | bloccato (voce Kokoro troppo artefatta per Gianni, 13/12: in attesa della voce ElevenLabs)
+2026-12-14 | 2026-12-13_scarica_dividi_scegli_voce_sara.mp4 | 2026-12-13_scarica_dividi_scegli.txt | bloccato (voce Kokoro troppo artefatta per Gianni, 13/12: in attesa della voce ElevenLabs)
