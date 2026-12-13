@@ -1,7 +1,7 @@
 # Coda dei Reel (pubblicazione automatica)
 
+Modalità: silenzio-assenso
 (Scelta di Gianni il 13/12/2026. "silenzio-assenso": esce anche "in_attesa", come i caroselli, a meno che Gianni non scriva STOP. "vai esplicito": esce solo "approvato".)
-(Gianni sceglie la modalità. "vai esplicito": esce solo una riga "approvato". "silenzio-assenso": esce anche "in_attesa", come i caroselli.)
 
 Il Pubblicatore Reel (attività programmata, ogni giorno alle 12:41 ora italiana) legge `reels/CODA_REEL.txt`:
 una riga per Reel, campi separati da ` | `:
