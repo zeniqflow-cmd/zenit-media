@@ -23,11 +23,18 @@
 
 **Struttura che tiene l'attenzione**
 - Reel (25-30 s): 0-3 s gancio + promessa ("In 30 secondi impari…"); un ciclo aperto subito ("il passo 3 è quello che quasi tutti saltano") che si chiude solo al passo 3; un rilancio a metà (13-16 s: cambio scena, domanda o "ma attenzione…"); cambio di inquadratura o cartello almeno ogni 2 s; finale: risultato con emozione + "Prossimo Metodo Zen: <tema>" (solo se è davvero il prossimo in MARKETING.md, altrimenti "Segui per il prossimo metodo") + "Commenta ZEN".
-- Carosello: slide 1 gancio, slide 2 rilancio (perché ti riguarda + cosa saprai fare alla fine), un ciclo aperto chiuso nella penultima slide, al massimo circa 30 parole per slide, ultima slide con la CTA solita.
+- Carosello: slide 1 gancio potente secondo `backlog/GANCI_CAROSELLI.md` (criteri, formule e punteggio minimo 16/20 in ganci.txt), slide 2 rilancio (perché ti riguarda + cosa saprai fare alla fine), un ciclo aperto chiuso nella penultima slide, al massimo circa 30 parole per slide, ultima slide con la CTA solita.
 - Modello di testo per i Reel: `reels/PROMPT_SCRIPT.md`.
 
+**Scrittura dei caroselli (Jonny, 13/12/2026: "i testi sono a pezzettoni, non c'è continuità, la grammatica è spezzata")**
+- Ogni titolo e ogni frase è una frase completa, con soggetto e verbo, che si capisce letta da sola. Niente stile telegrafico ("Paziente domani, impaziente oggi", "Costo subito, beneficio dopo", "Data: il giorno dopo…").
+- Niente frasi ellittiche che chiudono con un "no." o "Di nuovo." staccati: se serve un contrasto, scrivilo per intero ("Una scelta fatta una volta sola, invece, regge").
+- Il discorso scorre: ogni slide riprende la precedente con un collegamento esplicito ("Allora…", "Poi…", "Per questo…") e il titolo della slide continua il ragionamento, non è un'etichetta.
+- Il riquadro blu e la riga piccola in fondo sono anch'essi frasi complete, non appunti.
+- Prova finale prima di salvare: leggi solo i titoli, dalla slide 1 all'ultima: devono formare un discorso che fila. Modello: `tools/build_2026-12-12_da_lunedi_v2.py`.
+
 **Controllo promosso/bocciato (Revisore, oltre ai controlli sui fatti)**
-- Gancio: si capisce in 1 s? Non svela la risposta? Nessuna promessa di guadagno? C'è `ganci.txt`?
+- Gancio: si capisce in 1 s? Nei caroselli ha il punteggio in ganci.txt, almeno 16/20 e Onesto = 5 (`backlog/GANCI_CAROSELLI.md`); se è una copertina-etichetta, il Revisore la riscrive con una delle formule. Non svela la risposta? Nessuna promessa di guadagno? C'è `ganci.txt`?
 - Risultato: la promessa della slide 1 / dei primi 3 s è mantenuta entro la fine?
 - Ritmo: Reel con un cambio almeno ogni 2 s; slide con al massimo circa 30 parole.
 - Bocciato su gancio o ritmo = errore piccolo: il Revisore corregge (copertina/didascalia) e annota; non blocca il post per questo.
