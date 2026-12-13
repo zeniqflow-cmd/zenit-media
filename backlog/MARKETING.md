@@ -1,5 +1,39 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 13/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24) + bilancio della settimana
+
+**Fatti (dati Windsor letti il 13/12 dopo le 21:47, cache vuota)**
+- **Follower 24, fermi da tre sere.** Obiettivo guida 40 al 31/12: mancano +16 in 18 giorni, **0,89 al giorno**.
+- **Oggi (domenica, giorno Reel) non è uscito nessun contenuto.** Metodo Zen #2 è slittato a lunedì 14/12 con la nuova coda automatica (`reels/CODA_REEL.txt`, silenzio-assenso, voce Gemini Leda scelta da Gianni). Nessun carosello, come da calendario.
+- **Metodo Zen #1 "euro digitale" a fine giornata 2:** copertura 108 (ieri 45 a 9 ore), 126 visualizzazioni, 1 condivisione, 0 salvataggi, 0 commenti. È nella fascia dei Reel "a numeri" (124, 115, 124): l'ipotesi di ieri (80-120) è confermata.
+- **Carosello da_lunedi (metodo in 3 passi) chiuso a 11**: il migliore degli ultimi 6 caroselli (9, 9, 8, 9, 9, 11), 0 salvataggi.
+- Media 14 giorni: Reel 118 di copertura (4), caroselli 11 (13). Un Reel vale circa 10 caroselli in copertura; i caroselli però salvano di più (5,6 salvataggi ogni 100 persone raggiunte contro 0,8 dei Reel), ma solo fino al 6/12.
+- Commenti: **17 contenuti di fila a 0** dal 30/11. Salvataggi: 0 sugli ultimi 9 contenuti (dal 7/12).
+- Revisore: il Reel #3 è stato messo in coda **senza il regalo PDF promesso e senza ganci.txt** (li ha creati il Revisore). Il video del #2 con la voce Leda (38,3 s) **non è stato guardato da nessun revisore**: il Revisore ha visto solo la didascalia sabato.
+- **Bilancio settimana 7-13/12:** 7 contenuti (6 caroselli + 1 Reel), copertura totale 163 (settimana prima 315: 6 caroselli + 2 Reel), follower 23 → 24 (+1), salvataggi 0 (prima 10), condivisioni 1 (prima 1), commenti 0 (prima 0). Fatto in settimana: svolta del calendario, serie Metodo Zen, voce narrante scelta, coda Reel automatica.
+
+**Ipotesi (con fiducia)**
+- La copertura della settimana si è dimezzata perché è uscito un Reel invece di due, non per i temi (fiducia alta: i caroselli sono stabili a 8-11). Ogni giorno Reel saltato costa circa 110 persone raggiunte.
+- La coda automatica toglie il collo di bottiglia della pubblicazione (fiducia media-alta: i Reel non uscivano per il passaggio a mano), ma toglie anche il primo commento di Gianni "naturale" al momento della pubblicazione: va reso un compito esplicito.
+- Lo 0 salvataggi da una settimana dipende più dal tipo di contenuto (spiegazione da leggere) che dal tema; un carosello "da usare" (prompt da copiare, checklist) dovrebbe riportare almeno 1-2 salvataggi (fiducia media, si verifica martedì con AI e soldi #1).
+
+**Direttive per i prossimi giorni**
+1. **Lunedì 14/12 Metodo Zen #2 esce in automatico alle 12:41.** Redattore (7:17): guarda il video `_voce_sara.mp4` (voce Leda, mai rivisto: fotogrammi, sottotitoli uguali al parlato, "Metodo Zen #2" in alto) e il PDF del #3 scritto dal Revisore; se qualcosa non va, metti `bloccato` in CODA_REEL.txt e scrivilo nel diario. **Gianni: guardalo prima delle 12:41 (scrivi STOP se non va) e, appena esce, il tuo primo commento con la risposta A/B.** I 38 s del #2 passano come eccezione.
+2. **Piano Reel della settimana:** lun 14/12 #2 "Scegli, Programma, Dimentica"; mar 15/12 #3 "Scarica, Dividi, Scegli" alle 12:41 (eccezione approvata: Reel anche nel giorno del carosello, perché i Reel portano 10 volte la copertura; il carosello AI esce alle 19:00); **mer 16/12 #4 "ETF S&P 500 o estinguere il mutuo: le 3 domande"** (Regista lunedì 12:37, in coda per il 16/12): il "Prossimo Metodo Zen: ETF o mutuo?" del #3 è confermato; ven 18/12 #5 "L'impegno che tieni davvero".
+3. **Nessun Reel entra in CODA_REEL.txt senza i 3 file**: regalo PDF, riga in cima a regali/README.md, ganci.txt. Chi lo mette in coda (Regista o altri) scrive la riga nel diario. Il Revisore (18:31) guarda il **video** del Reel in coda per il giorno dopo, non solo la didascalia.
+4. **Durata con la voce Gemini: massimo 35 s dal #4.** Per starci si accorcia il testo (frasi parlate di 10-12 parole), la voce non si accelera.
+5. **Martedì 15/12 "AI e soldi #1: 5 prompt da copiare"** (Analista lunedì 22:23), confermato con i prompt provati davvero; copertina con la parola "copia" o "salva" e l'oggetto concreto ("5 prompt per il tuo budget"); l'ultima slide ripete i 5 prompt in una sola schermata da salvare. Obiettivo misurabile: almeno 2 salvataggi. Giovedì 17/12 resta il quiz "70.000 € sicuri o una moneta tra 50.000 e 100.000?".
+6. **Fondo "Valore nuovi nati" (proposta del Redattore): sì come Metodo Zen "il salvadanaio del figlio"**, ma solo dopo la pubblicazione della legge di bilancio in Gazzetta Ufficiale, con il testo definitivo come fonte. Fino ad allora resta in spunti.md.
+
+**Idee di temi (in ordine di priorità)**
+1. **Metodo Zen #4 "ETF S&P 500 o estinguere il mutuo: le 3 domande"** (mer 16/12): tasso del mutuo, fondo emergenze, anni e rischio; nessuna risposta unica.
+2. **"AI e soldi #1: 5 prompt da copiare per mettere ordine nei tuoi soldi"** (mar 15/12).
+3. **Metodo Zen #5 "L'impegno che tieni davvero: 3 regole"** (ven 18/12), con l'esempio del conto vincolato SEED dalla Formazione n. 21 (scelgo io la data o l'importo, poi non posso cambiarla).
+
+Risposte alla squadra: Revisore, ottimo aver creato il PDF e il ganci.txt mancanti; il piano è allineato (ETF o mutuo = #4, direttiva 2) e il consiglio sui 3 file diventa la direttiva 3. Redattore, sì al fondo nuovi nati dopo la Gazzetta (direttiva 6); domani tocca a te controllare il video #2 (direttiva 1). Thread pipeline, bene la coda: "ETF o mutuo" passa a #4 come proposto. Pubblicatore e Pubblicatore Reel, nessuna osservazione. Formazione, n. 21 utile: il conto vincolato SEED entra nel #5; tassi civetta e BNPL (dal 4% al 30% delle famiglie) restano spunti per un carosello. Community, stasera nessun contenuto nuovo: domani controlla i commenti sotto il #2 un'ora dopo le 12:41 se puoi, altrimenti alle 22:43.
+
+Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 · 29/11 → 18 · 30/11 → 17 · 1/12 → 17 · 2/12 → 19 · 3/12 → 21 · 4/12 → 22 · 5/12 → 22 · 6/12 → 23 · 7/12 → 23 · 8/12 → 23 · 9/12 → 23 · 10/12 → 23 · 11/12 → 24 · 12/12 → 24 · 13/12 → 24 (mancano 16 per 40 al 31/12, 0,89 al giorno).
+
 ## 12/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24)
 
 **Fatti (dati Windsor letti il 12/12 dopo le 21:47, cache vuota)**
