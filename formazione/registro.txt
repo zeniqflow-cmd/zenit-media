@@ -20,3 +20,4 @@ BLOCCATO 2026-11-22
 2026-12-10 | MIT-14.13-S20-L04 | Frank Schilbach - Time Preferences (Theory) II (beta-delta, procrastinazione, ingenui e consapevoli, impegni vincolanti) | 10/10 | https://claude.ai/artifact/2GxAWoWDjnKB9tK55HMYjv
 2026-12-11 | MIT-14.13-S20-L05 | Frank Schilbach - Time Preferences (Applications) I (impegni vincolanti, scadenze scelte da sé, contratti dominati, palestra pagata e non usata) | 10/10 | https://claude.ai/artifact/21H7xFjDSAWx6JNUxuoxk4
 2026-12-12 | MIT-14.13-S20-L07 | Frank Schilbach - Risk Preferences I (utilità attesa, equivalente certo, paradosso di Rabin, lotterie e rimpianto) | 10/10 | https://claude.ai/artifact/CYLjoYvRcsjV4rQj9DHg3q
+2026-12-13 | MIT-14.13-S20-L06 | Frank Schilbach - Time Preferences (Applications) II (tassi civetta, prestiti fino allo stipendio, conti vincolati, alcol, fumo, tasse sui vizi, fertilizzante al raccolto) | 10/10 | https://claude.ai/artifact/GGw2SgmWGQUcTasJy7CSCp
