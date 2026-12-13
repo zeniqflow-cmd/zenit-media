@@ -17,3 +17,8 @@ Stato (ultimo campo):
 Regole: al massimo 1 Reel al giorno, solo la riga con la data di oggi. Video MP4 1080x1920, 3 s - 15 min, sotto 100 MB.
 Instagram via API non permette di aggiungere un brano della libreria: l'audio è quello del file (voce).
 Chi prepara un Reel (Regista o altri) aggiunge la riga in coda con la prima data libera e stato `in_attesa`.
+
+## Voce (dal 13/12/2026)
+Voce ufficiale: **Google Gemini TTS** con `reels/src/voce_gemini.py <script> <out> Kore` (stesso timeline.json di voce_reel.py; file finale `_voce_sara.mp4`).
+Kokoro (voce_reel.py) NON si usa più: Gianni l'ha trovata troppo artefatta. Se Gemini non risponde (chiave o rete), non pubblicare con Kokoro: segnalalo.
+Serve l'ambiente cloud "zenit-media" con il segreto di rete su generativelanguage.googleapis.com (header x-goog-api-key).
