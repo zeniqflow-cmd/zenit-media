@@ -1,179 +1,166 @@
 {
- "voice": "if_sara",
- "speed": 1.1,
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
  "scenes": [
   0.0,
-  5.224,
-  10.005,
-  15.766,
-  21.055,
-  28.812,
-  31.233,
-  34.121,
-  37.121
+  5.42,
+  10.49,
+  15.65,
+  21.15,
+  29.7,
+  32.04,
+  34.83,
+  38.34
  ],
  "subs": [
   [
    0.0,
-   2.456,
+   2.04,
    "Risparmi quello che avanza a fine mese?"
   ],
   [
-   2.456,
-   5.224,
+   2.04,
+   5.42,
    "3 passi. Il terzo quasi tutti lo saltano."
   ],
   [
-   5.224,
-   7.685,
+   5.42,
+   7.93,
    "Passo 1: scegli una cifra che non ti pesa."
   ],
   [
-   7.685,
-   10.005,
+   7.93,
+   10.49,
    "Piccola va benissimo. Conta partire."
   ],
   [
-   10.005,
-   12.7,
+   10.49,
+   13.06,
    "Passo 2: programma un bonifico automatico."
   ],
   [
-   12.7,
-   15.766,
+   13.06,
+   15.65,
    "Il giorno dopo lo stipendio, su un conto a parte."
   ],
   [
-   15.766,
-   18.482,
+   15.65,
+   18.68,
    "Ma attenzione: se quei soldi li vedi ogni giorno…"
   ],
   [
-   18.482,
-   21.055,
+   18.68,
+   21.15,
    "…prima o poi trovi un motivo per spenderli."
   ],
   [
-   21.055,
-   23.794,
+   21.15,
+   24.4,
    "Passo 3, quello che tutti saltano: dimenticalo."
   ],
   [
-   23.794,
-   26.408,
+   24.4,
+   27.0,
    "Niente carta, fuori dalla schermata dell'app."
   ],
   [
-   26.408,
-   28.812,
+   27.0,
+   29.7,
    "Lo riapri solo per alzare la cifra."
   ],
   [
-   28.812,
-   31.233,
+   29.7,
+   32.04,
    "Scegli, programma, dimentica. Salvalo."
   ],
   [
-   31.233,
-   34.121,
+   32.04,
+   34.83,
    "Lei ha già risparmiato. Lui aspetta che avanzi."
   ],
   [
-   34.121,
-   37.121,
+   34.83,
+   38.34,
    "Tu come risparmi? Scrivi A o B."
   ]
  ],
  "b1": [
-  2.456,
-  2.462,
-  2.695,
-  2.716,
-  2.739,
-  1.21,
-  1.444,
-  1.5
+  2.04,
+  2.51,
+  2.57,
+  3.03,
+  3.25,
+  1.17,
+  1.395,
+  1.755
  ],
  "b2": [
-  3.918,
-  3.586,
-  4.321,
-  3.967,
-  5.353,
-  1.815,
-  2.166,
-  2.25
+  4.065,
+  3.802,
+  3.87,
+  4.125,
+  5.85,
+  1.755,
+  2.093,
+  2.633
  ],
- "phonemes": [
+ "frasi": [
   [
    "Risparmi quello che avanza a fine mese?",
-   "rispˈarmi kwˈello ke avˈantsa a fˈine mˈɛze?",
-   2.3
+   1.96
   ],
   [
    "3 passi. Il terzo quasi tutti lo saltano.",
-   "trˈe pˈassi. il tˈɛrtso, kwˈazi tˈutːi lo sˈaltano.",
-   2.49
+   3.1
   ],
   [
    "Passo 1: scegli una cifra che non ti pesa.",
-   "pˈasso ˈuno: ʃˈeʎi una tʃˈifra ke non ti pˈeza.",
-   2.3
+   2.43
   ],
   [
    "Piccola va benissimo. Conta partire.",
-   "pˈikːola vˈa benˈissimo. kˈonta partˈire.",
-   2.04
+   2.28
   ],
   [
    "Passo 2: programma un bonifico automatico.",
-   "pˈasso dˈue: proɡrˈamma un bonˈifiko awtomˈatiko.",
-   2.54
+   2.49
   ],
   [
    "Il giorno dopo lo stipendio, su un conto a parte.",
-   "il dʒˈorno dˈopo lo stipˈendio, su un kˈonto a pˈarte.",
-   2.79
+   2.31
   ],
   [
    "Ma attenzione: se quei soldi li vedi ogni giorno…",
-   "ma attentsjˈone: se kwˈei sˈɔldi li vˈedi ˈoɲɲi dʒˈorno",
-   2.56
+   2.95
   ],
   [
    "…prima o poi trovi un motivo per spenderli.",
-   "prˈima ɔ pˈɔj trˈɔvi un motˈivo per spˈɛnderli.",
-   2.29
+   2.19
   ],
   [
    "Passo 3, quello che tutti saltano: dimenticalo.",
-   "pˈasso trˈe, kwˈello ke tˈutːi sˈaltano: dimˈentikalo.",
-   2.58
+   3.17
   ],
   [
    "Niente carta, fuori dalla schermata dell'app.",
-   "njˈɛnte kˈarta, fwˈɔri dalla skermˈata dellˈapː.",
-   2.45
+   2.52
   ],
   [
    "Lo riapri solo per alzare la cifra.",
-   "lo riˈapri sˈolo per altsˈare la tʃˈifra.",
-   2.12
+   2.42
   ],
   [
    "Scegli, programma, dimentica. Salvalo.",
-   "ʃˈeʎi, proɡrˈamma, dimˈentika. sˈalvalo.",
-   2.14
+   2.06
   ],
   [
    "Lei ha già risparmiato. Lui aspetta che avanzi.",
-   "lˈɛj ˈa dʒˈa risparmjˈato. lˈuj aspˈɛtːa ke avˈantsi.",
-   2.61
+   2.51
   ],
   [
    "Tu come risparmi? Scrivi A o B.",
-   "e tˈu, kˈome rispˈarmi? skrˈivi ˈaː, opːˈure bˈi.",
-   2.35
+   3.23
   ]
  ]
 }
