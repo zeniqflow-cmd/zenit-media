@@ -5,6 +5,12 @@
 - Notifiche a Gianni SOLO da Redattore, Regista e Stratega+recap. Tutti gli altri scrivono esiti e problemi nel diario: il recap serale li riporta.
 - PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Regista, Analista, Redattore e Stratega leggono anche la sezione più recente di backlog/OSSERVATORIO.md (tecniche dei Reel virali da adattare, mai da copiare). Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
 
+## Piattaforme (Gianni, 14/12/2026: "non ci limitiamo a IG, anche TikTok e YouTube")
+- Ogni Reel Metodo Zen esce anche su **TikTok** e come **YouTube Short**, in automatico con il "Pubblicatore TikTok e YouTube" delle 12:53, appena Gianni collega gli account su Windsor. Regole e formato dei testi: reels/README_CODA_REEL.md, sezione "Altre piattaforme".
+- Chi prepara un Reel scrive anche `<base>_tiktok.txt` e `<base>_youtube.txt`. Stesse regole di sempre: italiano, 1-2 numeri, niente promesse di guadagno, niente titoli o fondi, disclaimer IA e "Non è consulenza finanziaria.".
+- I caroselli restano solo su Instagram (TikTok via Windsor non pubblica foto).
+- Community, Stratega e Osservatore guardano anche TikTok e YouTube quando gli account sono collegati.
+
 ## Calendario (Gianni, 11/12/2026: "più Reel, postare meno ogni giorno")
 - **Reel: lunedì, mercoledì, venerdì, domenica** (4 a settimana). Il Regista lo prepara alle 12:37 dello stesso giorno, Gianni lo pubblica dall'app.
 - **Caroselli: martedì, giovedì, sabato** (3 a settimana), alle 19:00. L'Analista li prepara la sera prima (lun/mer/ven).
