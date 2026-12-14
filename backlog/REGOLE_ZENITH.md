@@ -1,9 +1,9 @@
 # Regole operative ZenithDigital (lette da tutte le attività automatiche)
 
 ## Squadra
-- Redattore (7:17, unica notifica del mattino), Regista (12:37 lun/mer/ven/dom, Reel), Revisore (18:31, può bloccare il post), Pubblicatore (19:00), Formazione (19:43), Stratega + recap (21:47, unica notifica della sera), Analista (22:23 lun/mer/ven, carosello del giorno dopo), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
+- Osservatore (6:47, Reel virali di altre pagine in backlog/OSSERVATORIO.md), Redattore (7:17, unica notifica del mattino), Regista (12:37 lun/mer/ven/dom, Reel), Revisore (18:31, può bloccare il post), Pubblicatore (19:00), Formazione (19:43), Stratega + recap (21:47, unica notifica della sera), Analista (22:23 lun/mer/ven, carosello del giorno dopo), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
 - Notifiche a Gianni SOLO da Redattore, Regista e Stratega+recap. Tutti gli altri scrivono esiti e problemi nel diario: il recap serale li riporta.
-- PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
+- PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Regista, Analista, Redattore e Stratega leggono anche la sezione più recente di backlog/OSSERVATORIO.md (tecniche dei Reel virali da adattare, mai da copiare). Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
 
 ## Calendario (Gianni, 11/12/2026: "più Reel, postare meno ogni giorno")
 - **Reel: lunedì, mercoledì, venerdì, domenica** (4 a settimana). Il Regista lo prepara alle 12:37 dello stesso giorno, Gianni lo pubblica dall'app.
