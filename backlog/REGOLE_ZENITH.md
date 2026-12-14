@@ -6,7 +6,7 @@
 - PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Regista, Analista, Redattore e Stratega leggono anche la sezione più recente di backlog/OSSERVATORIO.md (tecniche dei Reel virali da adattare, mai da copiare). Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
 
 ## Piattaforme (Gianni, 14/12/2026: "non ci limitiamo a IG, anche TikTok e YouTube")
-- Ogni Reel Metodo Zen esce anche su **TikTok** e come **YouTube Short**, in automatico con il Pubblicatore Reel delle 12:41, appena Gianni collega gli account su Windsor. Regole e formato dei testi: reels/README_CODA_REEL.md, sezione "Altre piattaforme".
+- Ogni Reel Metodo Zen esce anche su **TikTok** e come **YouTube Short**, in automatico con il "Pubblicatore TikTok e YouTube" delle 12:53, appena Gianni collega gli account su Windsor. Regole e formato dei testi: reels/README_CODA_REEL.md, sezione "Altre piattaforme".
 - Chi prepara un Reel scrive anche `<base>_tiktok.txt` e `<base>_youtube.txt`. Stesse regole di sempre: italiano, 1-2 numeri, niente promesse di guadagno, niente titoli o fondi, disclaimer IA e "Non è consulenza finanziaria.".
 - I caroselli restano solo su Instagram (TikTok via Windsor non pubblica foto).
 - Community, Stratega e Osservatore guardano anche TikTok e YouTube quando gli account sono collegati.
