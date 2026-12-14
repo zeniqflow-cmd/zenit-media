@@ -47,4 +47,6 @@ Lo stesso Reel (stesso MP4 verticale con la voce) esce anche su TikTok e come Yo
 
 **Regalo "Commenta ZEN" fuori da Instagram:** su TikTok e YouTube non c'è il messaggio privato automatico. Il Community manager risponde ai commenti "ZEN": su YouTube con il link diretto al PDF; su TikTok (i link nei commenti non si aprono) con "Il PDF è gratis: scrivi ZEN sotto lo stesso video su Instagram @zeni_thdigital e te lo mando in privato".
 
+**TikTok IN PAUSA (14/12/2026):** il primo tentativo è stato rifiutato da TikTok: "The video URL must be on a domain or URL prefix verified for Windsor's TikTok app" (raw.githubusercontent.com non è verificato). Finché questa riga c'è, il Pubblicatore TikTok e YouTube NON tenta TikTok: scrive nel diario "TikTok in pausa (dominio non verificato)", senza notifica. YouTube funziona (primo Short 14/12, id YypkcbK-fJc).
+
 **Limite noto:** TikTok scarica il video solo da domini verificati per l'app di Windsor. Se rifiuta l'URL di raw.githubusercontent.com, l'esito sarà "errore: dominio non verificato" e va trovata un'altra strada (il Pubblicatore TikTok e YouTube lo scrive nel diario, lo Stratega lo porta a Gianni).
