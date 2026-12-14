@@ -1,4 +1,4 @@
-# Osservatorio Reel virali (Osservatore, ogni mattina alle 6:47)
+# Osservatorio video virali: Instagram, YouTube Shorts, TikTok (Osservatore, ogni mattina alle 6:47)
 
 Scopo (Gianni, 14/12/2026): "sbirciare pagine di finanza personale, trovare Reel virali e applicare gli strumenti di quei video alla pagina. La cosa importante non è farla una volta ma restare costantemente aggiornati."
 Chi lo usa: il Regista (gancio, ritmo, grafica dei Reel), l'Analista e il Redattore (ganci e didascalie), lo Stratega (direttive serali).
