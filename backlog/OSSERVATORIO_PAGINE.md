@@ -19,6 +19,10 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 ## Formato (animazione con personaggio, come Marco e Sara)
 - curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post | https://www.instagram.com/reel/DgFtJj4N2ye/
 
+## TikTok e YouTube Shorts (dal 14/12/2026)
+Gianni vuole Zenith anche su TikTok e YouTube: l'Osservatore guarda anche lì. Ogni giorno 1-2 ricerche (es. "tiktok finanza personale risparmio stipendio", "youtube shorts risparmio budget italiano") con apify--rag-web-browser; i video TikTok si leggono con apify--web-fetch sull'URL del video (like, commenti, didascalia). Se una piattaforma non si apre, scriverlo nel diario e restare su Instagram.
+- (da trovare con la ricerca: pagine italiane di finanza personale su TikTok e canali Shorts, stesse regole della lista)
+
 ## Regole della lista
 - Al massimo 12 pagine. Una pagina che per 7 giorni non porta nessuna idea utile si toglie (scrivilo nel diario).
 - Ogni giorno si può aggiungere 1 pagina nuova trovata con la ricerca (Reel italiani di finanza personale con molti commenti).
