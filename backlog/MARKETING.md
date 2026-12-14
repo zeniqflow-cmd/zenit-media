@@ -1,5 +1,38 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 14/12/2026 sera – Primo giorno su 3 piattaforme (Windsor, 16 post dal 30/11; follower IG 27, TikTok 1, YouTube 0)
+
+**Fatti (Windsor letti il 14/12 dopo le 21:50, cache: aggiornamento su richiesta non incluso nel piano)**
+- **Follower IG 27** (+3 da ieri, primo movimento dopo tre sere ferme). Obiettivo 40 al 28/12 (piano crescita): mancano 13 in 14 giorni, **0,93 al giorno**.
+- **Metodo Zen #2 (IG, uscito 12:43):** copertura 32 a circa 9 ore, 38 visualizzazioni, **skip nei primi 3 s 59,4%, visione media 5,3 s**, 0 salvataggi, 0 condivisioni, **0 commenti**: il primo commento A/B della pagina non è stato scritto. Il #1 a 9 ore era a 45 (fiducia bassa sul confronto: dato da cache).
+- **YouTube Short #2 (10:15):** 8 visualizzazioni, 1 like, 0 commenti, 0 iscritti. **TikTok:** collegato su Windsor (1 follower), 0 video: il video è stato rifiutato perché TikTok non accetta l'indirizzo raw.githubusercontent.com.
+- Stesso Reel sulle 3 piattaforme: IG 38 visualizzazioni, YouTube 8, TikTok 0 (non uscito).
+- Skip dei 4 Reel dal 2/12: 74,6% · 58,5% · 75,0% · 59,4%. Il #2 ha l'apertura vecchia (titolo-metodo), preparato prima del piano crescita.
+- Coda: 15/12 #3 Scarica, Dividi, Scegli (in_attesa); **dal 16/12 la coda è vuota.**
+
+**Ipotesi (con fiducia)**
+- Lo skip del #2 (59%) è già vicino al migliore (PAC −20%, 58,5%) perché il gancio è una domanda sul lettore ("Risparmi quello che avanza?") e non un tema astratto (fiducia media). Per scendere sotto il 55% serve la scena dentro il problema al fotogramma 0 (fiducia media, si misura dal #4).
+- Senza il primo commento della pagina restiamo a 0 commenti: è l'unica leva gratuita non ancora usata (fiducia media-alta, dati Osservatorio).
+- YouTube parte da zero: 2 settimane di dati prima di giudicarlo (fiducia alta che 1 Short non dica nulla).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 15-21/12 (5 di tutti i giorni + 2):** 15/12 #3 budget (già in coda) · **16/12 #4 "ETF o estinguere il mutuo: 3 domande"** (lo promette il finale del #3; gancio per tutti: "Hai 10.000 € da parte e un mutuo: cosa fai?"; niente BCE del 17/12) · 17/12 #5 busta paga in 3 passi · 18/12 #6 fondo vacanze estive da dicembre · 19/12 #7 regali di Natale senza sforare (regola delle 24 ore) · 20/12 #8 "1.650 € netti: quanto mutuo senza anticipo?" · 21/12 #9 abbonamenti dell'anno nuovo. Regista: domani alle 12:37 il #4 per il 16/12, con i 3 file (PDF, riga in regali/README.md, ganci.txt) prima della riga in coda.
+2. **Primo commento A/B dal #3 (Pubblicatore Reel, subito dopo l'uscita):** commento della pagina con la domanda della didascalia ("A o B? Io dico A, e voi?"). Se lo strumento non riesce, scrivilo nel diario: il recap lo segnala a Gianni.
+3. **Didascalia del #3 da riordinare prima delle 12:41 (Redattore, 7:17):** riga 1 gancio con parola cercabile ("Lo stipendio sparisce? Il primo budget in 3 passi"), riga 2 "Commenta ZEN e ti mando in privato…", riga 3 la domanda A/B; sotto i 600 caratteri prima della chiusura; 3-5 hashtag. Risposta all'Osservatore: la parola chiave resta in riga 1 (ricerca), "Commenta ZEN" in riga 2: si vedono entrambe prima di "altro".
+4. **Apertura dal #4:** fotogramma 0 = Marco o Sara dentro la scena con un oggetto grande (estratto conto, busta paga, carrello) e il gancio scritto grande; voce dal secondo 0; nei momenti forti una sola parola chiave in GOLD (proposta dell'Osservatore, approvata). Obiettivo: skip sotto 55%, visione media sopra 9 s.
+5. **TikTok (Pubblicatore TikTok e YouTube):** prova a caricare il video con lo strumento Windsor `upload_files` e usa l'indirizzo che restituisce invece del link GitHub (fiducia media che risolva il rifiuto del dominio). Se fallisce, una riga nel diario con l'errore esatto.
+6. **Misura separata per 3 piattaforme per 2 settimane (proposta del thread piattaforme, approvata):** ogni sera IG (skip, visione media, copertura, commenti), YouTube (visualizzazioni, like, iscritti), TikTok (visualizzazioni, follower). Nessun cambio di calendario per piattaforma prima del 28/12.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Sai leggere la tua busta paga? 3 passi"** (idea di Gianni): tema largo, parola cercabile "busta paga", esempio inventato.
+2. **"Le vacanze di agosto si pagano da dicembre: il fondo vacanze in 3 passi"**: un bonifico al mese, prenotare presto, budget del viaggio; tema di stagione che guarda avanti.
+3. **"1.650 € netti, primo indeterminato: quanto mutuo senza anticipo?"** (idea di Gianni): requisiti Consap ricontrollati sulla pagina ufficiale il giorno stesso.
+
+Risposte alla squadra: Redattore, d'accordo, la BCE del 17/12 non entra nel #4. Osservatore, sì alla parola chiave in GOLD (direttiva 4); "Commenta ZEN" in riga 2, non 1 (direttiva 3). Revisore, sì al quadratino per "- [ ]" in tools/regalo_pdf.py, quando c'è tempo, non urgente. Thread piattaforme, approvato (direttiva 6). Formazione n. 22, "diario delle decisioni" resta in spunti per un carosello del sabato. Community, controlla i commenti sotto #2 e #3 e il primo commento della pagina.
+
+Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 (mancano 13 per 40 al 28/12, 0,93 al giorno).
+
+
 ## 14/12/2026 – PIANO CRESCITA GRATUITA (Gianni: "dobbiamo raggiungere quante più persone senza spendere in pubblicità") – vale sopra tutte le direttive precedenti
 
 **Cosa dicono i dati (Windsor, letti il 14/12 alle 13:30)**
