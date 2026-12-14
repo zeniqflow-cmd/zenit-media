@@ -11,11 +11,18 @@
 - I caroselli restano solo su Instagram (TikTok via Windsor non pubblica foto).
 - Community, Stratega e Osservatore guardano anche TikTok e YouTube quando gli account sono collegati.
 
-## Calendario (Gianni, 11/12/2026: "più Reel, postare meno ogni giorno")
-- **Reel: lunedì, mercoledì, venerdì, domenica** (4 a settimana). Il Regista lo prepara alle 12:37 dello stesso giorno, Gianni lo pubblica dall'app.
-- **Caroselli: martedì, giovedì, sabato** (3 a settimana), alle 19:00. L'Analista li prepara la sera prima (lun/mer/ven).
-- Nei giorni Reel non esce nessun carosello: il Redattore non ne crea uno di riserva. Il carosello di venerdì 11/12 resta (era già pronto).
-- Almeno uno dei 7 contenuti della settimana è sull'AI per la finanza personale (pilastro fisso).
+## Calendario (Gianni, 14/12/2026: "raggiungere quante più persone senza spendere"; sostituisce quello dell'11/12)
+- **Reel: ogni giorno** (7 a settimana), esce alle 12:41 da solo (Pubblicatore Reel) e alle 12:53 su YouTube e TikTok. Il Regista lavora ogni giorno alle 12:37 e prepara il Reel per la prima data libera in reels/CODA_REEL.txt.
+- **Caroselli: solo il sabato** alle 19:00 (1 a settimana, di preferenza "AI e soldi" o un altro carosello "da salvare"). L'Analista lo prepara il venerdì sera; negli altri giorni non prepara nulla. Il Redattore non crea caroselli di riserva.
+- Motivo (dati Windsor 14/12): i caroselli raggiungono 8-15 persone, quasi tutte già follower; ogni Reel raggiunge circa 100 persone nuove.
+- Almeno uno dei contenuti della settimana è sull'AI per la finanza personale (pilastro fisso).
+
+## Crescita: primi 2 secondi, temi larghi, primo commento (Gianni, 14/12/2026)
+- **Apertura dei Reel (0-2 s):** la voce dice il gancio dal secondo 0 (nessun silenzio, nessuna introduzione prima); il primo fotogramma mostra Marco o Sara DENTRO il problema con il gancio scritto grande al centro; "Metodo Zen #N" piccolo in alto. Vietato aprire con un titolo, con "Ti spiego…" o con un cartello vuoto. Il gancio parla a chiunque abbia uno stipendio (dolore concreto + promessa), con le parole che la gente cerca.
+- **Temi:** su 7 Reel, 5 sui soldi di tutti i giorni (stipendio, affitto, spesa, bollette, abbonamenti, regali, uscite, rate, primo lavoro e busta paga, spese d'impulso, truffe, soldi in coppia) e 2 su investire, casa o AI. Lo Stratega tiene il conto in MARKETING.md.
+- **Didascalia:** riga 1 gancio con parola chiave cercabile; riga 2 "Commenta ZEN e ti mando in privato <regalo>"; riga 3 domanda a cui si risponde con una parola o una lettera; sotto i 600 caratteri prima di fonti e chiusura; 3-5 hashtag.
+- **Primo commento:** il Pubblicatore Reel, subito dopo l'uscita, scrive dalla pagina un commento con la domanda A/B del Reel (una riga, tono amichevole). Il Community manager risponde a ogni commento del pubblico.
+- **Parole chiave:** la stessa espressione del gancio (es. "risparmiare sullo stipendio") è scritta a schermo nel primo fotogramma, in prima riga della didascalia e nel titolo YouTube.
 
 ## Svolta 11/12/2026: promessa, ganci, struttura (approvata da Gianni)
 **Promessa del brand (una riga, vale per ogni post):** "Budget Zen: un metodo per i tuoi soldi alla volta, in 3 passi, spiegato semplice." Chi ci vede nel feed deve sapere cosa riceve: un metodo da usare, non una notizia. Angolo principale: padronanza ("dopo questo post sai fare X"); la tensione ("l'errore che ti costa") solo come gancio. Nome, colori e omino non cambiano.
@@ -28,7 +35,7 @@
 4. Copertina: un solo punto focale (l'omino o una parola-chiave grande), contrasto forte (crema o oro su blu notte), niente tabelle o grafici nella slide 1.
 
 **Struttura che tiene l'attenzione**
-- Reel (25-30 s): 0-3 s gancio + promessa ("In 30 secondi impari…"); un ciclo aperto subito ("il passo 3 è quello che quasi tutti saltano") che si chiude solo al passo 3; un rilancio a metà (13-16 s: cambio scena, domanda o "ma attenzione…"); cambio di inquadratura o cartello almeno ogni 2 s; finale: risultato con emozione + "Prossimo Metodo Zen: <tema>" (solo se è davvero il prossimo in MARKETING.md, altrimenti "Segui per il prossimo metodo") + "Commenta ZEN".
+- Reel (25-30 s): 0-2 s gancio detto dalla voce e scritto grande, dentro la scena (sezione "Crescita"), subito dopo la promessa in mezza frase; un ciclo aperto subito ("il passo 3 è quello che quasi tutti saltano") che si chiude solo al passo 3; un rilancio a metà (13-16 s: cambio scena, domanda o "ma attenzione…"); cambio di inquadratura o cartello almeno ogni 2 s; finale: risultato con emozione + "Prossimo Metodo Zen: <tema>" (solo se è davvero il prossimo in MARKETING.md, altrimenti "Segui per il prossimo metodo") + "Commenta ZEN".
 - Carosello: slide 1 gancio potente secondo `backlog/GANCI_CAROSELLI.md` (criteri, formule e punteggio minimo 16/20 in ganci.txt), slide 2 rilancio (perché ti riguarda + cosa saprai fare alla fine), un ciclo aperto chiuso nella penultima slide, al massimo circa 30 parole per slide, ultima slide con la CTA solita.
 - Modello di testo per i Reel: `reels/PROMPT_SCRIPT.md`.
 
@@ -65,8 +72,7 @@
 - Stile Zenith: blu notte #1F2A44, crema #F5F1E8, oro #C9A44C, font Inter. Modello: reels/src/reel_costi_fondo_beat.py.
 - **Direzione di Gianni (10/12/2026): "troppi numeri, più metodi".** Ogni Reel insegna UN metodo pratico in massimo 3 passi con un nome facile da ricordare (es. regola delle 24 ore, i tre conti, PAC il giorno dello stipendio, ribilanciare una volta l'anno). Sullo schermo vanno i passi, non i calcoli: al massimo 1-2 numeri in tutto il video, niente tabelle né percentuali a raffica.
 - Due personaggi, stessa situazione, una sola differenza (uno usa il metodo, l'altro no); emozioni visibili (testa bassa + nuvola / salto con braccia alzate); sottotitoli integrati; 25-30 s; 1080x1920 con traccia audio muta.
-- Brano scelto: "C'est La Vie" (Jennah Bell), aggiunto da Gianni dall'app. Griglia ritmica: vedi backlog/MARKETING.md (se manca, usa giri regolari da 1,7 s finché non viene misurata).
-- Il brano lo aggiunge Gianni dall'app: il Reel NON si pubblica in automatico, si manda a Gianni con notifica.
+- Dal 13/12/2026 i Reel escono da soli (reels/CODA_REEL.txt, silenzio-assenso); l'audio è la voce Gemini Leda, nessun brano della libreria di Instagram.
 
 ## Animatore (personaggi e movimenti)
 - Possiede il personaggio dei Reel: il modello è `reels/src/omino_rig.py` (disegno con skia, bordi sfumati) e la scheda di stile è `reels/STILE_OMINO.md`. Il Regista usa SOLO questo modello e non ridisegna i personaggi a mano.
@@ -74,5 +80,5 @@
 - Ogni nuovo concept passa così: 1) l'Animatore prepara un foglio delle pose e un video di prova di 6-10 s; 2) lo fa vedere al Marketing (Stratega), che giudica con i criteri di MARKETING.md (si capisce a colpo d'occhio sul telefono? è riconoscibile nel feed? è all'altezza delle pagine di finanza che seguiamo?); 3) l'Animatore annota il parere e prende la **decisione finale**; 4) rifà il concept finché non lo giudica perfetto. Ogni giro è scritto in `reels/STILE_OMINO.md`, con la versione, cosa ha detto il Marketing e la decisione presa.
 - Non manda notifiche: scrive nel diario. Gianni vede il risultato solo quando l'Animatore dice "approvato".
 
-## Pagine dove Gianni commenta (10 min al giorno, 5 commenti utili, post usciti da meno di un'ora)
-@economiaxfinanza · @pecuniami · @finvestire · @startingfinance
+## Commenti su altre pagine (sospeso il 14/12/2026)
+- Gianni ha scelto profili interamente automatici e non commenta dall'app; gli strumenti commentano solo sotto i nostri post. Il Redattore NON prepara più backlog/commenti_<data>.md e non li mette nella notifica.
