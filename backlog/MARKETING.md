@@ -1,5 +1,30 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 14/12/2026 – PIANO CRESCITA GRATUITA (Gianni: "dobbiamo raggiungere quante più persone senza spendere in pubblicità") – vale sopra tutte le direttive precedenti
+
+**Cosa dicono i dati (Windsor, letti il 14/12 alle 13:30)**
+- Follower **26**. Ultimi 28 giorni: chi non ci segue ci vede **solo nei giorni dei Reel** (circa 100-110 persone nuove per Reel). I caroselli arrivano a 8-15 persone, quasi tutte già follower: non portano nessuno di nuovo.
+- **Il vero freno è il primo secondo dei Reel.** Instagram fa vedere ogni Reel a circa 100 persone di prova; se lo guardano, lo allarga. Da noi **tra il 59% e il 75% scorre via nei primi 3 secondi** e in media si resta 4,6-8,3 secondi su 30. Per questo ogni Reel si ferma a 110-125 persone, sempre: non è il tema, è l'apertura.
+- Il Reel che ha tenuto di più (3/12, "PAC, giorno 600: borsa −20%. Tutti vendono. Tu cosa fai?") aveva skip 59% e 8,3 s di visione: si apre con una **situazione in corso e una scelta**, non con un titolo.
+- 0 commenti da 18 contenuti. YouTube: primo Short 5 visualizzazioni, 0 iscritti. TikTok in pausa (dominio).
+- Base per la misura (14/12): follower 26 · skip medio Reel 70% · visione media 5,9 s · copertura media Reel 118 · commenti 0.
+
+**Le 5 leve (dal 15/12, misura il 28/12)**
+1. **Un Reel al giorno, 7 su 7. Caroselli: 1 a settimana (sabato), quello "AI e soldi" o un altro "da salvare".** I caroselli costano lavoro e non raggiungono nessuno di nuovo; ogni Reel in più sono circa 100 persone nuove. Regista ogni giorno alle 12:37 (prepara il Reel del giorno dopo), Analista solo il venerdì sera.
+2. **I primi 2 secondi decidono tutto.** Niente titolo, niente "Ti spiego il metodo", niente cartello "Metodo Zen #N" grande all'inizio. Al secondo 0 la voce dice già il gancio e lo schermo mostra la scena: Marco o Sara DENTRO il problema (estratto conto in mano, carrello pieno, telefono con la notifica "saldo basso"), con il gancio scritto grande al centro. "Metodo Zen #N" resta piccolo in alto. Il gancio parla a chiunque abbia uno stipendio, non a chi investe già: "Ti arriva lo stipendio e a metà mese è finito?" invece di "ETF o mutuo?". Obiettivo: skip sotto il 55%, visione media sopra 9 s.
+3. **Temi più larghi, stessa identità ("soldi di tutti i giorni" prima di "investimenti").** Su 7 Reel a settimana: **5 sui soldi di tutti i giorni** (stipendio, affitto, spesa, bollette, abbonamenti, regali, uscite con gli amici, rate del telefono, primo lavoro e busta paga, perché spendiamo d'impulso, truffe online, soldi in coppia), **2 su investire, casa o AI**. Il tono resta Zenith: metodo in 3 passi, Marco e Sara, nessuna promessa. Stagione (Gianni, 14/12: "non solo tredicesima e regali"): i temi di Natale sono al massimo 1 Reel su 3; gli altri guardano avanti, per esempio **pianificare le vacanze estive da dicembre** (fondo vacanze con un bonifico al mese, prenotare presto, budget del viaggio), buoni propositi e "gennaio senza sorprese", saldi senza sforare, bollette dell'inverno, rinnovi e abbonamenti dell'anno nuovo. Date e norme solo verificate su fonte primaria, altrimenti fuori.
+4. **Il primo commento lo mettiamo noi, e "Commenta ZEN" va in prima riga.** Il Pubblicatore Reel, subito dopo l'uscita, scrive dalla pagina il primo commento con la domanda A/B ("A o B? Io dico B, e voi?"). Didascalia: prima riga = gancio con la parola che la gente cerca (es. "Come risparmiare sullo stipendio"); seconda riga = "Commenta ZEN e ti mando in privato <regalo>"; terza = domanda a cui si risponde con UNA parola o lettera. Sotto i 600 caratteri prima delle fonti; 3-5 hashtag. Obiettivo: almeno 1 commento del pubblico per Reel.
+5. **Parole cercabili ovunque (SEO gratis).** Le stesse parole chiave del gancio vanno scritte a schermo nel primo fotogramma, nella prima riga della didascalia e nel titolo YouTube (es. "Come risparmiare sullo stipendio in 3 passi | Metodo Zen #4"). Instagram e YouTube leggono il testo a schermo e la prima riga.
+
+**Cosa NON facciamo (e perché)**
+- Commenti a mano su pagine più grandi e collaborazioni: servono una persona che li faccia dall'app ogni giorno, e Gianni ha scelto profili interamente automatici. Gli strumenti che abbiamo commentano solo sotto i nostri post. Il Redattore non prepara più i commenti da copiare.
+- Pubblicità a pagamento, concorsi, "segui per segui": esclusi.
+- Reel più lunghi di 30 s: restano 25-30 s (regola del progetto).
+
+**Misura (Stratega, ogni sera una riga, bilancio il 28/12)**
+Per ogni Reel: skip nei primi 3 s, visione media, copertura, copertura dei non follower, commenti, condivisioni. Il 28/12 confronto con la base del 14/12. Obiettivi a 2 settimane: skip medio sotto 55%, visione media sopra 9 s, copertura media Reel sopra 200, almeno 1 Reel sopra 500, almeno 1 commento del pubblico per Reel, follower 40. Se lo skip non scende sotto il 60% dopo 7 Reel, si cambia il modo di aprire (prima frase, prima immagine), non il tema.
+
+
 ## 13/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24) + bilancio della settimana
 
 **Fatti (dati Windsor letti il 13/12 dopo le 21:47, cache vuota)**
