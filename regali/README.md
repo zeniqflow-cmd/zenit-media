@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 17/12/2026 | Reel Metodo Zen #5: Quanto ti presta la banca? Rata, Anni, Anticipo (mutuo dallo stipendio) | [Quanto ti presta la banca? La tabella dal tuo stipendio (PDF)](2026-12-17_quanto_ti_presta_mutuo.pdf) |
 | 13/12/2026 | Reel Metodo Zen #3: Scarica, Dividi, Scegli (il primo budget mensile) | [Il primo budget mensile in 3 passi (PDF)](2026-12-13_scarica_dividi_scegli.pdf) |
 | 12/12/2026 | Reel Metodo Zen #2: Scegli, Programma, Dimentica (il bonifico del giorno dello stipendio) | [Scegli, Programma, Dimentica: la checklist del risparmio automatico (PDF)](2026-12-12_bonifico_stipendio.pdf) |
 | 12/12/2026 | "Da lunedì inizio a risparmiare": il metodo in 3 passi | [Il risparmio che parte da solo: impostalo in 10 minuti (PDF)](2026-12-12_da_lunedi.pdf) |

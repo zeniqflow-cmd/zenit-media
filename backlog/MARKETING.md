@@ -1,5 +1,22 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 15/12/2026 – Serie "Quanto ti presta la banca?" e CTA personale (Gianni, vale sopra le direttive precedenti su CTA e calendario 15-22/12)
+
+**Perché.** Gianni: "La gente commenta poco. Un'idea: mostrare quanto le banche potrebbero dare e a che rata, con che condizioni." Finora l'unico beneficio di un commento era il PDF. Da oggi ogni Reel promette una **risposta personale** in cambio di un dato semplice (regole: REGOLE_ZENITH.md, "Commentare conviene a chi commenta"; modelli: backlog/RISPOSTE_PERSONALI.md). Gianni: "Non posticipare i Reel già pronti, ma applica lo stesso principio anche a quelli già programmati."
+
+**Calendario Reel 15-22/12 (date dei Reel già pronti invariate):**
+- 15/12 #3 Scarica, Dividi, Scegli (pronto, video invariato): didascalia riga 2 aggiornata → "Commenta ZEN e scrivi il desiderio che vuoi ridurre: ti rispondo con un primo passo su misura…".
+- 16/12 #4 ETF o estinguere il mutuo (Regista oggi 12:37): CTA "Commenta ZEN con il TAEG del tuo mutuo e gli anni che mancano: ti dico quanti interessi eviti ogni 1.000 € rimborsati prima".
+- **17/12 #5 "Quanto ti presta la banca?" puntata 1: Rata, Anni, Anticipo (pronto, in coda).** Stipendio tipo 1.300 € netti → circa 80.000 € di mutuo in 25 anni (TAEG medio ottobre 2026 4,16%, Banca d'Italia). CTA "Commenta ZEN con il tuo stipendio netto: ti rispondo con la tua rata indicativa" + PDF con la tabella stipendio → mutuo/prestito.
+- 18/12 #6 Fondo vacanze estive da dicembre: CTA "Commenta ZEN con quanto costa il viaggio e quando parti: ti dico quanto mettere da parte al mese".
+- 19/12 #7 Regali di Natale senza sforare: CTA "Commenta ZEN con il tuo budget e quante persone: ti rispondo con la divisione a fasce".
+- 20/12 #8 "Quanto ti presta la banca?" puntata 2: 1.650 € netti, mutuo senza anticipo (idea di Gianni del 14/12, stessa data).
+- 21/12 #9 Abbonamenti dell'anno nuovo: CTA "Commenta ZEN con i tuoi abbonamenti: ti dico quanto spendi in un anno".
+- 22/12 #10 Busta paga in 3 passi (spostata dal 17/12 per far posto alla serie): CTA "Commenta ZEN con la voce della busta paga che non capisci: ti spiego cos'è".
+- Dopo il 22/12 la serie esce 1 volta a settimana (idee in REGOLE_ZENITH.md).
+
+**Misura (Stratega):** commenti del pubblico per Reel con il dato personale, separati dai "ZEN" semplici; obiettivo al 28/12 almeno 3 commenti sotto il #5. Community: risposte personali scritte e tempo medio di risposta.
+
 ## 14/12/2026 sera – Primo giorno su 3 piattaforme (Windsor, 16 post dal 30/11; follower IG 27, TikTok 1, YouTube 0)
 
 **Fatti (Windsor letti il 14/12 dopo le 21:50, cache: aggiornamento su richiesta non incluso nel piano)**

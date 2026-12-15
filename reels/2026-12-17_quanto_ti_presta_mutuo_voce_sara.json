@@ -1,0 +1,166 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.76,
+  9.765,
+  15.935,
+  21.11,
+  28.245,
+  30.375,
+  32.575,
+  35.825
+ ],
+ "subs": [
+  [
+   0.0,
+   3.47,
+   "1.300 € al mese: quanto ti presta la banca?"
+  ],
+  [
+   3.47,
+   5.76,
+   "Lo calcoli da solo, in 3 passi."
+  ],
+  [
+   5.76,
+   7.265,
+   "Passo 1: la rata."
+  ],
+  [
+   7.265,
+   9.765,
+   "Al massimo un terzo dello stipendio netto."
+  ],
+  [
+   9.765,
+   13.595,
+   "Passo 2: gli anni. In 25 anni, ai tassi di oggi…"
+  ],
+  [
+   13.595,
+   15.935,
+   "…sono circa 80.000 € di mutuo."
+  ],
+  [
+   15.935,
+   17.44,
+   "Bastano per comprare casa?"
+  ],
+  [
+   17.44,
+   21.11,
+   "Ma attenzione: la banca non ti presta tutto."
+  ],
+  [
+   21.11,
+   22.615,
+   "Passo 3: l'anticipo."
+  ],
+  [
+   22.615,
+   25.065,
+   "Di solito un quinto della casa lo metti tu."
+  ],
+  [
+   25.065,
+   28.245,
+   "Più notaio e perizia. E confronta il TAEG."
+  ],
+  [
+   28.245,
+   30.375,
+   "Rata, anni, anticipo."
+  ],
+  [
+   30.375,
+   32.575,
+   "Entri in banca con i tuoi numeri."
+  ],
+  [
+   32.575,
+   35.825,
+   "Commenta ZEN con il tuo stipendio: ti dico la tua rata."
+  ]
+ ],
+ "b1": [
+  3.47,
+  1.505,
+  3.83,
+  1.505,
+  1.505,
+  1.065,
+  1.1,
+  1.625
+ ],
+ "b2": [
+  4.32,
+  3.004,
+  4.627,
+  3.881,
+  3.955,
+  1.598,
+  1.65,
+  2.438
+ ],
+ "frasi": [
+  [
+   "1.300 € al mese: quanto ti presta la banca?",
+   3.39
+  ],
+  [
+   "Lo calcoli da solo, in 3 passi.",
+   2.01
+  ],
+  [
+   "Passo 1: la rata.",
+   1.4
+  ],
+  [
+   "Al massimo un terzo dello stipendio netto.",
+   2.22
+  ],
+  [
+   "Passo 2: gli anni. In 25 anni, ai tassi di oggi…",
+   3.75
+  ],
+  [
+   "…sono circa 80.000 € di mutuo.",
+   2.06
+  ],
+  [
+   "Bastano per comprare casa?",
+   1.38
+  ],
+  [
+   "Ma attenzione: la banca non ti presta tutto.",
+   3.39
+  ],
+  [
+   "Passo 3: l'anticipo.",
+   0.71
+  ],
+  [
+   "Di solito un quinto della casa lo metti tu.",
+   2.37
+  ],
+  [
+   "Più notaio e perizia. E confronta il TAEG.",
+   2.9
+  ],
+  [
+   "Rata, anni, anticipo.",
+   1.85
+  ],
+  [
+   "Entri in banca con i tuoi numeri.",
+   1.5
+  ],
+  [
+   "Commenta ZEN con il tuo stipendio: ti dico la tua rata.",
+   2.97
+  ]
+ ]
+}
