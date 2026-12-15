@@ -1,4 +1,4 @@
-# Idee per Reel dalle lezioni (Yale e MIT)
+# Idee per Reel dalle lezioni (Yale, MIT e Paolo Coletti)
 
 Regole in backlog/REGOLE_ZENITH.md, sezione "Formazione nei Reel" (Gianni, 15/12/2026): 2 Reel su 7 partono da qui.
 - La **Formazione** aggiunge 2 idee per ogni lezione nuova, IN CIMA alla lista, nel formato qui sotto.
