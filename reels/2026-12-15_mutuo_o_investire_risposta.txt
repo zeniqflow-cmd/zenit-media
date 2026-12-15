@@ -1,0 +1,6 @@
+Modello di risposta personale per il Metodo Zen #4 (Community manager; da spostare in backlog/RISPOSTE_PERSONALI.md quando esiste su main)
+Dato chiesto: il tasso (o TAEG) del mutuo, in %. Mai IBAN, nome della banca o altri dati.
+Calcolo (in Python, mai a mente): interessi del primo anno risparmiati per 1.000 € anticipati ≈ 1.000 × tasso annuo. Es. 3,5% -> circa 35 € il primo anno, e il risparmio continua negli anni seguenti finché dura il mutuo.
+Risposta: "Con un tasso del X%, ogni 1.000 € anticipati ti fanno risparmiare circa Y € di interessi il primo anno (calcolo indicativo: il conto preciso, con eventuali spese, lo chiedi alla banca). Prima però guarda le altre 2 domande: fondo emergenze e tempo 😉 Esempio didattico. Non è consulenza finanziaria."
+Mai dire se conviene anticipare o investire: la scelta resta sua.
+Se manca il dato o è ambiguo: "Mi scrivi il tasso annuo del tuo mutuo (per esempio 3,5%)?"

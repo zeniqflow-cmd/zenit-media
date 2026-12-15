@@ -48,7 +48,7 @@ def synth(text, voice, model, cache, trim=True):
     np.save(path, au); return au
 
 
-def anchors(au, texts, model="gemini-flash-latest"):
+def anchors(au, texts, model=os.environ.get("MODELLO_ANCORE", "gemini-flash-latest")):  # se 503: MODELLO_ANCORE=gemini-flash-lite-latest
     """Secondi di inizio di ogni frase nell'audio, chiesti a un modello Gemini che ascolta (stima, +-0,5 s)."""
     import io
     buf = io.BytesIO(); sf.write(buf, au, SR, format="WAV"); b64 = base64.b64encode(buf.getvalue()).decode()
