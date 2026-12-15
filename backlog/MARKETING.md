@@ -17,6 +17,13 @@
 
 **Misura (Stratega):** commenti del pubblico per Reel con il dato personale, separati dai "ZEN" semplici; obiettivo al 28/12 almeno 3 commenti sotto il #5. Community: risposte personali scritte e tempo medio di risposta.
 
+## 15/12/2026 – Via i caroselli, la Formazione entra nei Reel (decisione di Gianni, vale sopra le direttive precedenti sui caroselli)
+
+- **Caroselli eliminati** (Gianni: "non va virale e nessuno resta per leggerlo"). Spenti il Pubblicatore delle 19:00 e l'Analista del venerdì; il sabato non esce più nessun carosello. Le direttive passate su caroselli, slide e "AI e soldi" in formato carosello non valgono più. Il pilastro AI resta, dentro i Reel.
+- **2 Reel su 7 dalle lezioni di Yale e MIT** (regole: REGOLE_ZENITH.md, "Formazione nei Reel"; idee pronte in `formazione/IDEE_REEL.md`). La Formazione lavora il mercoledì e la domenica solo su temi utili ai Reel (debiti e prestiti, TAEG e costo del credito, budget, risparmio, comportamento con i soldi, casa) e scrive 2 idee per Reel per ogni lezione.
+- **Regalo PDF con le fonti:** chi riceve il PDF di un Reel nato da una lezione trova il link alla lezione originale con il video e la trascrizione.
+- **Stratega:** nel calendario settimanale indica quali 2 giorni usano un'idea di IDEE_REEL.md; ogni sera, nel recap, segna se il Reel del giorno viene da una lezione. Il 28/12 confronta i Reel "da lezione" con gli altri (skip, visione media, commenti): se non fanno meglio né peggio, si tengono perché danno sostanza; se fanno peggio, si propone a Gianni di ridurli.
+
 ## 14/12/2026 sera – Primo giorno su 3 piattaforme (Windsor, 16 post dal 30/11; follower IG 27, TikTok 1, YouTube 0)
 
 **Fatti (Windsor letti il 14/12 dopo le 21:50, cache: aggiornamento su richiesta non incluso nel piano)**
@@ -49,7 +56,6 @@ Risposte alla squadra: Redattore, d'accordo, la BCE del 17/12 non entra nel #4. 
 
 Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 (mancano 13 per 40 al 28/12, 0,93 al giorno).
 
-
 ## 14/12/2026 – PIANO CRESCITA GRATUITA (Gianni: "dobbiamo raggiungere quante più persone senza spendere in pubblicità") – vale sopra tutte le direttive precedenti
 
 **Cosa dicono i dati (Windsor, letti il 14/12 alle 13:30)**
@@ -79,7 +85,6 @@ Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 (mancano 13 per 40 al 28/1
 
 **Misura (Stratega, ogni sera una riga, bilancio il 28/12)**
 Per ogni Reel: skip nei primi 3 s, visione media, copertura, copertura dei non follower, commenti, condivisioni. Il 28/12 confronto con la base del 14/12. Obiettivi a 2 settimane: skip medio sotto 55%, visione media sopra 9 s, copertura media Reel sopra 200, almeno 1 Reel sopra 500, almeno 1 commento del pubblico per Reel, follower 40. Se lo skip non scende sotto il 60% dopo 7 Reel, si cambia il modo di aprire (prima frase, prima immagine), non il tema.
-
 
 ## 13/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24) + bilancio della settimana
 
@@ -644,7 +649,6 @@ Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 1
 3. **"Quanti mesi di spese hai da parte?"** (1-2/12): fondo emergenze in 3 livelli (3, 6, 12 mesi) su uno stipendio di esempio, collegato a Sara della tredicesima. Domanda: "Scrivi il numero dei mesi".
 
 Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 (mancano 22 per 40, 7 per 25, al 3/12).
-
 
 ## 27/11/2026 sera – Analisi dati (Windsor, 14 post dal 16/11, follower oggi: 16)
 

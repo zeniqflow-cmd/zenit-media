@@ -1,19 +1,18 @@
 # Regole operative ZenithDigital (lette da tutte le attività automatiche)
 
 ## Squadra
-- Osservatore (6:47, Reel virali di altre pagine in backlog/OSSERVATORIO.md), Redattore (7:17, unica notifica del mattino), Regista (12:37 lun/mer/ven/dom, Reel), Revisore (18:31, può bloccare il post), Pubblicatore (19:00), Formazione (19:43), Stratega + recap (21:47, unica notifica della sera), Analista (22:23 lun/mer/ven, carosello del giorno dopo), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
+- Osservatore (6:47, Reel virali di altre pagine in backlog/OSSERVATORIO.md), Redattore (7:17, unica notifica del mattino), Regista (12:37 ogni giorno, Reel), Pubblicatore Reel (12:41), Pubblicatore TikTok e YouTube (12:53), Revisore (18:31, controlla il Reel preparato oggi e può bloccarlo), Formazione (19:43 mercoledì e domenica, lezioni Yale/MIT trasformate in idee per Reel), Stratega + recap (21:47, unica notifica della sera), Community manager (22:43), Animatore (su richiesta di Gianni o del Regista: personaggi e movimenti dei Reel).
 - Notifiche a Gianni SOLO da Redattore, Regista e Stratega+recap. Tutti gli altri scrivono esiti e problemi nel diario: il recap serale li riporta.
-- PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Regista, Analista, Redattore e Stratega leggono anche la sezione più recente di backlog/OSSERVATORIO.md (tecniche dei Reel virali da adattare, mai da copiare). Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
+- PRIMA di lavorare, ognuno legge backlog/MARKETING.md e applica le direttive dello Stratega. Regista, Redattore e Stratega leggono anche la sezione più recente di backlog/OSSERVATORIO.md (tecniche dei Reel virali da adattare, mai da copiare). Dopo il lavoro, ognuno aggiunge in fondo a backlog/DIARIO_SQUADRA.md una riga: data, ruolo, cosa ha fatto, un dubbio o una proposta per gli altri.
 
 ## Piattaforme (Gianni, 14/12/2026: "non ci limitiamo a IG, anche TikTok e YouTube")
 - Ogni Reel Metodo Zen esce anche su **TikTok** e come **YouTube Short**, in automatico con il "Pubblicatore TikTok e YouTube" delle 12:53, appena Gianni collega gli account su Windsor. Regole e formato dei testi: reels/README_CODA_REEL.md, sezione "Altre piattaforme".
 - Chi prepara un Reel scrive anche `<base>_tiktok.txt` e `<base>_youtube.txt`. Stesse regole di sempre: italiano, 1-2 numeri, niente promesse di guadagno, niente titoli o fondi, disclaimer IA e "Non è consulenza finanziaria.".
-- I caroselli restano solo su Instagram (TikTok via Windsor non pubblica foto).
 - Community, Stratega e Osservatore guardano anche TikTok e YouTube quando gli account sono collegati.
 
 ## Calendario (Gianni, 14/12/2026: "raggiungere quante più persone senza spendere"; sostituisce quello dell'11/12)
 - **Reel: ogni giorno** (7 a settimana), esce alle 12:41 da solo (Pubblicatore Reel) e alle 12:53 su YouTube e TikTok. Il Regista lavora ogni giorno alle 12:37 e prepara il Reel per la prima data libera in reels/CODA_REEL.txt.
-- **Caroselli: solo il sabato** alle 19:00 (1 a settimana, di preferenza "AI e soldi" o un altro carosello "da salvare"). L'Analista lo prepara il venerdì sera; negli altri giorni non prepara nulla. Il Redattore non crea caroselli di riserva.
+- **Caroselli: ELIMINATI dal 15/12/2026** (Gianni: "il carosello lo eliminiamo, non va virale e nessuno resta per leggerlo"). Nessuno prepara, revisiona o pubblica caroselli; il Pubblicatore delle 19:00 e l'Analista sono spenti. Le parti di queste regole sui caroselli restano solo come archivio.
 - Motivo (dati Windsor 14/12): i caroselli raggiungono 8-15 persone, quasi tutte già follower; ogni Reel raggiunge circa 100 persone nuove.
 - Almeno uno dei contenuti della settimana è sull'AI per la finanza personale (pilastro fisso).
 
@@ -33,6 +32,14 @@ Gianni: "Ci sono attività che soddisfano un bisogno dei follower? La gente comm
 - A schermo al massimo 2 numeri (stipendio tipo e importo indicativo); il resto (TAEG, fonte) in piccolo e in didascalia.
 - Puntate: 1 a settimana dopo le prime due. Idee: mutuo senza anticipo con garanzia pubblica per giovani (requisiti solo dalla pagina Consap/MEF del giorno), prestito per l'auto, mutuo in due stipendi, rata o affitto, quanto costa davvero una finanziaria a rate.
 
+## Formazione nei Reel (Gianni, 15/12/2026: "usiamo i contenuti di Yale e MIT, 2 Reel su 7")
+- **2 Reel su 7 nascono da una lezione** letta dalla Formazione: il mercoledì Open Yale Courses o MIT OpenCourseWare, la domenica un video di Paolo Coletti (ricercatore di finanza alla Libera Università di Bolzano, canale YouTube; aggiunto da Gianni il 15/12: "riporta dati importanti fatti bene"). I dati di Coletti si usano solo dopo averli ricontrollati sulla fonte primaria. Le idee pronte sono in `formazione/IDEE_REEL.md`: ognuna ha il gancio, i 3 passi, la lezione con i link (pagina con il video e trascrizione) e i fatti già controllati.
+- **Regista:** prima di scegliere il tema, conta quanti dei Reel con data negli ultimi 7 giorni di reels/CODA_REEL.txt (passati e in coda) compaiono in una riga `usata:` di `formazione/IDEE_REEL.md`. Se sono meno di 2, il Reel di oggi DEVE partire da un'idea "libera" di `formazione/IDEE_REEL.md` (la più adatta al calendario dello Stratega). Il Reel resta un Metodo Zen normale: gancio di massimo 8 parole sui soldi di tutti i giorni, 3 passi, Marco e Sara, 1-2 numeri al massimo, stessa CTA delle altre sezioni. La lezione è la base solida del metodo, non il tema: niente nomi di professori nel gancio, al massimo una riga a voce ("Lo spiega un corso del MIT") e la fonte scritta in didascalia.
+- Conta per la proporzione 5+2: un'idea su debiti, prestiti, budget o comportamento con i soldi vale come "soldi di tutti i giorni".
+- **Segno:** il Regista scrive sotto l'idea usata in `formazione/IDEE_REEL.md` la riga `usata: <data di uscita> <file del Reel>` e cambia il suo stato da `libera` a `usata`; nella didascalia, tra le fonti, scrive `Lezione: <titolo>, <professore>, <università>`.
+- **Regalo PDF con le fonti video:** nel PDF di un Reel nato da una lezione c'è una sezione finale "## Vuoi approfondire? La lezione originale" con titolo della lezione, professore, università, il link alla pagina della lezione con il video (riga `Video: <link>`) e, se c'è, il link della trascrizione (`Trascrizione: <link>`). tools/regalo_pdf.py rende cliccabili le righe con un link. Anche i dati italiani usati hanno la loro riga con il link alla fonte primaria.
+- La Formazione scrive solo idee per Reel (niente più idee per caroselli). Il 28/12 lo Stratega confronta i Reel nati da una lezione con gli altri (skip, visione media, commenti) e lo scrive nel recap.
+
 ## Crescita: primi 2 secondi, temi larghi, primo commento (Gianni, 14/12/2026)
 - **Apertura dei Reel (0-2 s):** la voce dice il gancio dal secondo 0 (nessun silenzio, nessuna introduzione prima); il primo fotogramma mostra Marco o Sara DENTRO il problema con il gancio scritto grande al centro; "Metodo Zen #N" piccolo in alto. Vietato aprire con un titolo, con "Ti spiego…" o con un cartello vuoto. Il gancio parla a chiunque abbia uno stipendio (dolore concreto + promessa), con le parole che la gente cerca.
 - **Temi:** su 7 Reel, 5 sui soldi di tutti i giorni (stipendio, affitto, spesa, bollette, abbonamenti, regali, uscite, rate, primo lavoro e busta paga, spese d'impulso, truffe, soldi in coppia) e 2 su investire, casa o AI. Temi di stagione sì, ma non uno solo: anche quelli che si preparano in anticipo (es. vacanze estive pianificate da dicembre). Lo Stratega tiene il conto in MARKETING.md.
@@ -42,9 +49,9 @@ Gianni: "Ci sono attività che soddisfano un bisogno dei follower? La gente comm
 
 ## Svolta 11/12/2026: promessa, ganci, struttura (approvata da Gianni)
 **Promessa del brand (una riga, vale per ogni post):** "Budget Zen: un metodo per i tuoi soldi alla volta, in 3 passi, spiegato semplice." Chi ci vede nel feed deve sapere cosa riceve: un metodo da usare, non una notizia. Angolo principale: padronanza ("dopo questo post sai fare X"); la tensione ("l'errore che ti costa") solo come gancio. Nome, colori e omino non cambiano.
-- Serie riconoscibili: i Reel si chiamano "Metodo Zen #N" (numero progressivo, scritto piccolo in alto nel primo fotogramma e nella prima riga della didascalia); i caroselli AI si chiamano "AI e soldi".
+- Serie riconoscibili: i Reel si chiamano "Metodo Zen #N" (numero progressivo, scritto piccolo in alto nel primo fotogramma e nella prima riga della didascalia); (i caroselli "AI e soldi" sono sospesi con tutti i caroselli).
 
-**Laboratorio dei ganci (Analista, Regista, Redattore se crea un post): file `ganci.txt` nella cartella del post o accanto al Reel (`reels/<data>_<slug>_ganci.txt`).**
+**Laboratorio dei ganci (Regista): file `ganci.txt` nella cartella del post o accanto al Reel (`reels/<data>_<slug>_ganci.txt`).**
 1. Scrivi 10 ganci con meccanismi diversi, ognuno etichettato: errore comune, domanda diretta, contrasto prima/dopo, mito da smontare, sfida ("scommetto che…"), storia in una riga, numero sorprendente, "se fai X, fermati", promessa di metodo ("in 3 passi…"), curiosità ("quasi nessuno sa che…").
 2. Scarta (con il motivo) quelli che svelano già la risposta, quelli che promettono guadagni e quelli con un dato non verificato.
 3. Scegli i 3 migliori e poi 1, con una riga sul perché. Il gancio scelto: massimo 8 parole sulla copertina, si capisce in 1 secondo sul telefono.
@@ -74,10 +81,10 @@ Gianni: "Ci sono attività che soddisfano un bisogno dei follower? La gente comm
 
 ## Pubblico e tono
 - Investitori e risparmiatori italiani, soprattutto giovani.
-- **Pilastro fisso (Gianni, 11/12/2026): l'AI per ottimizzare e automatizzare la finanza personale**, in Reel e caroselli, almeno una volta a settimana. Solo strumenti e funzioni verificati su fonti ufficiali; l'AI aiuta a capire e organizzare, non sceglie investimenti né promette guadagni. Concetti di alta finanza spiegati in modo semplice: forti ma chiari. Mai consigli "da bambini".
+- **Pilastro fisso (Gianni, 11/12/2026): l'AI per ottimizzare e automatizzare la finanza personale**, nei Reel, almeno una volta a settimana. Solo strumenti e funzioni verificati su fonti ufficiali; l'AI aiuta a capire e organizzare, non sceglie investimenti né promette guadagni. Concetti di alta finanza spiegati in modo semplice: forti ma chiari. Mai consigli "da bambini".
 - Numeri sempre ricalcolati in Python; scenari ipotetici dichiarati come tali. Mai promesse di guadagno ("da 10k a 100k" solo come esempio matematico con ipotesi e rischi esplicitati).
 
-## Ogni post (carosello o Reel)
+## Ogni Reel
 - Didascalia con DOMANDA da commentare (1 riga, specifica, facile) + "Commenta ZEN e ti mando in privato il regalo: <titolo PDF>".
 - Regalo: PDF didattico specifico del post, generato con `python3 tools/regalo_pdf.py regali/src_<data>_<slug>.txt regali/<data>_<slug>.pdf`, aggiunto IN CIMA alla tabella di regali/README.md.
 - Hashtag: 5-8, specifici, tutti con #. Le parole chiave nella prima riga contano di più (vedi MARKETING.md).
