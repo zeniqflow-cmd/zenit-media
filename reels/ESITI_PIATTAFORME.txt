@@ -2,3 +2,4 @@
 # AAAA-MM-GG | video | piattaforma | esito
 2026-12-14 | 2026-12-12_bonifico_stipendio_voce_sara.mp4 | youtube | pubblicato 10:15 id YypkcbK-fJc
 2026-12-14 | 2026-12-12_bonifico_stipendio_voce_sara.mp4 | tiktok | errore: TikTok refused the video URL (dominio raw.githubusercontent.com non verificato per l'app TikTok di Windsor)
+2026-12-15 | 2026-12-13_scarica_dividi_scegli_voce_sara.mp4 | youtube | pubblicato 12:54 id r12c8Lfj0uI
