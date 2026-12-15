@@ -1,5 +1,7 @@
 # Coda di pubblicazione
 
+> **Caroselli eliminati dal 15/12/2026 (decisione di Gianni).** Il Pubblicatore delle 19:00 è spento e nessuno prepara più post in questa cartella. Il file resta come archivio.
+
 Ogni post vive in `posts/AAAA-MM-GG_slug/` con:
 - `01.jpg … NN.jpg` (1080x1350), `didascalia.txt`
 - `stato.txt`, la prima riga è lo stato:

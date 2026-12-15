@@ -1,6 +1,6 @@
 # Genera un PDF "regalo" in stile Zenith da un file di testo semplice:
 # riga 1 titolo, riga 2 sottotitolo, poi blocchi separati da riga vuota; "## " = intestazione, "- " = punto elenco.
-import sys
+import sys, re
 from reportlab.lib.pagesizes import A4
 from reportlab.pdfgen import canvas
 from reportlab.pdfbase import pdfmetrics
@@ -30,6 +30,23 @@ for raw in L[2:]:
         if y<140: c.showPage(); page_bg(); y=H-70  # niente titoli orfani a fondo pagina (proposta Redattore 29/11, approvata dallo Stratega)
         y-=10; c.setFillColorRGB(*GOLD); c.rect(M,y-4,4,20,fill=1,stroke=0); c.setFillColorRGB(*NAVY); c.setFont("B",15); c.drawString(M+14,y,raw[3:]); y-=26; continue
     bullet=raw.startswith("- "); t=raw[2:] if bullet else raw
+    m=re.search(r"https?://\S+",t)
+    if m:  # riga con link (es. "Video: https://..."): testo + link cliccabile spezzato a misura (REGOLE_ZENITH, Formazione nei Reel, 15/12/2026)
+        url=m.group(0).rstrip(".,;)"); pre=t[:m.start()].strip(); x0=M+(18 if bullet else 0); wmax=W-M-x0
+        if bullet: c.setFillColorRGB(*GOLD); c.circle(M+4,y+4,2.6,fill=1,stroke=0)
+        if pre:
+            c.setFillColorRGB(*NAVY); c.setFont("M",11.5)
+            for l in simpleSplit(pre,"M",11.5,wmax): c.drawString(x0,y,l); y-=15
+        c.setFont("R",8.5); c.setFillColorRGB(0.12,0.33,0.62); chunk=""
+        chunks=[]
+        for ch in url:
+            if pdfmetrics.stringWidth(chunk+ch,"R",8.5)>wmax: chunks.append(chunk); chunk=""
+            chunk+=ch
+        chunks.append(chunk)
+        for ck in chunks:
+            if y<60: c.showPage(); page_bg(); y=H-70; c.setFont("R",8.5); c.setFillColorRGB(0.12,0.33,0.62)
+            c.drawString(x0,y,ck); c.linkURL(url,(x0,y-3,x0+pdfmetrics.stringWidth(ck,"R",8.5),y+10),relative=0); y-=12
+        y-=4; continue
     c.setFillColorRGB(*NAVY); c.setFont("R",11.5)
     lines=simpleSplit(t,"R",11.5,W-2*M-(18 if bullet else 0))
     for i,l in enumerate(lines):
