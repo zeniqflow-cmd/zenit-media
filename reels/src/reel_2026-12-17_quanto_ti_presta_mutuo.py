@@ -1,7 +1,7 @@
 # Reel "Metodo Zen #5 · Quanto ti presta la banca? #1: Rata, Anni, Anticipo" (15/12/2026) - rig v3.2 (omino_rig.py).
 # Serie "Quanto ti presta la banca?" (Gianni, 15/12/2026): da uno stipendio tipo, quanto mutuo, che rata, che condizioni.
 # Marco guadagna 1.300 EUR netti e non sa quanto puo' chiedere; Sara lo calcola in 3 passi.
-# Numeri a schermo: 1.300 EUR (stipendio) e circa 80.000 EUR (mutuo indicativo). Durata 25 anni detta come condizione.
+# Numeri a schermo e a voce: solo 1.300 EUR (stipendio) e circa 80.000 EUR (mutuo indicativo, calcolato su 25 anni: dettagli nel PDF).
 # Fonti (verificate il 15/12/2026):
 #  - rata entro un terzo del reddito netto e banca che finanzia di solito fino all'80% del valore di perizia:
 #    Banca d'Italia, L'economia per tutti, "Mutuo ipotecario" e "Calcolatore del capitale finanziabile".
@@ -112,29 +112,24 @@ sara = Character(SARA, facing=-1, timeline=[
     (SC[6], "pleased", 0),
     (SC[7], "explain", 0)])
 
-SUBS = [(SC[0], SC[0] + BEAT, "1.300 € al mese: quanto ti presta la banca?"),
-        (SC[0] + BEAT, SC[1], "Lo calcoli da solo, in 3 passi."),
-        (SC[1], SC[1] + BEAT, "Passo 1: la rata."),
-        (SC[1] + BEAT, SC[2], "Al massimo un terzo dello stipendio netto."),
-        (SC[2], SC[2] + BEAT, "Passo 2: gli anni. In 25 anni, ai tassi di oggi…"),
-        (SC[2] + BEAT, SC[3], "…sono circa 80.000 € di mutuo."),
-        (SC[3], SC[3] + BEAT, "Bastano per comprare casa?"),
-        (SC[3] + BEAT, SC[4], "Ma attenzione: la banca non ti presta tutto."),
-        (SC[4], SC[4] + BEAT, "Passo 3: l'anticipo."),
-        (SC[4] + BEAT, SC[4] + 2 * BEAT, "Di solito un quinto della casa lo metti tu."),
-        (SC[4] + 2 * BEAT, SC[5], "Più notaio e perizia. E confronta il TAEG."),
+SUBS = [(SC[0], SC[1], "1.300 € al mese: quanto ti presta la banca?"),
+        (SC[1], SC[2], "Passo 1: la rata, entro un terzo dello stipendio."),
+        (SC[2], SC[2] + BEAT, "Passo 2: gli anni. Con i tassi di oggi…"),
+        (SC[2] + BEAT, SC[3], "…circa 80.000 € di mutuo."),
+        (SC[3], SC[4], "Ma attenzione: la banca non presta tutto."),
+        (SC[4], SC[4] + BEAT, "Passo 3: l'anticipo. Una parte la metti tu."),
+        (SC[4] + BEAT, SC[5], "Più notaio e perizia."),
         (SC[5], SC[6], "Rata, anni, anticipo."),
         (SC[6], SC[7], "Entri in banca con i tuoi numeri."),
-        (SC[7], SC[8], "Commenta ZEN con il tuo stipendio: ti dico la tua rata.")]
+        (SC[7], SC[8], "Commenta ZEN con il tuo stipendio: ti dico la rata.")]
 if VOCE: SUBS = [tuple(x) for x in _v["subs"]]
 for a, b, s in SUBS: assert b - a >= 1.5, s
 SPOKEN = {"1.300 € al mese: quanto ti presta la banca?": "Milletrecento euro al mese: quanto ti presta la banca?",
-          "Lo calcoli da solo, in 3 passi.": "Lo calcoli da solo in tre passi.",
-          "Passo 1: la rata.": "Passo uno: la rata.",
-          "Passo 2: gli anni. In 25 anni, ai tassi di oggi…": "Passo due: gli anni. In venticinque anni, ai tassi di oggi,",
-          "…sono circa 80.000 € di mutuo.": "sono circa ottantamila euro di mutuo.",
-          "Passo 3: l'anticipo.": "Passo tre: l'anticipo.",
-          "Commenta ZEN con il tuo stipendio: ti dico la tua rata.": "Commenta zen con il tuo stipendio: ti dico la tua rata."}
+          "Passo 1: la rata, entro un terzo dello stipendio.": "Passo uno: la rata, entro un terzo dello stipendio.",
+          "Passo 2: gli anni. Con i tassi di oggi…": "Passo due: gli anni. Con i tassi di oggi,",
+          "…circa 80.000 € di mutuo.": "circa ottantamila euro di mutuo.",
+          "Passo 3: l'anticipo. Una parte la metti tu.": "Passo tre: l'anticipo. Una parte la metti tu.",
+          "Commenta ZEN con il tuo stipendio: ti dico la rata.": "Commenta zen con il tuo stipendio: ti dico la rata."}
 
 
 def wrap(s, f, maxw=980):
@@ -208,12 +203,11 @@ def salary_bar(cv, tl, split):
         cv.drawLine(xx, y0 + 10, xx, y0 + h - 10, stroke_paint(CREMA, 4))
         if split > 0.4:
             text(cv, "RATA", x0 + w / 6, y0 + h / 2, 44 * pop(split - 0.4, 0.3), NAVY)
-            text(cv, "1/3", x0 + w / 6, y0 + h + 40, 34 * pop(split - 0.6, 0.3), GOLD)
             text(cv, "vita, spese, risparmio", x0 + w * 2 / 3, y0 + h / 2, 34 * pop(split - 0.5, 0.3), CREMA, "Inter-SemiBold.otf")
 
 
 def years(cv, tl, show_amount):
-    """linea del tempo: i 25 anni si riempiono, poi compare l'importo"""
+    """linea del tempo: la durata si riempie, poi compare l'importo"""
     x0, x1, y = 160, 920, 510
     cv.drawLine(x0, y, x1, y, stroke_paint(SLATE, 14))
     a = _smooth(_clamp(tl / 1.2))
@@ -222,7 +216,7 @@ def years(cv, tl, show_amount):
         xx = x0 + (x1 - x0) * i / 5
         rrect(cv, xx, y, 26, 26, 13, GOLD if i / 5 <= a else SLATE)
     text(cv, "oggi", x0, y + 50, 28, GREY, "Inter-SemiBold.otf")
-    text(cv, "25 anni", x1, y + 50, 28, GREY, "Inter-SemiBold.otf")
+    text(cv, "fine mutuo", x1, y + 50, 28, GREY, "Inter-SemiBold.otf")
     if show_amount > 0:
         k = pop(show_amount, 0.35) * (1 + impact(show_amount - 0.35, 0.05, rise=0.05, decay=7, freq=12))
         text(cv, "≈ 80.000 €", W / 2, 620, max(1, 90 * k), GOLD)
@@ -276,7 +270,7 @@ def frame(cv, t, bg):
         if tl > B1[sc]: tag(cv, W / 2, 680, "LA BANCA NON PRESTA TUTTO", False, size=30)
         figs(cv, t)
     elif sc == 4:                                  # passo 3: anticipo -> chiude il ciclo
-        step_head(cv, 3, "ANTICIPO", "un quinto lo metti tu", tl, " · QUELLO SALTATO")
+        step_head(cv, 3, "ANTICIPO", "una parte la metti tu", tl, " · QUELLO SALTATO")
         house(cv, 290, 590, 1.0, tl - 0.3, 0.62)
         if tl > 1.0:
             a = pop(tl - 1.0, 0.3)
