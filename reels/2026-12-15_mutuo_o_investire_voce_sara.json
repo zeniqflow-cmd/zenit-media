@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.03,
+  8.91,
+  13.79,
+  17.09,
+  20.855,
+  22.965,
+  25.915,
+  29.495
+ ],
+ "subs": [
+  [
+   0.0,
+   3.02,
+   "10.000 € da parte e un mutuo: che fai?"
+  ],
+  [
+   3.02,
+   5.03,
+   "Tre domande, prima di scegliere."
+  ],
+  [
+   5.03,
+   7.19,
+   "Uno: hai un fondo per le emergenze?"
+  ],
+  [
+   7.19,
+   8.91,
+   "Quei soldi non tornano indietro."
+  ],
+  [
+   8.91,
+   10.78,
+   "Due: quanto ti costa il mutuo?"
+  ],
+  [
+   10.78,
+   13.79,
+   "Anticipare dà un risparmio certo, investire no."
+  ],
+  [
+   13.79,
+   17.09,
+   "Ma attenzione: la terza la saltano tutti."
+  ],
+  [
+   17.09,
+   18.595,
+   "Tre: quanti anni puoi aspettare?"
+  ],
+  [
+   18.595,
+   20.855,
+   "Se scende, resisti senza vendere?"
+  ],
+  [
+   20.855,
+   22.965,
+   "Fondo, costo, tempo: poi scegli tu."
+  ],
+  [
+   22.965,
+   25.915,
+   "Così scegli a mente fredda."
+  ],
+  [
+   25.915,
+   29.495,
+   "Commenta ZEN col tasso del mutuo: ti calcolo il risparmio."
+  ]
+ ],
+ "b1": [
+  3.02,
+  2.16,
+  1.87,
+  1.65,
+  1.505,
+  1.055,
+  1.475,
+  1.79
+ ],
+ "b2": [
+  3.772,
+  2.91,
+  3.66,
+  2.475,
+  2.824,
+  1.583,
+  2.213,
+  2.685
+ ],
+ "frasi": [
+  [
+   "10.000 € da parte e un mutuo: che fai?",
+   2.94
+  ],
+  [
+   "Tre domande, prima di scegliere.",
+   1.73
+  ],
+  [
+   "Uno: hai un fondo per le emergenze?",
+   2.08
+  ],
+  [
+   "Quei soldi non tornano indietro.",
+   1.44
+  ],
+  [
+   "Due: quanto ti costa il mutuo?",
+   1.79
+  ],
+  [
+   "Anticipare dà un risparmio certo, investire no.",
+   2.73
+  ],
+  [
+   "Ma attenzione: la terza la saltano tutti.",
+   3.02
+  ],
+  [
+   "Tre: quanti anni puoi aspettare?",
+   1.37
+  ],
+  [
+   "Se scende, resisti senza vendere?",
+   1.98
+  ],
+  [
+   "Fondo, costo, tempo: poi scegli tu.",
+   1.83
+  ],
+  [
+   "Così scegli a mente fredda.",
+   2.67
+  ],
+  [
+   "Commenta ZEN col tasso del mutuo: ti calcolo il risparmio.",
+   3.3
+  ]
+ ]
+}
