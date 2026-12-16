@@ -2,7 +2,7 @@
 
 Piattaforme (Gianni, 14/12/2026: "il lavoro di Zenith non si deve limitare a IG ma anche a TikTok e YouTube"): Instagram, YouTube Shorts, TikTok. Ogni giorno almeno 1 Reel/video per piattaforma.
 
-Come si legge una pagina senza login: Instagram mostra i numeri solo nella pagina di un singolo Reel. Consiglio 15/12: con formats "text" la risposta è 10 volte più corta; il numero attaccato a "N days ago" in fondo è il numero di like.
+Come si legge una pagina senza login: Instagram mostra i numeri solo nella pagina di un singolo Reel. Consiglio 15/12: con formats "text" la risposta è 10 volte più corta. **Correzione 16/12:** il numero in fondo prima di "N days ago" è LIKE + COMMENTI attaccati (es. "115"+"84"+"12 hours ago" = 115 like, 84 commenti); se mancano commenti c'è solo il numero dei like. Nei casi dubbi si separa così: i commenti sono almeno quanti se ne leggono nella pagina; per la certezza si usa formats "html" (due span vicini: like, poi commenti) o l'og:description del risultato di rag-web-browser ("N likes, M comments"). Per la lista dei Reel recenti serve formats "links" (in "text" non compaiono).
 Si apre un Reel della pagina con lo strumento Apify `apify--web-fetch` (formato markdown):
 nella descrizione ci sono like, commenti, data e didascalia; in fondo "More posts from" elenca gli ultimi 9 Reel.
 La copertina si guarda con `apify--screenshot-url` (URL dell'immagine og:image) e poi `get-key-value-store-record`.
@@ -21,18 +21,19 @@ Il profilo (instagram.com/<nome>/) NON funziona senza login: serve sempre un Ree
 Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più recente visto)
 
 ## Finanza personale in italiano (priorità)
-- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/DgK_6MWuAEE/
-- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/Dg8Da50CW_c/
+- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 16/12)
+- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/Dg-lg3rDf8Z/ (visto 16/12)
 - michelemadonnareal | regole di finanza in lista | https://www.instagram.com/reel/Dg7XbOjB3X1/
-- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/Dg7qhxRt8Ag/
+- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/Dg7qhxRt8Ag/ (visto 16/12)
 - (da trovare con la ricerca) startingfinance, ioinvesto, pilloledieconomia, 2cents di Assogestioni
 
 ## Formato (animazione con personaggio, come Marco e Sara)
-- curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post | https://www.instagram.com/reel/DgFtJj4N2ye/
+- curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post; temi generici, non di finanza: solo come modello di formato | https://www.instagram.com/reel/Dg-325WNI1h/ (visto 16/12)
 
 ## YouTube Shorts (canali italiani)
 - Economia Svelata | animazione illustrata, sottotitoli con parole chiave gialle, liste "7 principi" | https://www.youtube.com/shorts/Z2PHvWx0TQY
 - Conti Chiari | omino stilizzato su sfondo crema, mito-domanda + "QUASI…", fonte nel primo fotogramma (aggiunto 15/12) | https://www.youtube.com/shorts/dMlzLXKGgAg
+- C.V.86 (dott.ssa Denise Pannozzo, commercialista) | busta paga e scadenze, grafica blu notte e oro con una cifra grande "in tasca", CTA "seguici per le prossime scadenze" (aggiunto 16/12) | https://www.youtube.com/shorts/h2h9wwK6YWI
 - (da trovare con la ricerca) altri canali italiani di risparmio, budget, ETF e PAC spiegati
 
 ## TikTok (da costruire con la ricerca)

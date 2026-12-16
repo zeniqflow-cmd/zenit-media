@@ -33,7 +33,8 @@ Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/re
 Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/cd41d9314c890bf85caa354aadf11a04_8WhNaFsFC8I.pdf
 
 ## Compra ora, paghi dopo: il tetto in 3 passi
-stato: libera
+stato: usata
+usata: 2026-12-17 2026-12-16_compra_ora_paghi_dopo_voce_sara.mp4 (Metodo Zen #6)
 gancio: Paghi a rate anche le scarpe?
 passi: 1) scrivi tutte le rate "paghi dopo" attive in una nota; 2) fissa un tetto mensile per tutte insieme, deciso a mente fredda; 3) nuova rata solo se ci sta nel tetto, altrimenti aspetti 24 ore.
 perché funziona (dalla lezione): chi prende un prestito breve per la prima volta è "ingenuo": pensa di usarlo una o due volte e poi lo rinnova molte di più. I prestatori lo sanno e costruiscono le offerte su questo.

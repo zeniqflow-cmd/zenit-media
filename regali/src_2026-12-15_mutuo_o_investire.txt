@@ -21,6 +21,7 @@ Il Metodo Zen #4 "Fondo, Costo, Tempo" con la scheda da compilare. Ti servono il
 - [ ] Fisso o variabile? ______ (se è variabile, la rata può cambiare nel tempo)
 - [ ] Interessi risparmiati il primo anno ogni 1.000 € anticipati: circa 1.000 × tasso = ______ €
 - [ ] Ho chiesto alla banca il conteggio per l'estinzione parziale e le eventuali spese: sì / no
+- Per la Banca d'Italia l'estinzione anticipata del mutuo si può fare senza penale (pagina consultata il 15/12/2026). Fonte: https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/mutuo-ipotecario/index.html
 
 ## Domanda 3: Tempo (quanti anni puoi aspettare?)
 - È la domanda che quasi tutti saltano. Un investimento ha bisogno di anni e di nervi saldi: nei periodi in cui il mercato scende, chi vende per paura blocca la perdita.

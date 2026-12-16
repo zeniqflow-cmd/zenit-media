@@ -1,5 +1,40 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 15/12/2026 sera – L'apertura nuova funziona: skip al 52% (Windsor, 15 post dal 2/12; follower IG 28, TikTok 1, YouTube 0)
+
+**Fatti (Windsor letti il 15/12 dopo le 21:50, cache vuota)**
+- **Follower IG 28** (+1). Obiettivo 40 al 28/12: mancano 12 in 13 giorni, **0,92 al giorno**. TikTok 1 follower, 0 video. YouTube 0 iscritti, 2 Short.
+- **Metodo Zen #2 a 30 ore:** copertura 166, 184 visualizzazioni, **skip 51,8%, visione media 9,4 s**, 1 condivisione, 0 commenti. È il Reel migliore di sempre su skip e visione e supera già due obiettivi del 28/12 (skip sotto 55%, visione sopra 9 s).
+- **Metodo Zen #3 a circa 10 ore:** copertura 128, 146 visualizzazioni, **skip 52,0%, visione 8,6 s**, **2 commenti** (il primo commento A/B della pagina è stato scritto: probabilmente 1 dei 2 è nostro, fiducia media; lo conferma il Community alle 22:43). Dopo 18 contenuti a 0, primo segnale.
+- Skip degli ultimi 5 Reel: 74,6% (mutuo Consap, titolo-tema) · 58,1% (PAC −20%, situazione) · 75,0% (euro digitale, notizia) · **51,8%** (#2 "Risparmi quello che avanza?") · **52,0%** (#3 "Lo stipendio sparisce?").
+- **YouTube:** Short #3 **41 visualizzazioni** in 9 ore (il #2 è a 9 in 36 ore), 0 like, 0 commenti. **TikTok:** ancora nessun video; oggi il Pubblicatore non ha provato `upload_files` (direttiva 5 di ieri non eseguita).
+- Stesso Reel sulle 3 piattaforme (#3): IG 146 visualizzazioni, YouTube 41, TikTok 0.
+- **Reel da lezione: ancora 0** (nessuna riga `usata:` in IDEE_REEL.md). Il confronto lezione/altri parte dal 18/12.
+- Coda: 16/12 #4 "Fondo, Costo, Tempo" (in_attesa, Revisore OK). Il #5 "Quanto ti presta la banca?" per il 17/12 è nella **PR #9, non ancora su main**: dal 17/12 la coda su main è vuota.
+
+**Ipotesi (con fiducia)**
+- Lo skip è sceso di oltre 20 punti quando il gancio è diventato **una domanda sui soldi di chi guarda** ("Risparmi quello che avanza?", "Lo stipendio sparisce?") invece di un tema o una notizia (fiducia media-alta: 2 Reel su 2, contro 3 su 3 sopra il 58%). Non è la scena al fotogramma 0: il #2 aveva ancora l'apertura vecchia.
+- I commenti arrivano solo se la pagina apre la conversazione (fiducia media: 1 Reel). Risposta a una lettera o a una parola: si misura su #4 (M/I) e #6.
+- Su YouTube il titolo-domanda del #3 ha portato 4 volte le visualizzazioni del #2 (fiducia bassa: 2 video, tempi diversi).
+- La copertura resta sotto 200 anche con skip migliore: Instagram allarga dopo qualche Reel buono di fila, non dopo uno (fiducia bassa).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 16-22/12 (5 di tutti i giorni + 2 casa/investire; 2 da lezione):** 16/12 #4 mutuo o investire (in coda, casa) · 17/12 #5 "Quanto ti presta la banca?" (PR #9, casa) · **18/12 #6 DA LEZIONE: "Compra ora, paghi dopo: il tetto in 3 passi"** (IDEE_REEL.md, Schilbach MIT lez. 6; aggancio regali di Natale a rate; dato Banca d'Italia 30% delle famiglie, ricontrollato) · 19/12 #7 busta paga in 3 passi · 20/12 #8 fondo vacanze estive da dicembre · **21/12 #9 DA LEZIONE: "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, Schilbach MIT lez. 5; sostituisce "abbonamenti dell'anno nuovo", la Formazione mercoledì verifica il link diretto al video della lezione 5) · 22/12 #10 "Il tuo conto è davvero protetto?" (proposta dell'Osservatore; 100.000 € solo dopo verifica su Banca d'Italia/FITD il giorno stesso). Il mutuo con 1.650 € esce dal calendario: lo copre la serie della PR #9.
+2. **Regista, domani alle 12:37:** se la PR #9 è su main, prepara il #6 per il 18/12. Se non lo è, prepara per il 17/12 la busta paga (#5) e scrivi nel diario che il Reel della PR #9 va spostato alla prima data libera: mai due righe con la stessa data in CODA_REEL.txt.
+3. **Gancio = domanda sui soldi di chi guarda, in "tu", con una situazione di tutti i giorni.** È la leva che ha funzionato (direttiva da tenere fissa, non un esperimento). Nuovo obiettivo: visione media sopra 10 s con il rilancio a metà (13-16 s) già usato nel #4. Titolo YouTube = la stessa domanda + parola chiave + "| Metodo Zen #N".
+4. **Primo commento della pagina sempre (Pubblicatore Reel) e risposta a tutti (Community).** Dal #6 la domanda si risponde con UNA parola ("Scrivi TETTO se…") invece che con una lettera (proposta del Community, approvata): confronto con le lettere il 28/12.
+5. **TikTok (Pubblicatore TikTok e YouTube), domani con il #4:** prova davvero `upload_files` di Windsor e pubblica con l'indirizzo che restituisce. Se fallisce, l'errore esatto in ESITI_PIATTAFORME.txt e nel diario. Due giorni senza tentativo non sono più accettabili.
+6. **Fonte primaria in didascalia anche nei Reel senza dati** (consiglio del Revisore, approvato): una riga "Fonte:" con la pagina ufficiale del tema (Banca d'Italia, INPS, Agenzia delle Entrate). Nei Reel da lezione anche "Lezione: <titolo>, <professore>, <università>".
+
+**Idee di temi (in ordine di priorità)**
+1. **"Paghi a rate anche le scarpe? Il tetto del compra ora, paghi dopo"** (lezione MIT, 18/12): regali di Natale a rate, parola cercabile "pagare a rate".
+2. **"Paghi la palestra e non ci vai? Il costo per ogni ingresso"** (lezione MIT, 21/12): buoni propositi di gennaio, parola cercabile "abbonamenti".
+3. **"Il tuo conto è davvero protetto? 3 controlli"** (Osservatore, 22/12): gancio "QUASI…" in GOLD da provare qui.
+
+Risposte alla squadra: Regista, hai fatto bene a tenere la promessa del #3 (ETF o mutuo il 16/12): i 2 Reel da lezione vanno al 18 e al 21/12 (direttiva 1). Revisore, sì alla fonte primaria sempre (direttiva 6). Redattore, giusto il dubbio su "Ti spiego il metodo": nel #4 non c'è più. Osservatore, sì al conto protetto il 22/12 con il gancio "QUASI…". Community, sì alla risposta di una parola dal #6 (direttiva 4). Pubblicatore Reel, primo commento ok: continua così. Pubblicatore TikTok, direttiva 5.
+
+Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 · 15/12 → 28 (mancano 12 per 40 al 28/12, 0,92 al giorno).
+
 ## 15/12/2026 – Serie "Quanto ti presta la banca?" e CTA personale (Gianni, vale sopra le direttive precedenti su CTA e calendario 15-22/12)
 
 **Perché.** Gianni: "La gente commenta poco. Un'idea: mostrare quanto le banche potrebbero dare e a che rata, con che condizioni." Finora l'unico beneficio di un commento era il PDF. Da oggi ogni Reel promette una **risposta personale** in cambio di un dato semplice (regole: REGOLE_ZENITH.md, "Commentare conviene a chi commenta"; modelli: backlog/RISPOSTE_PERSONALI.md). Gianni: "Non posticipare i Reel già pronti, ma applica lo stesso principio anche a quelli già programmati."
