@@ -53,6 +53,7 @@ Gianni: "Ci sono attività che soddisfano un bisogno dei follower? La gente comm
 - Serie riconoscibili: i Reel si chiamano "Metodo Zen #N" (numero progressivo, scritto piccolo in alto nel primo fotogramma e nella prima riga della didascalia); (i caroselli "AI e soldi" sono sospesi con tutti i caroselli).
 
 **Laboratorio dei ganci (Regista): file `ganci.txt` nella cartella del post o accanto al Reel (`reels/<data>_<slug>_ganci.txt`).**
+0. Prima guarda `backlog/GANCI_REEL.md` (banca ganci, 16/12): se il tema del giorno ha già un gancio con la sua risposta netta, mettilo tra i 10 candidati.
 1. Scrivi 10 ganci con meccanismi diversi, ognuno etichettato: errore comune, domanda diretta, contrasto prima/dopo, mito da smontare, sfida ("scommetto che…"), storia in una riga, numero sorprendente, "se fai X, fermati", promessa di metodo ("in 3 passi…"), curiosità ("quasi nessuno sa che…").
 2. Scarta (con il motivo) quelli che svelano già la risposta, quelli che promettono guadagni e quelli con un dato non verificato.
 3. Scegli i 3 migliori e poi 1, con una riga sul perché. Il gancio scelto: massimo 8 parole sulla copertina, si capisce in 1 secondo sul telefono.
