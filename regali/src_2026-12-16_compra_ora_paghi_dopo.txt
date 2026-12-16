@@ -1,0 +1,41 @@
+Compra ora, paghi dopo: la lista delle rate e il tuo tetto in 3 passi
+Il Metodo Zen #6 "Lista, Tetto, Attesa" con la scheda da compilare. Ti bastano 15 minuti. @zeni_thdigital, dicembre 2026.
+
+## Prima di iniziare
+- "Compra ora, paghi dopo" vuol dire dividere un acquisto in più rate, spesso direttamente alla cassa o nel carrello online. Anche se non ci sono interessi, è un debito.
+- Per la Banca d'Italia lo usava il 4% delle famiglie nel 2022 e il 30% nel 2025, anche se circa due terzi lo usa solo ogni tanto. Fonte: https://www.bancaditalia.it/pubblicazioni/note-stabilita/2026-0050/
+- Il rischio non è la singola rata: è che una tira l'altra. Chi inizia pensa di usarlo una volta sola.
+- Non inserire IBAN, codici o password se usi un assistente AI per fare la lista.
+
+## Passo 1: Lista (tutte le rate attive in una nota)
+- Apri le app dove hai pagato a rate e l'estratto conto della carta: cerca gli addebiti che si ripetono.
+- [ ] Rata 1: cosa ______  quanto al mese ______ €  ultima rata il ______
+- [ ] Rata 2: cosa ______  quanto al mese ______ €  ultima rata il ______
+- [ ] Rata 3: cosa ______  quanto al mese ______ €  ultima rata il ______
+- [ ] Altre rate (telefono, elettrodomestici, finanziamenti): ______ €
+- [ ] Totale delle rate di questo mese: ______ €
+
+## Passo 2: Tetto (uno solo, per tutte le rate insieme)
+- Il tetto si decide oggi, a mente fredda: non alla cassa e non davanti al carrello.
+- Parti da quello che resta dello stipendio dopo le spese fisse (affitto, bollette, spesa, trasporti) e dopo il risparmio del mese.
+- [ ] Stipendio netto del mese: ______ €
+- [ ] Spese fisse e risparmio del mese: ______ €
+- [ ] Il mio tetto mensile per tutte le rate insieme: ______ €
+- [ ] Oggi le mie rate stanno sotto il tetto? sì / no. Se no, niente rate nuove finché una non finisce.
+
+## Passo 3: Attesa (il passo che quasi tutti saltano)
+- Davanti al pulsante "paga dopo" fai una sola domanda: la nuova rata ci sta nel tetto, insieme a quelle che ho già?
+- [ ] Se sì: va bene, e la aggiungo subito alla lista del passo 1.
+- [ ] Se no: aspetto 24 ore. Domani, se lo voglio ancora, tolgo un'altra spesa o rimando l'acquisto.
+- [ ] Controllo le rate il giorno dello stipendio, una volta al mese: ______ (data)
+
+## Cosa cambia con le nuove regole europee
+- Secondo la Banca d'Italia, da novembre 2026 la nuova direttiva europea sul credito ai consumatori comprende la maggior parte delle operazioni di "compra ora, paghi dopo": più informazioni chiare prima di firmare e controlli più attenti sulla capacità di rimborso.
+- Prima di accettare, leggi sempre quanto costa un ritardo nel pagamento.
+
+## Vuoi approfondire? La lezione originale
+- Lecture 6, Time Preferences (Applications) II, Frank Schilbach, corso 14.13 Psychology and Economics, MIT OpenCourseWare (2020).
+- Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec6-time-pref-app-ii/
+- Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/cd41d9314c890bf85caa354aadf11a04_8WhNaFsFC8I.pdf
+
+Metodo didattico per organizzare le spese: non indica prodotti né società, non promette risparmi. Esempio didattico. Non è consulenza finanziaria.
