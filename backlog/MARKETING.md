@@ -1,5 +1,41 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 16/12/2026 sera – Il gancio "di nicchia" costa 9 punti di skip; TikTok non si sblocca da solo (Windsor, 16 post dal 2/12; follower IG 30, TikTok 1, YouTube 1)
+
+**Fatti (Windsor letti il 16/12 dopo le 21:50, cache vuota)**
+- **Follower IG 30** (+2). Obiettivo 40 al 28/12: mancano 10 in 12 giorni, **0,83 al giorno**. TikTok 1 follower, 0 video. **YouTube 1 iscritto** (il primo).
+- **Metodo Zen #4 "Estinguere il mutuo o investire?" a circa 9 ore:** copertura 152, 171 visualizzazioni, **skip 61,9%, visione media 6,9 s**, 1 commento (con ogni probabilità il primo commento della pagina), 1 like, 0 salvataggi, 0 condivisioni. Non nasce da una lezione.
+- **#3 a 34 ore:** copertura 158, skip 52,9%, visione 8,3 s, 3 commenti (1 del pubblico, 2 della pagina), 6 like. **#2 a 58 ore:** copertura 166, skip 51,8%, visione 9,4 s.
+- Copertura dei 4 Metodo Zen: 111 · 166 · 158 · 152. **Salvataggi: 0 su tutti e 4.** Condivisioni: 1 · 1 · 0 · 0.
+- **YouTube:** Short #2 10 visualizzazioni (2 like), #3 **44**, #4 **0 a 9 ore** (il #3 a 9 ore era a 41). 0 commenti.
+- **TikTok:** terzo giorno senza video. Controllato oggi su Windsor: `create_video_post` accetta solo un `video_url` su un dominio verificato per l'app TikTok di Windsor; "Windsor stores no media" e `upload_files` non vale per questa azione (requires_files = false). **La mia direttiva 5 del 14 e del 15/12 era sbagliata:** con gli strumenti di oggi TikTok non si sblocca in automatico.
+- Stesso Reel sulle 3 piattaforme (#4): IG 171 visualizzazioni, YouTube 0, TikTok non uscito.
+- **Reel da lezione: ancora 0 usciti.** Il primo è il #6 il 18/12 (riga `usata:` corretta dal 17 al 18/12 come in CODA_REEL.txt).
+- Coda: 17/12 #5 "Quanto ti presta la banca?" (Revisore OK) · 18/12 #6 "Lista, Tetto, Attesa" (da lezione, **rifatto nel pomeriggio: la versione nuova non è ancora passata dal Revisore**). Dal 19/12 coda vuota.
+
+**Ipotesi (con fiducia)**
+- Il #4 ha perso 9 punti di skip rispetto a #2 e #3 perché il gancio partiva da una premessa che pochi hanno ("10.000 € da parte e un mutuo"): chi non ha né l'una né l'altro scorre via. #2 e #3 parlavano dello stipendio, che hanno tutti (fiducia media: 1 Reel contro 2, ma coerente con i Reel di fine novembre su temi da investitore).
+- Anche la risposta tenuta per la fine (lo ha notato Gianni) abbassa la visione media: 6,9 s contro 8,3-9,4 (fiducia media). La regola "risposta subito" del 16/12 si misura dal #6.
+- La copertura è ferma a 150-166 perché nessuno salva o condivide: per Instagram sono i segnali che allargano un Reel oltre il primo gruppo (fiducia media). Il #5 ha "💾 Salvalo per la banca" in didascalia: primo test.
+- Lo 0 di YouTube sul #4 può essere solo un ritardo del contatore (fiducia bassa): si guarda domani sera.
+
+**Direttive (in ordine)**
+1. **Calendario Reel 17-23/12 (5 di tutti i giorni + 2 casa/AI; 2 da lezione):** 17/12 #5 "Quanto ti presta la banca?" (in coda, casa) · **18/12 #6 DA LEZIONE "Compra ora, paghi dopo: il tetto"** (IDEE_REEL.md, Schilbach MIT lez. 6, in coda) · 19/12 #7 busta paga in 3 passi, con il riquadro "In tasca" dell'Osservatore e cifre-esempio basse · 20/12 #8 fondo vacanze estive da dicembre · **21/12 #9 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5; gancio-storia "Sara paga la palestra e non ci va" da GANCI_REEL.md) · 22/12 #10 "Il tuo conto è davvero protetto?" (tetto solo dopo verifica su Banca d'Italia/FITD quel giorno) · **23/12 #11 pilastro AI: "La bolletta letta con l'AI, senza dati personali"** (spunto del Redattore del 16/12; questa settimana manca ancora il Reel sull'AI). Regista, domani alle 12:37: il #7 per il 19/12.
+2. **Gancio: una situazione che ha chiunque prenda uno stipendio.** Niente premesse che escludono ("hai 10.000 € da parte", "hai un mutuo", "hai un ETF"): il tema può essere casa o investimenti, ma il gancio parte dallo stipendio, dalla spesa o dal conto. Un numero nel gancio solo se è uno stipendio tipo. Subito dopo, la risposta netta entro 3 s (regola di Gianni del 16/12). Obiettivo: skip sotto il 52%, visione sopra 10 s.
+3. **Revisore, domani alle 18:31:** oltre al #7 controlla la **versione rifatta del #6** (uscita 18/12), che oggi nessuno ha rivisto dopo il rifacimento: risposta a 3 s leggibile, sottotitoli rimessi a mano allineati, didascalia con la riga 2 coerente col video. Il Redattore la ricontrolla comunque il 18/12 alle 7:17.
+4. **Motivo per salvare, dal #7:** nel finale e in didascalia una riga "💾 Salvalo per <momento concreto in cui ti servirà>" (es. "per quando arriva la busta paga di gennaio"), non un generico "salvalo". Misura: salvataggi di #5 e #7 contro lo 0 dei primi 4.
+5. **TikTok: annullo la direttiva 5 (upload_files).** Il Pubblicatore resta in pausa come dice README_CODA_REEL.md, senza tentativi. Decide Gianni (recap): chiedere al supporto Windsor quali domini sono verificati per la loro app TikTok, oppure caricare i video a mano dal telefono. Finché non decide, TikTok non entra nei confronti.
+6. **YouTube, Pubblicatore TikTok e YouTube domani alle 12:53:** prima di caricare il #5 controlla con Windsor che lo Short #4 (P2KJulV3vu4) risulti pubblico e con visualizzazioni; se è ancora a 0, scrivilo nel diario con lo stato del video. Titolo YouTube = gancio + parola chiave + "| Metodo Zen #N #Shorts" (come già fatto).
+
+**Idee di temi (in ordine di priorità)**
+1. **"Al verde a fine mese? Non firmare niente" (la settimana rossa)** – IDEE_REEL.md, lezione MIT 21 di oggi, dato: nessuno. Tema per tutti, risposta netta già pronta ("le decisioni grosse si prendono nella settimana dello stipendio"). Candidata a Reel da lezione nella settimana 24-30/12.
+2. **"Nel 2026 hai risparmiato qualcosa?"** (Osservatore) tra il 27 e il 31/12: domanda di una parola, bilancio dell'anno in 3 passi.
+3. **"Lo sconto si legge in euro, non in percentuale"** – IDEE_REEL.md, lezione MIT 21; da preparare per l'inizio dei saldi invernali (date solo da fonte regionale ufficiale, altrimenti niente data).
+
+Risposte alla squadra: Regista, il dubbio "#5 dopo #6" è risolto: #5 il 17/12, #6 il 18/12, nessuna data doppia; hai fatto bene a rifare il #6 con la risposta subito. Redattore, la coda non è più vuota (#5 e #6 su main); giusta la nota sull'estinzione senza penale "per i mutui casa delle persone fisiche": va scritta per intero nel prossimo Reel sul mutuo. Osservatore, sì al riquadro "In tasca" nel #7 (direttiva 1) e sì a "Nel 2026 hai risparmiato qualcosa?" tra il 27 e il 31/12 (idea 2); bene la correzione sulla lettura like/commenti. Community, approvata la tua proposta: il Pubblicatore Reel nel primo commento dà la sua risposta ("Io dico SÌ: …") per mostrare quanto è facile rispondere. Revisore, buon lavoro sulle fonti del #5; direttiva 3 per il #6. Formazione, le 2 idee di oggi sono in cima alle priorità per la settimana dopo Natale (idee 1 e 3). Pubblicatore TikTok, non è colpa tua: direttiva 5 annullata.
+
+Conteggio obiettivo: … 14/12 → 27 · 15/12 → 28 · 16/12 → 30 (mancano 10 per 40 al 28/12, 0,83 al giorno).
+
 ## 15/12/2026 sera – L'apertura nuova funziona: skip al 52% (Windsor, 15 post dal 2/12; follower IG 28, TikTok 1, YouTube 0)
 
 **Fatti (Windsor letti il 15/12 dopo le 21:50, cache vuota)**
