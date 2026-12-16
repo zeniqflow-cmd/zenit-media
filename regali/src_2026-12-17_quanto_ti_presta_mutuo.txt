@@ -2,7 +2,7 @@ Quanto ti presta la banca? La tabella dal tuo stipendio
 Metodo Zen #5 "Rata, Anni, Anticipo": trova il tuo stipendio netto e leggi quanto mutuo o prestito è sostenibile. @zeni_thdigital, dicembre 2026.
 
 ## Come si legge
-- Rata: un terzo dello stipendio netto. È il limite prudente che indica la Banca d'Italia per il mutuo ("è ragionevole che la rata non superi un terzo del tuo reddito netto"). Noi lo usiamo per tutte le rate insieme: se paghi già il telefono a rate o una finanziaria, togli quella rata prima di leggere la tabella.
+- Rata: un terzo dello stipendio netto. È il limite prudente che indica la Banca d'Italia per il mutuo ("è ragionevole che la rata non superi un terzo del tuo reddito disponibile", senza contare entrate extra come gli straordinari). Noi lo usiamo per tutte le rate insieme: se paghi già il telefono a rate o una finanziaria, togli quella rata prima di leggere la tabella.
 - Mutuo: calcolato con il TAEG medio sui nuovi mutui per la casa, 4,16% a ottobre 2026 (Banca d'Italia, dato provvisorio).
 - Prestito personale: calcolato con il TAEG medio sul nuovo credito al consumo, 10,84% a ottobre 2026 (Banca d'Italia, dato provvisorio).
 - Sono rate costanti, come in un mutuo a tasso fisso. Le cifre sono arrotondate.
@@ -39,5 +39,7 @@ Metodo Zen #5 "Rata, Anni, Anticipo": trova il tuo stipendio netto e leggi quant
 - Confronta il TAEG, non solo il tasso (TAN): il TAEG comprende anche le spese della pratica.
 - Chiedi alla banca il prospetto informativo europeo standardizzato (PIES) e confronta almeno due offerte.
 - La cifra vera la decide la banca: guarda anche la tua storia di pagamenti, il contratto di lavoro e le altre spese.
+- Regole su rata, 80% e spese (Banca d'Italia): https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/mutuo-ipotecario/index.html
+- TAEG medi di ottobre 2026 (Banca d'Italia, dati provvisori): https://data-api.ecb.europa.eu/service/data/MIR/M.IT.B.A2C+A2B.A.C.A.2250.EUR.N?lastNObservations=1&format=csvdata
 
-Fonti: Banca d'Italia, L'economia per tutti, pagine "Mutuo ipotecario" e "Calcolatore del capitale finanziabile a partire dalla rata" (lette il 15/12/2026); Banca d'Italia, Banche e moneta: serie nazionali, 10/12/2026 (TAEG di ottobre 2026, serie MIR.M.IT.B.A2C.A.C.A.2250.EUR.N e MIR.M.IT.B.A2B.A.C.A.2250.EUR.N). Calcolo didattico: non è un'offerta né una promessa di finanziamento. Esempio didattico. Non è consulenza finanziaria.
+Fonti: Banca d'Italia, pagine e dati ai link qui sopra (letti il 15 e il 16/12/2026). Calcolo didattico: non è un'offerta né una promessa di finanziamento. Esempio didattico. Non è consulenza finanziaria.
