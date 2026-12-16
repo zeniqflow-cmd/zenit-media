@@ -22,6 +22,26 @@ Trascrizione: <link>
 
 ---
 
+## La settimana rossa: niente firme a fine mese
+stato: libera
+gancio: Al verde a fine mese? Non firmare niente
+passi: (risposta netta: le decisioni grosse sui soldi si prendono nella settimana dello stipendio) 1) segna sul calendario la "settimana rossa", gli ultimi 7 giorni prima dello stipendio; 2) in quella settimana niente firme: finanziamenti, rate, abbonamenti nuovi e acquisti sopra i 100 euro finiscono in una nota "da decidere"; 3) nei primi 3 giorni dopo lo stipendio riapri la nota e decidi a mente fredda.
+perché funziona (dalla lezione): in uno studio negli Stati Uniti (centro commerciale nel New Jersey), chi aveva meno soldi, dopo aver pensato a una riparazione dell'auto da 1.500 dollari, faceva circa 12 punti percentuali peggio nei test di ragionamento; chi ne aveva di più no. In India gli stessi agricoltori ragionavano meglio dopo il raccolto, con i soldi in tasca. La preoccupazione per i soldi occupa la testa. Attenzione: uno studio americano sui giorni di paga non trova l'effetto, quindi dirlo come prudenza, non come certezza.
+dato utilizzabile: nessuno.
+lezione: Lecture 21 – Poverty through the Lens of Psychology, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec21-poverty
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/68c083e57dc5e82b6c60c5db4c20da63_Re2lkF0vgQw.pdf
+
+## Lo sconto si legge in euro, non in percentuale
+stato: libera
+gancio: Lo sconto in percentuale ti fa sbagliare
+passi: (risposta netta: ogni sconto lo trasformi in euro prima di decidere) 1) davanti a uno sconto calcola gli euro risparmiati (il 30% di 20 euro sono 6 euro); 2) chiediti se faresti la stessa fatica per 6 euro su qualsiasi altra cosa: se no, lascia perdere; 3) metti la fatica sulle spese grandi (auto, telefono, assicurazione, mobili): un preventivo in più che fa risparmiare 50 euro vale come 50 euro risparmiati sulle scarpe.
+perché funziona (dalla lezione): in esperimenti negli Stati Uniti citati nella lezione, molte persone fanno più strada per risparmiare su un oggetto economico che per lo stesso sconto su uno costoso. Chi conta ogni euro cade meno in questo errore, perché ragiona in euro e non in percentuale.
+dato utilizzabile: nessuno.
+lezione: Lecture 21 – Poverty through the Lens of Psychology, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec21-poverty
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/68c083e57dc5e82b6c60c5db4c20da63_Re2lkF0vgQw.pdf
+
 ## Il tasso a zero che ti costa di più
 stato: libera
 gancio: "0% per sei mesi"? Leggi cosa succede dopo
@@ -60,7 +80,7 @@ passi: 1) elenca gli abbonamenti che paghi ogni mese (palestra, app, piattaforme
 perché funziona (dalla lezione): in uno studio negli Stati Uniti (DellaVigna e Malmendier) chi sceglieva l'abbonamento mensile ci andava così poco che avrebbe speso meno pagando a ingresso, e prima di disdire passavano in media più di 2 mesi senza andarci: sopravvalutiamo il nostro impegno futuro.
 dato utilizzabile: nessuno (il sondaggio italiano trovato è di parte: non usarlo).
 lezione: Lecture 5 – Time Preferences (Applications) I, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
-Video: pagina della lezione 5 sul corso https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/ (la Formazione verifica il link diretto alla lezione con il video)
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec5-time-pref-app-i
 Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3d2d8d286019041dc1c5d46c61b5c8a6_bBOBSC16NLU.pdf
 
 ## Assicura ciò che ti rovinerebbe, non il telefono
