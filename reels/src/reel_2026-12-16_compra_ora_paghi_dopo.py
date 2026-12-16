@@ -95,8 +95,8 @@ marco = Character(MARCO, facing=1, timeline=[
     (SC[2], "think", 0), (SC[2] + B1[2], "pleased"),
     (SC[3], "idle", 0), (SC[3] + 0.3, "surprised"), (SC[3] + 1.0, "sad"),
     (SC[4], "think", 0), (SC[4] + B1[4], "pleased"),
-    (SC[5], "pleased", 0),
-    (SC[6], "idle", 0), (SC[6] + 0.3, "happy_jump"), (SC[6] + 0.3 + 1.2, "happy"),
+    (SC[5], "idle", 0), (SC[5] + 0.3, "happy_jump"), (SC[5] + 0.3 + 1.2, "happy"),
+    (SC[6], "pleased", 0),
     (SC[7], "pleased", 0)])
 sara = Character(SARA, facing=-1, timeline=[
     (0, "idle"), (B1[0], "explain"),
@@ -104,21 +104,21 @@ sara = Character(SARA, facing=-1, timeline=[
     (SC[2], "explain", 0), (SC[2] + B1[2], "point"),
     (SC[3], "point_up", 0),
     (SC[4], "point_up", 0), (SC[4] + B1[4], "explain"),
-    (SC[5], "point_up", 0),
-    (SC[6], "pleased", 0),
+    (SC[5], "pleased", 0),
+    (SC[6], "point_up", 0),
     (SC[7], "explain", 0)])
 
 SUBS = [(SC[0], SC[0] + BEAT, "Paghi a rate anche i regali?"),
-        (SC[0] + BEAT, SC[1], "Mettici un tetto, in tre passi."),
+        (SC[0] + BEAT, SC[1], "La regola: un tetto unico per tutte le rate."),
         (SC[1], SC[1] + BEAT, "Uno: scrivi tutte le rate attive."),
         (SC[1] + BEAT, SC[2], "Il paga dopo lo usano 3 famiglie su 10."),
-        (SC[2], SC[2] + BEAT, "Due: un tetto al mese per tutte."),
-        (SC[2] + BEAT, SC[3], "Deciso a mente fredda, non alla cassa."),
+        (SC[2], SC[2] + BEAT, "Due: decidi il tetto a mente fredda."),
+        (SC[2] + BEAT, SC[3], "Uno solo al mese, per tutte le rate."),
         (SC[3], SC[4], "Ma attenzione: una rata tira l'altra."),
         (SC[4], SC[4] + BEAT, "Tre: nuova rata solo se ci sta nel tetto."),
         (SC[4] + BEAT, SC[5], "Se non ci sta, aspetti 24 ore."),
-        (SC[5], SC[6], "Lista, tetto, attesa: le rate le decidi tu."),
-        (SC[6], SC[7], "E a gennaio lo stipendio resta tuo."),
+        (SC[5], SC[6], "Così a gennaio lo stipendio resta tuo."),
+        (SC[6], SC[7], "Segui: ogni giorno un metodo in tre passi."),
         (SC[7], SC[8], "Commenta ZEN e ti mando la lista.")]
 if VOCE: SUBS = [tuple(x) for x in _v["subs"]]
 for a, b, s in SUBS: assert b - a >= 1.5, s
@@ -257,10 +257,14 @@ def frame(cv, t, bg):
     if sc == 0:                                    # gancio dentro la scena: Marco tra regali e pulsante "paga dopo"
         a = _ease_out(_clamp(tl / 0.3)) * (1 + impact(tl - 0.3, 0.06, rise=0.06, decay=7, freq=12))
         a = max(a, 0.6)                            # leggibile gia' al primo fotogramma
-        text(cv, "Paghi a rate", W / 2, 300, max(1, 96 * a), GOLD)
-        text(cv, "anche i regali?", W / 2, 405, max(1, 96 * a), CREMA)
-        if tl > B1[sc]:
-            tag(cv, W / 2, 205, "3 PASSI · IL TERZO LO SALTANO TUTTI", True, GOLD, int(26 * pop(tl - B1[sc], 0.3)) + 1)
+        if tl < B1[sc]:
+            text(cv, "Paghi a rate", W / 2, 300, max(1, 96 * a), GOLD)
+            text(cv, "anche i regali?", W / 2, 405, max(1, 96 * a), CREMA)
+        else:                                      # risposta subito, netta (Gianni 16/12)
+            b = pop(tl - B1[sc], 0.3)
+            text(cv, "Paghi a rate anche i regali?", W / 2, 205, 36, SAGE, "Inter-SemiBold.otf")
+            text(cv, "Un tetto unico", W / 2, 310, max(1, 92 * b), CREMA)
+            text(cv, "per tutte le rate.", W / 2, 410, max(1, 92 * b), GOLD)
         for i, (gx, gc) in enumerate([(210, GOLD), (330, SAGE), (270, (184, 104, 90))]):
             gift(cv, gx, 650 - (60 if i == 2 else 0), pop(tl + 0.4 - 0.1 * i, 0.3) * 0.8, gc)
         phone(cv, 790, 610, tl + 0.35, 0.55, glow=0.5 + 0.5 * math.sin(t * 6))
@@ -275,10 +279,10 @@ def frame(cv, t, bg):
             text(cv, "usano il paga dopo", 790, 720, 30 * a, CREMA, "Inter-SemiBold.otf")
         figs(cv, t)
     elif sc == 2:                                  # passo 2: il tetto
-        step_head(cv, 2, "TETTO", "uno solo, per tutte le rate", tl)
+        step_head(cv, 2, "TETTO", "deciso a mente fredda", tl)
         cap_bar(cv, W / 2, 620, tl - 0.2, [0.25, 0.2, 0.2], 0.75, 0.95)
         if tl > B1[sc]:
-            chip(cv, W / 2, 735, "deciso a mente fredda", SAGE, NAVY, k=pop(tl - B1[sc], 0.3), size=30)
+            chip(cv, W / 2, 735, "uno solo, per tutte le rate", SAGE, NAVY, k=pop(tl - B1[sc], 0.3), size=30)
         figs(cv, t)
     elif sc == 3:                                  # rilancio
         spaced(cv, "MA ATTENZIONE…", W / 2, 200, 34, RED, 0.25, "InterDisplay-Bold.otf")
@@ -291,7 +295,7 @@ def frame(cv, t, bg):
         figs(cv, t)
         if tl > 1.0: cloud_over(cv, marco, MX, t, SC[3] + 1.0)
     elif sc == 4:                                  # passo 3: attesa -> chiude il ciclo
-        step_head(cv, 3, "ATTESA", "nuova rata solo se ci sta", tl, " · QUELLO SALTATO")
+        step_head(cv, 3, "ATTESA", "nuova rata solo se ci sta", tl, )
         ek = _smooth(_clamp((tl - 0.6) / 0.5))
         cap_bar(cv, 430, 610, 2.0, [0.25, 0.2, 0.2], 0.75, 0.62, extra=0.22, extra_k=ek)
         if tl > B1[sc]:
@@ -299,23 +303,18 @@ def frame(cv, t, bg):
             clock(cv, 860, 600, a * 0.75, tl)
             text(cv, "24 ore", 860, 700, 40 * a, GOLD)
         figs(cv, t)
-    elif sc == 5:                                  # riepilogo
-        spaced(cv, "IL METODO IN 3 PASSI", W / 2, 215, 30, SAGE, 0.3)
-        rows = [("1", "Lista", "tutte le rate attive"), ("2", "Tetto", "uno al mese per tutte"), ("3", "Attesa", "fuori tetto? aspetti")]
-        for i, (n, q, a) in enumerate(rows):
-            ti = tl - 0.3 * i
-            if ti <= 0: continue
-            y = 320 + 120 * i; k = pop(ti, 0.3)
-            rrect(cv, 140, y, 78 * k, 78 * k, 39 * k, GOLD); text(cv, n, 140, y, 46 * k, NAVY)
-            text(cv, q, 205, y, 54 * k, CREMA, "InterDisplay-Bold.otf", "l")
-            f = font("Inter-SemiBold.otf", 34 * k); w = f.measureText(a)
-            text(cv, a, 970 - w, y, 34 * k, GOLD, "Inter-SemiBold.otf", "l")
-        figs(cv, t)
-    elif sc == 6:                                  # risultato con emozione
+    elif sc == 5:                                  # risultato con emozione
         a = pop(tl)
         text(cv, "A gennaio lo stipendio", W / 2, 300, 72 * a, CREMA)
         text(cv, "resta tuo.", W / 2, 395, 84 * a, GOLD)
         if tl > 0.9: sparks_over(cv, marco, MX, t)
+        figs(cv, t)
+    elif sc == 6:                                  # motivo per seguire
+        a = pop(tl)
+        spaced(cv, "SEGUI ZENITH", W / 2, 215, 32, SAGE, 0.3)
+        text(cv, "Ogni giorno", W / 2, 320, 84 * a, CREMA)
+        text(cv, "un metodo in 3 passi.", W / 2, 420, 76 * a, GOLD)
+        if tl > 0.4: chip(cv, W / 2, 560, "stipendio · rate · bollette · casa", SAGE, NAVY, k=pop(tl - 0.4, 0.3), size=30)
         figs(cv, t)
     else:                                          # CTA
         a = pop(tl)
@@ -323,7 +322,7 @@ def frame(cv, t, bg):
         rrect(cv, W / 2, 400, 900, 130, 50, GOLD, stroke=5)
         text(cv, "PDF gratis: la lista delle rate", W / 2, 375, 38, CREMA, "Inter-SemiBold.otf")
         text(cv, "e il tuo tetto in 3 passi", W / 2, 430, 38, CREMA, "Inter-SemiBold.otf")
-        text(cv, "Segui per il prossimo metodo", W / 2, 560, 32, GREY, "Inter-SemiBold.otf")
+        text(cv, "Segui per il metodo di domani", W / 2, 560, 32, GREY, "Inter-SemiBold.otf")
         figs(cv, t)
     subtitle(cv, t)
     text(cv, "Esempio didattico. Non è consulenza finanziaria.", W / 2, 1700, 25, GREY, "Inter-Regular.otf")
@@ -348,7 +347,7 @@ def check_layout():
                 top.append((py, t, key, sc))
             top.append((j["head_top"][1] - 14 * SCALE, t, "head", sc))
     for y, t, key, sc in top:
-        assert y > (470 if sc == 6 else 720), ("tocca i cartelli", y, t, key, sc)
+        assert y > (470 if sc == 5 else 720), ("tocca i cartelli", y, t, key, sc)
     return min(top)
 
 

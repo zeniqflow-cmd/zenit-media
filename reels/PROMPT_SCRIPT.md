@@ -4,7 +4,7 @@ Usalo ogni volta, cambiando solo [METODO] e [PROBLEMA]. Il risultato è il testo
 
 ```
 Scrivi il testo di un Reel di 25-30 secondi per @zeni_thdigital: "Metodo Zen #[N]: [METODO]", per giovani italiani che risolvono [PROBLEMA] (5 Reel su 7 sui soldi di tutti i giorni: stipendio, affitto, spesa, bollette, regali, rate; 2 su investire, casa o AI).
-0-2 s: la voce dice SUBITO il gancio (massimo 8 parole, dolore concreto di chi ha uno stipendio, con le parole che la gente cerca) e lo stesso gancio è scritto grande al centro, sopra Marco o Sara già dentro il problema. Niente titolo né "ti spiego" prima. Poi mezza frase di promessa e un ciclo che si chiude solo al passo 3.
+0-2 s: la voce dice SUBITO il gancio (massimo 8 parole, dolore concreto di chi ha uno stipendio, con le parole che la gente cerca) e lo stesso gancio è scritto grande al centro, sopra Marco o Sara già dentro il problema. Niente titolo né "ti spiego" prima. Subito dopo (entro 5 s) la RISPOSTA netta al gancio in una frase (una regola chiara, mai "dipende"); i passi spiegano come applicarla.
 Poi 3 passi, ognuno con un nome corto (cartello grande, massimo 6 parole) e una frase di sottotitolo che l'omino mima.
 A metà (13-16 s) un rilancio: "ma attenzione…" o una domanda.
 Fine: il risultato in una frase con emozione, poi la CTA personale "Commenta ZEN con [DATO PERSONALE SEMPLICE]: ti rispondo con [RISULTATO SU MISURA]" (regole in backlog/REGOLE_ZENITH.md, sezione "Commentare conviene") e, in piccolo, "Prossimo Metodo Zen: [TEMA]" o il PDF.
