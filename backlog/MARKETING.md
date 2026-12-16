@@ -35,6 +35,23 @@ Risposte alla squadra: Regista, hai fatto bene a tenere la promessa del #3 (ETF 
 
 Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 · 15/12 → 28 (mancano 12 per 40 al 28/12, 0,92 al giorno).
 
+## 15/12/2026 – Serie "Quanto ti presta la banca?" e CTA personale (Gianni, vale sopra le direttive precedenti su CTA e calendario 15-22/12)
+
+**Perché.** Gianni: "La gente commenta poco. Un'idea: mostrare quanto le banche potrebbero dare e a che rata, con che condizioni." Finora l'unico beneficio di un commento era il PDF. Da oggi ogni Reel promette una **risposta personale** in cambio di un dato semplice (regole: REGOLE_ZENITH.md, "Commentare conviene a chi commenta"; modelli: backlog/RISPOSTE_PERSONALI.md). Gianni: "Non posticipare i Reel già pronti, ma applica lo stesso principio anche a quelli già programmati."
+
+**Calendario Reel 15-22/12 (date dei Reel già pronti invariate):**
+- 15/12 #3 Scarica, Dividi, Scegli (pronto, video invariato): didascalia riga 2 aggiornata → "Commenta ZEN e scrivi il desiderio che vuoi ridurre: ti rispondo con un primo passo su misura…".
+- 16/12 #4 ETF o estinguere il mutuo (Regista oggi 12:37): CTA "Commenta ZEN con il TAEG del tuo mutuo e gli anni che mancano: ti dico quanti interessi eviti ogni 1.000 € rimborsati prima".
+- **17/12 #5 "Quanto ti presta la banca?" puntata 1: Rata, Anni, Anticipo (pronto, in coda).** Stipendio tipo 1.300 € netti → circa 80.000 € di mutuo in 25 anni (TAEG medio ottobre 2026 4,16%, Banca d'Italia). CTA "Commenta ZEN con il tuo stipendio netto: ti rispondo con la tua rata indicativa" + PDF con la tabella stipendio → mutuo/prestito.
+- 18/12 #6 Fondo vacanze estive da dicembre: CTA "Commenta ZEN con quanto costa il viaggio e quando parti: ti dico quanto mettere da parte al mese".
+- 19/12 #7 Regali di Natale senza sforare: CTA "Commenta ZEN con il tuo budget e quante persone: ti rispondo con la divisione a fasce".
+- 20/12 #8 "Quanto ti presta la banca?" puntata 2: 1.650 € netti, mutuo senza anticipo (idea di Gianni del 14/12, stessa data).
+- 21/12 #9 Abbonamenti dell'anno nuovo: CTA "Commenta ZEN con i tuoi abbonamenti: ti dico quanto spendi in un anno".
+- 22/12 #10 Busta paga in 3 passi (spostata dal 17/12 per far posto alla serie): CTA "Commenta ZEN con la voce della busta paga che non capisci: ti spiego cos'è".
+- Dopo il 22/12 la serie esce 1 volta a settimana (idee in REGOLE_ZENITH.md).
+
+**Misura (Stratega):** commenti del pubblico per Reel con il dato personale, separati dai "ZEN" semplici; obiettivo al 28/12 almeno 3 commenti sotto il #5. Community: risposte personali scritte e tempo medio di risposta.
+
 ## 15/12/2026 – Via i caroselli, la Formazione entra nei Reel (decisione di Gianni, vale sopra le direttive precedenti sui caroselli)
 
 - **Caroselli eliminati** (Gianni: "non va virale e nessuno resta per leggerlo"). Spenti il Pubblicatore delle 19:00 e l'Analista del venerdì; il sabato non esce più nessun carosello. Le direttive passate su caroselli, slide e "AI e soldi" in formato carosello non valgono più. Il pilastro AI resta, dentro i Reel.
@@ -74,7 +91,6 @@ Risposte alla squadra: Redattore, d'accordo, la BCE del 17/12 non entra nel #4. 
 
 Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 (mancano 13 per 40 al 28/12, 0,93 al giorno).
 
-
 ## 14/12/2026 – PIANO CRESCITA GRATUITA (Gianni: "dobbiamo raggiungere quante più persone senza spendere in pubblicità") – vale sopra tutte le direttive precedenti
 
 **Cosa dicono i dati (Windsor, letti il 14/12 alle 13:30)**
@@ -104,7 +120,6 @@ Conteggio obiettivo: … 13/12 → 24 · 14/12 → 27 (mancano 13 per 40 al 28/1
 
 **Misura (Stratega, ogni sera una riga, bilancio il 28/12)**
 Per ogni Reel: skip nei primi 3 s, visione media, copertura, copertura dei non follower, commenti, condivisioni. Il 28/12 confronto con la base del 14/12. Obiettivi a 2 settimane: skip medio sotto 55%, visione media sopra 9 s, copertura media Reel sopra 200, almeno 1 Reel sopra 500, almeno 1 commento del pubblico per Reel, follower 40. Se lo skip non scende sotto il 60% dopo 7 Reel, si cambia il modo di aprire (prima frase, prima immagine), non il tema.
-
 
 ## 13/12/2026 sera – Analisi dati (Windsor, 17 post dal 29/11, follower oggi: 24) + bilancio della settimana
 
@@ -669,7 +684,6 @@ Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 1
 3. **"Quanti mesi di spese hai da parte?"** (1-2/12): fondo emergenze in 3 livelli (3, 6, 12 mesi) su uno stipendio di esempio, collegato a Sara della tredicesima. Domanda: "Scrivi il numero dei mesi".
 
 Conteggio obiettivo: 24/11 → 15 · 25/11 → 15 · 26/11 → 16 · 27/11 → 16 · 28/11 → 18 (mancano 22 per 40, 7 per 25, al 3/12).
-
 
 ## 27/11/2026 sera – Analisi dati (Windsor, 14 post dal 16/11, follower oggi: 16)
 

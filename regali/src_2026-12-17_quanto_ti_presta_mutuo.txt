@@ -1,0 +1,43 @@
+Quanto ti presta la banca? La tabella dal tuo stipendio
+Metodo Zen #5 "Rata, Anni, Anticipo": trova il tuo stipendio netto e leggi quanto mutuo o prestito è sostenibile. @zeni_thdigital, dicembre 2026.
+
+## Come si legge
+- Rata: un terzo dello stipendio netto. È il limite prudente che indica la Banca d'Italia per il mutuo ("è ragionevole che la rata non superi un terzo del tuo reddito netto"). Noi lo usiamo per tutte le rate insieme: se paghi già il telefono a rate o una finanziaria, togli quella rata prima di leggere la tabella.
+- Mutuo: calcolato con il TAEG medio sui nuovi mutui per la casa, 4,16% a ottobre 2026 (Banca d'Italia, dato provvisorio).
+- Prestito personale: calcolato con il TAEG medio sul nuovo credito al consumo, 10,84% a ottobre 2026 (Banca d'Italia, dato provvisorio).
+- Sono rate costanti, come in un mutuo a tasso fisso. Le cifre sono arrotondate.
+
+## La tabella
+- 1.000 € netti: rata fino a circa 330 €. Mutuo: circa 54.000 € in 20 anni, 62.000 € in 25, 68.000 € in 30. Prestito personale in 5 anni: circa 15.500 €.
+- 1.100 € netti: rata fino a circa 370 €. Mutuo: circa 60.000 € in 20 anni, 68.000 € in 25, 75.000 € in 30. Prestito personale in 5 anni: circa 17.000 €.
+- 1.200 € netti: rata fino a circa 400 €. Mutuo: circa 65.000 € in 20 anni, 75.000 € in 25, 82.000 € in 30. Prestito personale in 5 anni: circa 18.500 €.
+- 1.300 € netti: rata fino a circa 430 €. Mutuo: circa 71.000 € in 20 anni, 81.000 € in 25, 89.000 € in 30. Prestito personale in 5 anni: circa 20.000 €.
+- 1.400 € netti: rata fino a circa 470 €. Mutuo: circa 76.000 € in 20 anni, 87.000 € in 25, 96.000 € in 30. Prestito personale in 5 anni: circa 21.500 €.
+- 1.500 € netti: rata fino a circa 500 €. Mutuo: circa 81.000 € in 20 anni, 93.000 € in 25, 103.000 € in 30. Prestito personale in 5 anni: circa 23.000 €.
+- 1.600 € netti: rata fino a circa 530 €. Mutuo: circa 87.000 € in 20 anni, 99.000 € in 25, 110.000 € in 30. Prestito personale in 5 anni: circa 24.500 €.
+- 1.800 € netti: rata fino a circa 600 €. Mutuo: circa 98.000 € in 20 anni, 112.000 € in 25, 123.000 € in 30. Prestito personale in 5 anni: circa 27.500 €.
+- 2.000 € netti: rata fino a circa 670 €. Mutuo: circa 108.000 € in 20 anni, 124.000 € in 25, 137.000 € in 30. Prestito personale in 5 anni: circa 31.000 €.
+- 2.200 € netti: rata fino a circa 730 €. Mutuo: circa 119.000 € in 20 anni, 137.000 € in 25, 151.000 € in 30. Prestito personale in 5 anni: circa 34.000 €.
+- 2.500 € netti: rata fino a circa 830 €. Mutuo: circa 136.000 € in 20 anni, 155.000 € in 25, 171.000 € in 30. Prestito personale in 5 anni: circa 38.500 €.
+
+## Passo 1: Rata (un terzo dello stipendio)
+- [ ] Il mio stipendio netto mensile, senza straordinari e premi: ______ €
+- [ ] Diviso 3: ______ € (la rata massima prudente)
+- [ ] Meno le rate che pago già: ______ € = la rata che resta per il mutuo o il prestito.
+
+## Passo 2: Anni (più anni, più interessi)
+- Con la stessa rata, più anni vuol dire più soldi prestati, ma anche più interessi pagati in totale.
+- [ ] Gli anni che scelgo: ______ (guarda la colonna giusta della tabella)
+
+## Passo 3: Anticipo (il passo che quasi tutti saltano)
+- Per il mutuo la banca di solito finanzia fino all'80% del valore di perizia della casa: il resto, l'anticipo, lo metti tu (Banca d'Italia, L'economia per tutti).
+- A parte ci sono notaio, perizia e iscrizione dell'ipoteca, che il TAEG non comprende del tutto: il notaio, per esempio, è escluso.
+- [ ] Casa che posso guardare: mutuo della tabella diviso 0,8 = ______ €
+- [ ] Anticipo da mettere da parte (un quinto della casa) + spese: ______ €
+
+## Prima di firmare
+- Confronta il TAEG, non solo il tasso (TAN): il TAEG comprende anche le spese della pratica.
+- Chiedi alla banca il prospetto informativo europeo standardizzato (PIES) e confronta almeno due offerte.
+- La cifra vera la decide la banca: guarda anche la tua storia di pagamenti, il contratto di lavoro e le altre spese.
+
+Fonti: Banca d'Italia, L'economia per tutti, pagine "Mutuo ipotecario" e "Calcolatore del capitale finanziabile a partire dalla rata" (lette il 15/12/2026); Banca d'Italia, Banche e moneta: serie nazionali, 10/12/2026 (TAEG di ottobre 2026, serie MIR.M.IT.B.A2C.A.C.A.2250.EUR.N e MIR.M.IT.B.A2B.A.C.A.2250.EUR.N). Calcolo didattico: non è un'offerta né una promessa di finanziamento. Esempio didattico. Non è consulenza finanziaria.

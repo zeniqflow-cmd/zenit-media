@@ -1,0 +1,131 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  3.52,
+  7.03,
+  11.64,
+  14.47,
+  19.6,
+  22.81,
+  24.96,
+  28.32
+ ],
+ "subs": [
+  [
+   0.0,
+   3.52,
+   "1.300 € al mese: quanto ti presta la banca?"
+  ],
+  [
+   3.52,
+   7.03,
+   "Passo 1: la rata, entro un terzo dello stipendio."
+  ],
+  [
+   7.03,
+   10.1,
+   "Passo 2: gli anni. Con i tassi di oggi…"
+  ],
+  [
+   10.1,
+   11.64,
+   "…circa 80.000 € di mutuo."
+  ],
+  [
+   11.64,
+   14.47,
+   "Ma attenzione: la banca non presta tutto."
+  ],
+  [
+   14.47,
+   17.2,
+   "Passo 3: l'anticipo. Una parte la metti tu."
+  ],
+  [
+   17.2,
+   19.6,
+   "Più notaio e perizia."
+  ],
+  [
+   19.6,
+   22.81,
+   "Rata, anni, anticipo."
+  ],
+  [
+   22.81,
+   24.96,
+   "Entri in banca con i tuoi numeri."
+  ],
+  [
+   24.96,
+   28.32,
+   "Commenta ZEN con il tuo stipendio: ti dico la rata."
+  ]
+ ],
+ "b1": [
+  1.76,
+  1.755,
+  3.07,
+  1.415,
+  2.73,
+  1.605,
+  1.075,
+  1.68
+ ],
+ "b2": [
+  2.64,
+  2.633,
+  3.458,
+  2.123,
+  3.848,
+  2.407,
+  1.613,
+  2.52
+ ],
+ "frasi": [
+  [
+   "1.300 € al mese: quanto ti presta la banca?",
+   3.14
+  ],
+  [
+   "Passo 1: la rata, entro un terzo dello stipendio.",
+   1.26
+  ],
+  [
+   "Passo 2: gli anni. Con i tassi di oggi…",
+   3.05
+  ],
+  [
+   "…circa 80.000 € di mutuo.",
+   1.6
+  ],
+  [
+   "Ma attenzione: la banca non presta tutto.",
+   2.4
+  ],
+  [
+   "Passo 3: l'anticipo. Una parte la metti tu.",
+   4.21
+  ],
+  [
+   "Più notaio e perizia.",
+   0.81
+  ],
+  [
+   "Rata, anni, anticipo.",
+   1.34
+  ],
+  [
+   "Entri in banca con i tuoi numeri.",
+   1.25
+  ],
+  [
+   "Commenta ZEN con il tuo stipendio: ti dico la rata.",
+   4.53
+  ]
+ ],
+ "nota": "tempi ricavati dalle pause dell'audio (ancore Gemini sbagliate il 15/12), +0,5 s di pausa prima della CTA"
+}
