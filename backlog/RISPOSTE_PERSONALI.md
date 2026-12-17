@@ -17,6 +17,6 @@ Sempre: calcolo in Python, tono da amica, una risposta breve (massimo 3 frasi), 
 - **Fondo vacanze (18/12)** · dato: costo del viaggio e mese di partenza · risposta: quanto mettere da parte ogni mese da gennaio (costo diviso i mesi che mancano), con il consiglio del bonifico automatico del Metodo Zen #2.
 - **Mutuo con 1.650 € senza anticipo (20/12, puntata 2 della serie)** · dato: stipendio netto · risposta come il #5, più la frase sulla garanzia pubblica per giovani solo se verificata quel giorno sulla pagina Consap.
 - **Abbonamenti dell'anno nuovo (21/12)** · dato: gli abbonamenti e quanto costano al mese · risposta: la spesa in un anno (somma per 12) e quale mettere in pausa per primo (quello usato meno, scelto da chi commenta).
-- **Busta paga (22/12)** · dato: la voce che non si capisce · risposta: cos'è in una riga, solo da fonti INPS, Agenzia delle Entrate o MEF.
+- **#7 Busta paga: Sopra, In mezzo, In fondo (19/12)** · dato: la voce della busta paga che non si capisce · risposta: cos'è in una riga, solo da fonti INPS, Agenzia delle Entrate, MEF o dalla legge su Normattiva; se la voce dipende dal contratto o dall'azienda, dirlo e suggerire di chiedere all'ufficio del personale. Mai chiedere o ripetere cifre, nome dell'azienda o dati personali.
 
 Se un Reel nuovo non ha il suo modello, il Regista lo aggiunge qui prima di mettere il Reel in coda.

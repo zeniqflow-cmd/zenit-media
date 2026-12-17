@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.76,
+  9.9,
+  15.14,
+  18.1,
+  22.52,
+  24.29,
+  26.92,
+  29.92
+ ],
+ "subs": [
+  [
+   0.0,
+   1.97,
+   "Guardi solo il netto della busta paga?"
+  ],
+  [
+   1.97,
+   4.76,
+   "Leggila dall'alto: il netto per ultimo."
+  ],
+  [
+   4.76,
+   7.36,
+   "Uno: in alto, quello che hai guadagnato."
+  ],
+  [
+   7.36,
+   9.9,
+   "Paga base, straordinari, festivi."
+  ],
+  [
+   9.9,
+   12.49,
+   "Due: in mezzo, quello che ti trattengono."
+  ],
+  [
+   12.49,
+   15.14,
+   "Contributi e tasse, una per una."
+  ],
+  [
+   15.14,
+   18.1,
+   "Ma attenzione: l'errore non sta nel netto."
+  ],
+  [
+   18.1,
+   20.66,
+   "Tre: in fondo, ferie e permessi."
+  ],
+  [
+   20.66,
+   22.52,
+   "Poi il netto in tasca."
+  ],
+  [
+   22.52,
+   24.29,
+   "Così l'errore lo scopri subito."
+  ],
+  [
+   24.29,
+   26.92,
+   "Segui: ogni giorno un metodo nuovo."
+  ],
+  [
+   26.92,
+   29.92,
+   "Commenta ZEN con la voce che non capisci."
+  ]
+ ],
+ "b1": [
+  1.97,
+  2.6,
+  2.59,
+  1.48,
+  2.56,
+  0.885,
+  1.315,
+  1.5
+ ],
+ "b2": [
+  3.57,
+  3.855,
+  3.93,
+  2.22,
+  3.315,
+  1.328,
+  1.973,
+  2.25
+ ],
+ "frasi": [
+  [
+   "Guardi solo il netto della busta paga?",
+   1.89
+  ],
+  [
+   "Leggila dall'alto: il netto per ultimo.",
+   2.51
+  ],
+  [
+   "Uno: in alto, quello che hai guadagnato.",
+   2.52
+  ],
+  [
+   "Paga base, straordinari, festivi.",
+   2.26
+  ],
+  [
+   "Due: in mezzo, quello che ti trattengono.",
+   2.51
+  ],
+  [
+   "Contributi e tasse, una per una.",
+   2.37
+  ],
+  [
+   "Ma attenzione: l'errore non sta nel netto.",
+   2.68
+  ],
+  [
+   "Tre: in fondo, ferie e permessi.",
+   2.48
+  ],
+  [
+   "Poi il netto in tasca.",
+   1.58
+  ],
+  [
+   "Così l'errore lo scopri subito.",
+   1.49
+  ],
+  [
+   "Segui: ogni giorno un metodo nuovo.",
+   2.35
+  ],
+  [
+   "Commenta ZEN con la voce che non capisci.",
+   2.31
+  ]
+ ]
+}

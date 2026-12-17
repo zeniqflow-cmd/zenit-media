@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 19/12/2026 | Reel Metodo Zen #7: Sopra, In mezzo, In fondo (come leggere la busta paga) | [La busta paga in 3 passi: checklist del mese (PDF)](2026-12-17_busta_paga.pdf) |
 | 17/12/2026 | Reel Metodo Zen #5: Quanto ti presta la banca? Rata, Anni, Anticipo (mutuo dallo stipendio) | [Quanto ti presta la banca? La tabella dal tuo stipendio (PDF)](2026-12-17_quanto_ti_presta_mutuo.pdf) |
 | 16/12/2026 | Reel Metodo Zen #6: Lista, Tetto, Attesa (compra ora, paghi dopo) | [Compra ora, paghi dopo: la lista delle rate e il tuo tetto in 3 passi (PDF)](2026-12-16_compra_ora_paghi_dopo.pdf) |
 | 15/12/2026 | Reel Metodo Zen #4: Fondo, Costo, Tempo (mutuo o investire?) | [Mutuo o investire? Le 3 domande prima di scegliere (PDF)](2026-12-15_mutuo_o_investire.pdf) |
