@@ -21,11 +21,12 @@ Il profilo (instagram.com/<nome>/) NON funziona senza login: serve sempre un Ree
 Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più recente visto)
 
 ## Finanza personale in italiano (priorità)
-- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 16/12)
-- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/Dg-lg3rDf8Z/ (visto 16/12)
-- michelemadonnareal | regole di finanza in lista | https://www.instagram.com/reel/Dg7XbOjB3X1/
-- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/Dg7qhxRt8Ag/ (visto 16/12)
-- (da trovare con la ricerca) startingfinance, ioinvesto, pilloledieconomia, 2cents di Assogestioni
+- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 17/12: solo numeri, 43 like e 0 commenti, nessun elenco dei Reel; se si ripete, cercare un Reel più recente con la ricerca)
+- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/DhBKYWYCbPs/ (visto 17/12)
+- michelemadonnareal | regole di finanza in lista; i Reel-notizia (sentenze) vanno molto più dei consigli sponsorizzati | https://www.instagram.com/reel/DhBRRprIH6I/ (visto 17/12)
+- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/Dg7qhxRt8Ag/ (visto 17/12; il post più recente, Dg-aGH4DbN3, non è un Reel)
+- startingfinance | notizie di economia con ironia e meme, migliaia di like; alcuni Reel sponsorizzati o "contenuto AI" (aggiunta 17/12) | https://www.instagram.com/reel/DhANf0UtIoA/ (visto 17/12)
+- (da trovare con la ricerca) ioinvesto, pilloledieconomia, 2cents di Assogestioni
 
 ## Formato (animazione con personaggio, come Marco e Sara)
 - curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post; temi generici, non di finanza: solo come modello di formato | https://www.instagram.com/reel/Dg-325WNI1h/ (visto 16/12)
@@ -34,11 +35,13 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 - Economia Svelata | animazione illustrata, sottotitoli con parole chiave gialle, liste "7 principi" | https://www.youtube.com/shorts/Z2PHvWx0TQY
 - Conti Chiari | omino stilizzato su sfondo crema, mito-domanda + "QUASI…", fonte nel primo fotogramma (aggiunto 15/12) | https://www.youtube.com/shorts/dMlzLXKGgAg
 - C.V.86 (dott.ssa Denise Pannozzo, commercialista) | busta paga e scadenze, grafica blu notte e oro con una cifra grande "in tasca", CTA "seguici per le prossime scadenze" (aggiunto 16/12) | https://www.youtube.com/shorts/h2h9wwK6YWI
+- Nota 17/12: per "risparmiare stipendio 2027" e "come risparmiare ogni mese" escono soprattutto Short di notizie fiscali, negozi e canali anonimi con immagini AI e dati senza fonte (es. Pr8eWxYu6Js): non aggiunti.
 - (da trovare con la ricerca) altri canali italiani di risparmio, budget, ETF e PAC spiegati
 
 ## TikTok (da costruire con la ricerca)
 - mikypacia | tredicesima e regali a fasce di budget (aggiunto 15/12) | https://www.tiktok.com/@mikypacia/video/7714589786027216161
 - Nota 15/12: l'oEmbed di TikTok ora restituisce solo il player, senza titolo né copertina; la data si ricava dall'ID del video (ID >> 32 = secondi Unix).
+- finanzasenzaparoloni | post a foto sulla tredicesima divisa in percentuali (aggiunta 17/12) | https://www.tiktok.com/@finanzasenzaparoloni/photo/7715499576957947158
 - (da trovare) altri creator italiani di finanza personale per giovani
 
 ## Pagine tolte
