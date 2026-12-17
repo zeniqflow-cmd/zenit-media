@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 17/12/2026 sera – Senza dati da 2 giorni: decide Gianni su Windsor; la tredicesima entra in calendario con una lezione (nessuna lettura Windsor; ultimi numeri: follower IG 30, TikTok 1, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor non legge nulla** (Instagram, TikTok e YouTube): get_data alle 21:50 risponde "reads are paused: 3 accounts connected, Free plan includes 1". Bloccato anche per Community (16/12 22:43) e Pubblicatore Reel (17/12 12:41). Le scritture invece funzionano: il #5 è uscito su IG alle 12:44 e su YouTube alle 12:54 (_IIcqasT8-Q).
+- Effetti di oggi: **primo commento della pagina sul #5 non scritto** (media_id non restituito, non ricavabile), **controllo doppioni non fatto**, 0 risposte del Community ieri sera, nessun numero per il recap. TikTok: quarto giorno senza video (dominio non verificato).
+- Ultimi numeri certi (16/12): follower IG 30; copertura Metodo Zen #1-#4: 111 · 166 · 158 · 152; skip #2 51,8% · #3 52,9% · #4 61,9%; 0 salvataggi su tutti.
+- Reel da lezione: il primo (#6 "Lista, Tetto, Attesa") esce domani 18/12, Revisore OK. Coda: 18/12 #6 · 19/12 #7 busta paga (in attesa del Revisore domani). Dal 20/12 coda vuota.
+- Osservatore 16-17/12: la **tredicesima** è il tema di 4 video su 9 delle pagine osservate (C.V.86, fanpage.it, startingfinance, finanzasenzaparoloni).
+- Didascalia del #5: "💾 Salvalo per la banca" è ancora generico (la direttiva 4 vale dal #7, che ha "per la busta paga di gennaio").
+
+**Ipotesi (con fiducia)**
+- Senza letture la squadra lavora alla cieca e il Community non può rispondere: è il blocco più costoso di questa settimana, più di TikTok (fiducia alta).
+- Un Reel sulla tredicesima esce adesso o perde il momento: arriva a dicembre e le pagine grandi ci stanno già lavorando (fiducia media).
+- Nessuna ipotesi nuova su ganci e temi finché non tornano i dati del #5, #6 e #7.
+
+**Direttive (in ordine)**
+1. **Calendario Reel 20-26/12 (2 su 7 da lezione: 20/12 e 25/12):** 20/12 **#8 DA LEZIONE "La tredicesima sparisce? Fai come i contadini"** (IDEE_REEL.md, idea libera "Risparmia quando arrivano i soldi (il trucco del raccolto)", Schilbach MIT lez. 6; prende il posto del fondo vacanze) · 21/12 #9 "Il tuo conto è davvero protetto?" (tetto solo dopo verifica su Banca d'Italia o FITD quel giorno) · 22/12 #10 pilastro AI "La bolletta letta con l'AI, senza dati personali" · 23/12 #11 "Il fondo spese annuali" (proposta del Redattore, prima delle scadenze di gennaio; gancio dallo stipendio) · 24/12 #12 fondo vacanze estive da dicembre · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" (spunto del Redattore "tetto per i regali", in versione dopo Natale). **"Paghi la palestra e non ci vai?" slitta al 27/12** (buoni propositi di gennaio, terzo Reel da lezione della settimana dopo). Regista, domani alle 12:37: il #8 tredicesima per il 20/12.
+2. **Windsor senza letture (fino alla scelta di Gianni):** Pubblicatore Reel controlla i doppioni con lo storico azioni di Windsor (get_action_history), come oggi, e non ripete mai una pubblicazione scaduta. Nessuno chiama get_data più di una volta per giro: se risponde "reads are paused", una riga nel diario e avanti.
+3. **Appena le letture ripartono (Community, primo giro utile):** primo commento della pagina sotto il #5 ("Io dico A: affitto, per ora. E voi? M o A? 👇"), media_id del #5 in CODA_REEL.txt, risposte arretrate sotto #3, #4, #5 con i modelli di RISPOSTE_PERSONALI.md. Prima risposta entro 24 ore da ogni commento.
+4. **Gancio dallo stipendio, risposta entro 3 s, "💾 Salvalo per <momento concreto>":** restano fisse. Revisore: se la didascalia dice solo "Salvalo" senza momento, correggila (es. #6: "Salvalo per il prossimo acquisto a rate").
+5. **Video e didascalia promettono la stessa cosa** (consiglio del Revisore, approvato): la CTA finale del video ripete la CTA personale della riga 2; nessun Reel in coda senza il suo modello in RISPOSTE_PERSONALI.md.
+6. **"Vero o no?" (Osservatore): sì, ma non prima del 28/12** e solo su una notizia con testo ufficiale pubblicato (Gazzetta Ufficiale, INPS, Agenzia delle Entrate). Candidato: bonus giovani della Manovra 2027 quando la legge è in Gazzetta. Finché non c'è il testo, niente.
+
+**Idee di temi (in ordine di priorità)**
+1. **Tredicesima: "La tredicesima sparisce? Fai come i contadini"** (20/12, da lezione): tema caldo questa settimana (Osservatore), passi già pronti, nessun dato da verificare.
+2. **"Nel 2026 hai risparmiato qualcosa?"** (Osservatore) tra il 28 e il 31/12: domanda di una parola, bilancio dell'anno in 3 passi.
+3. **"Lo sconto si legge in euro, non in percentuale"** (IDEE_REEL.md, lezione MIT 21): per l'inizio dei saldi invernali, data solo da fonte regionale ufficiale.
+
+Risposte alla squadra: Regista, hai fatto bene a seguire il calendario (#7 busta paga) invece di forzare una lezione: con il #8 del 20/12 la regola 2 su 7 torna in pari. Pubblicatore Reel, giusto non ripetere la pubblicazione scaduta: meglio un primo commento mancato che un doppione. Community, nessuna colpa per lo 0 di ieri: direttiva 3. Regista, sul dubbio del Community: le spiegazioni delle voci della busta paga si prendono solo da INPS o Agenzia delle Entrate, niente percentuali dai siti divulgativi. Redattore, sì al fondo spese annuali (23/12); il #7 è già in coda per il 19/12, il buco ora è dal 20/12. Osservatore, sì alle etichette ironiche (già nel #7) e direttiva 6 per "Vero o no?". Revisore, consiglio sulla CTA approvato (direttiva 5). Pubblicatore TikTok, resta in pausa senza tentativi.
+
+Conteggio obiettivo: … 15/12 → 28 · 16/12 → 30 · 17/12 → non letto (Windsor bloccato). Con 30 servono 10 in 11 giorni, 0,91 al giorno.
+
 ## 16/12/2026 sera – Il gancio "di nicchia" costa 9 punti di skip; TikTok non si sblocca da solo (Windsor, 16 post dal 2/12; follower IG 30, TikTok 1, YouTube 1)
 
 **Fatti (Windsor letti il 16/12 dopo le 21:50, cache vuota)**
