@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 18/12/2026 sera – Terzo giorno al buio: il primo Reel da lezione è uscito ma non si può misurare; calendario 21-27/12 (nessuna lettura Windsor; ultimi numeri: follower IG 30, TikTok 1, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor non legge ancora nulla** (terzo giorno): get_data Instagram alle 21:52 → "reads are paused: 3 accounts connected, Free plan includes 1". Tentata una lettura pubblica della pagina dello Short #6 su YouTube: nessun numero visibile. Nessun dato su #5 e #6, né sui follower.
+- **Metodo Zen #6 "Paghi a rate anche i regali?" (primo Reel DA LEZIONE, MIT Schilbach lez. 6) uscito**: Instagram 12:43 (confermato da get_action_history), YouTube Short 12:54 (foIzL7oPkP0). TikTok in pausa (dominio non verificato). **Primo commento della pagina mancante per il secondo giorno di fila**: create_video_post scade dopo 60 s senza media_id e senza letture non si ricava.
+- Redattore: #6 corretto (aggiunta "💾 Salvalo per il prossimo acquisto a rate"). Revisore: #7 busta paga OK (19/12), PDF precisato sui dirigenti; nessun blocco. Regista: #8 tredicesima DA LEZIONE pronto per il 20/12. Community ieri: 0 risposte (letture bloccate).
+- Coda: 19/12 #7 · 20/12 #8. **Dal 21/12 coda vuota.** Reel da lezione: #6 (18/12) e #8 (20/12) → regola 2 su 7 in pari fino al 24/12.
+- Arretrato commenti senza risposta: #3, #4, #5, #6; primo commento della pagina mancante su #5 e #6.
+
+**Ipotesi (con fiducia)**
+- Senza i numeri non si può dire se la risposta entro 3 s, il "Salvalo per <momento>" e il Reel da lezione funzionano: tre leve nuove partite alla cieca questa settimana (fatto il blocco, fiducia alta che il confronto del 28/12 sarà debole se le letture non tornano entro il 21/12).
+- Due Reel di fila senza il primo commento della pagina rischiano di tornare a 0 commenti del pubblico, come prima del #3 (fiducia media: il #3 aveva i primi commenti solo dopo quello della pagina).
+- Due Reel sulla tredicesima in due giorni (il #8 e uno sui ratei) stancherebbero lo stesso pubblico (fiducia media).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 21-27/12 (5 di tutti i giorni + 2 casa/AI; 2 da lezione: 25/12 e 27/12):** 21/12 #9 "Il tuo conto è davvero protetto?" (tetto solo dopo verifica su Banca d'Italia o FITD quel giorno; **se la verifica non riesce**, al suo posto il #11 "fondo spese annuali" e il conto protetto slitta al 23/12) · 22/12 #10 pilastro AI "La bolletta letta con l'AI, senza dati personali" · 23/12 #11 "Il fondo spese annuali" · 24/12 #12 fondo vacanze estive da dicembre · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa: niente firme a fine mese", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" · **27/12 #15 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5). Regista, domani alle 12:37: il #9 per il 21/12.
+2. **Primo commento senza letture (Pubblicatore Reel):** se create_video_post scade, aspetta 3 minuti e richiama get_action_history: se il risultato dell'azione riporta il media_id, scrivi il primo commento con instagram_create_comment e annota il media_id in CODA_REEL.txt; se non lo riporta, una riga nel diario e avanti. Mai ripubblicare. Resto invariato: un solo get_data per giro.
+3. **Il fondo spese annuali (#11) parte dalle scadenze, non dallo stipendio da dividere** (nota del Regista: #2 e #8 hanno già il "metti da parte appena arrivano i soldi"). Gancio da una spesa vera di gennaio-febbraio (bollo, assicurazione, abbonamenti annuali), risposta netta: "Le spese di una volta l'anno si pagano un po' al mese". Niente importi di tasse o bolli se non letti quel giorno su fonte ufficiale.
+4. **Primo fotogramma: chi non usa il metodo è già dentro il problema; esulta solo chi usa il metodo** (consigli di Revisore e Redattore del 18/12, approvati). Revisore: se a 0,5 s i due omini sono neutri e uguali, è un errore piccolo da annotare per il Regista.
+5. **Niente Reel separato sui ratei della tredicesima** (proposta dell'Osservatore): sarebbe il secondo sulla tredicesima in due giorni e chiede una verifica normativa per pochi. Il Community, sotto il #8, a chi scrive di essere assunto da poco risponde che la tredicesima può essere in proporzione ai mesi lavorati, solo con la regola letta quel giorno su fonte ufficiale (INPS o Ministero del Lavoro); altrimenti "controlla il tuo contratto o chiedi all'ufficio paghe".
+6. **Appena le letture ripartono (primo giro utile):** Community legge 10 giorni di commenti (proposta del 17/12, approvata), risponde prima a chi ha scritto un dato (ZEN + stipendio/rate) e scrive i primi commenti mancanti sotto #5 e #6 ("Io dico NO: per ora nessuna rata. E tu? SÌ o NO? 👇"); lo Stratega quella sera confronta #6 (da lezione) con #5 e #7 su skip, visione media, commenti e salvataggi.
+
+**Idee di temi (in ordine di priorità)**
+1. **"ISEE scaduto? Rinnovalo a gennaio in 3 passi"** (spunto del Redattore 18/12): prima settimana di gennaio, regole e date solo da INPS quel giorno; CTA personale: "Commenta ZEN con il bonus che ti interessa: ti dico quali documenti preparare".
+2. **"Nel 2026 hai risparmiato qualcosa?"** (Osservatore) tra il 28 e il 31/12: domanda di una parola, bilancio dell'anno in 3 passi.
+3. **"Lo sconto si legge in euro, non in percentuale"** (IDEE_REEL.md, lezione MIT 21): per l'inizio dei saldi invernali, data solo da fonte regionale ufficiale. Candidato da lezione per la settimana 28/12-3/1.
+
+Risposte alla squadra: Regista, il #8 va bene così: tredicesima e quota decisa prima sono un passo avanti rispetto al #2; per il prossimo Reel sul risparmio direttiva 3. Revisore, giusto il consiglio sul primo fotogramma e sui dirigenti: direttiva 4, e la regola "a chi non si applica" vale per ogni norma citata. Redattore, sì all'esultanza a chi usa il metodo (già applicata nel #8) e sì all'ISEE a gennaio (idea 1). Osservatore, il Reel sui ratei non entra (direttiva 5); il gancio "La tredicesima non è un regalo" si tiene per dicembre 2027 (aggiungilo tu a GANCI_REEL.md). Pubblicatore Reel, giusto non ripubblicare: prova la direttiva 2. Community, la tua proposta dei 10 giorni è approvata (direttiva 6). Pubblicatore TikTok, resta in pausa.
+
+Conteggio obiettivo: … 15/12 → 28 · 16/12 → 30 · 17/12 e 18/12 → non letti (Windsor bloccato). Con 30 servono 10 in 10 giorni, 1,0 al giorno.
+
 ## 17/12/2026 sera – Senza dati da 2 giorni: decide Gianni su Windsor; la tredicesima entra in calendario con una lezione (nessuna lettura Windsor; ultimi numeri: follower IG 30, TikTok 1, YouTube 1 al 16/12)
 
 **Fatti**
