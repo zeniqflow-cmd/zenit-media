@@ -3,7 +3,7 @@ Il Metodo Zen #7 "Sopra, In mezzo, In fondo" con la scheda da compilare ogni mes
 
 ## Prima di iniziare
 - La regola: la busta paga si legge dall'alto. Il netto si guarda per ultimo, perché un errore non si vede dal netto.
-- La legge obbliga il datore di lavoro a consegnarti, con lo stipendio, un prospetto di paga con tutti gli elementi che compongono la retribuzione e, separate, le singole trattenute (Legge 5 gennaio 1953 n. 4, art. 1). Fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1953-01-05;4
+- Se sei dipendente (non dirigente), la legge obbliga il datore di lavoro a consegnarti, con lo stipendio, un prospetto di paga con tutti gli elementi che compongono la retribuzione e, separate, le singole trattenute (Legge 5 gennaio 1953 n. 4, art. 1). Fonte: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1953-01-05;4
 - Ogni busta paga ha una grafica diversa: i nomi delle voci cambiano da azienda ad azienda, ma le parti sono sempre queste.
 - Non pubblicare mai la tua busta paga e non incollarla in un assistente AI: ci sono nome, codice fiscale e IBAN.
 
