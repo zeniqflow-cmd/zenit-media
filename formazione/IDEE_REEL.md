@@ -64,7 +64,8 @@ Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/re
 Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/cd41d9314c890bf85caa354aadf11a04_8WhNaFsFC8I.pdf
 
 ## Risparmia quando arrivano i soldi (il trucco del raccolto)
-stato: libera
+stato: usata
+usata: 2026-12-20 2026-12-18_tredicesima_contadini_voce_sara.mp4 (Metodo Zen #8)
 gancio: La tredicesima sparisce? Fai come i contadini
 passi: 1) decidi PRIMA che arrivi quanto della tredicesima (o dello stipendio) metti da parte; 2) spostalo il giorno stesso in cui arriva, su un conto separato; 3) spendi con serenità il resto, senza contare.
 perché funziona (dalla lezione): in Kenya (Duflo, Kremer e Robinson) un piccolo sconto sul fertilizzante offerto subito dopo il raccolto, quando i contadini avevano contanti, ha funzionato molto meglio di uno sconto grande alla semina, quando i soldi erano finiti. Conta il momento, non la forza di volontà. È un'analogia: dirlo.

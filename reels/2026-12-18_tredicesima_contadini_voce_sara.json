@@ -1,0 +1,139 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.79,
+  10.37,
+  13.81,
+  19.43,
+  21.73,
+  23.54,
+  26.55,
+  29.77
+ ],
+ "subs": [
+  [
+   0.0,
+   2.7,
+   "La tredicesima sparisce? Fai come i contadini."
+  ],
+  [
+   2.7,
+   5.79,
+   "La regola: decidi prima, sposti subito."
+  ],
+  [
+   5.79,
+   8.31,
+   "Uno: decidi la quota prima che arrivi."
+  ],
+  [
+   8.31,
+   10.37,
+   "Scrivila oggi, a mente fredda."
+  ],
+  [
+   10.37,
+   13.81,
+   "Due: spostala il giorno stesso, su un conto a parte."
+  ],
+  [
+   13.81,
+   16.59,
+   "Ma attenzione: i contadini del Kenya lo sanno."
+  ],
+  [
+   16.59,
+   19.43,
+   "Al raccolto hanno i soldi, alla semina non più."
+  ],
+  [
+   19.43,
+   21.73,
+   "Tre: il resto lo spendi sereno."
+  ],
+  [
+   21.73,
+   23.54,
+   "Così a gennaio ce l'hai ancora."
+  ],
+  [
+   23.54,
+   26.55,
+   "Segui: ogni giorno un metodo in tre passi."
+  ],
+  [
+   26.55,
+   29.77,
+   "Commenta ZEN con la tua tredicesima: ti mando il piano."
+  ]
+ ],
+ "b1": [
+  2.7,
+  2.52,
+  1.72,
+  2.78,
+  1.15,
+  0.905,
+  1.505,
+  1.61
+ ],
+ "b2": [
+  4.343,
+  3.435,
+  2.58,
+  4.215,
+  1.725,
+  1.358,
+  2.258,
+  2.415
+ ],
+ "frasi": [
+  [
+   "La tredicesima sparisce? Fai come i contadini.",
+   2.62
+  ],
+  [
+   "La regola: decidi prima, sposti subito.",
+   2.81
+  ],
+  [
+   "Uno: decidi la quota prima che arrivi.",
+   2.44
+  ],
+  [
+   "Scrivila oggi, a mente fredda.",
+   1.78
+  ],
+  [
+   "Due: spostala il giorno stesso, su un conto a parte.",
+   3.16
+  ],
+  [
+   "Ma attenzione: i contadini del Kenya lo sanno.",
+   2.7
+  ],
+  [
+   "Al raccolto hanno i soldi, alla semina non più.",
+   2.56
+  ],
+  [
+   "Tre: il resto lo spendi sereno.",
+   2.02
+  ],
+  [
+   "Così a gennaio ce l'hai ancora.",
+   1.53
+  ],
+  [
+   "Segui: ogni giorno un metodo in tre passi.",
+   2.73
+  ],
+  [
+   "Commenta ZEN con la tua tredicesima: ti mando il piano.",
+   2.94
+  ]
+ ]
+}
