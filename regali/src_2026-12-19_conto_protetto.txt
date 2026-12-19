@@ -1,0 +1,39 @@
+Il conto protetto: la checklist in 3 passi
+Il Metodo Zen #9 "Chiedi, Somma, Dividi" con la scheda da compilare. Ti bastano 10 minuti. @zeni_thdigital, dicembre 2026.
+
+## Prima di iniziare
+- La regola in una riga: i depositi sono garantiti fino a 100.000 € per depositante, in ogni banca. Lo dice il FITD, il Fondo Interbancario di Tutela dei Depositi.
+- La garanzia serve se la banca va in liquidazione: il fondo rimborsa i depositanti entro il limite di legge.
+- Tutte le banche italiane aderiscono al FITD, tranne le banche di credito cooperativo, che aderiscono al Fondo di Garanzia dei Depositanti del Credito Cooperativo.
+- Non scrivere IBAN, codici o password su questo foglio né in un assistente AI.
+
+## Passo 1: Chiedi (a quale fondo aderisce la tua banca)
+- Chiedilo in filiale, nell'app o cercalo sul sito della banca, alla voce "protezione dei depositi".
+- [ ] Banca 1: fondo di garanzia ______
+- [ ] Banca 2: fondo di garanzia ______
+- [ ] Banca 3: fondo di garanzia ______
+
+## Passo 2: Somma (i conti nella stessa banca)
+- Se hai più conti nella stessa banca, si sommano: il tetto è uno solo per te in quella banca, non uno per conto.
+- Il conto cointestato si divide in parti uguali tra i titolari, ognuno con il suo tetto.
+- [ ] Banca 1: totale dei miei depositi, circa ______ €
+- [ ] Banca 2: totale dei miei depositi, circa ______ €
+- [ ] Ogni totale è sotto il tetto: sì / no
+
+## Passo 3: Dividi (depositi sì, titoli no)
+- Sono depositi: il conto corrente e il conto deposito.
+- Non sono coperti dal fondo: azioni, obbligazioni e pronti contro termine emessi dalla banca.
+- [ ] I miei depositi: ______
+- [ ] Quello che non è un deposito: ______
+- [ ] Ho capito cosa è coperto e cosa no: sì / no
+
+## Da ricordare
+- Il rimborso, secondo il FITD, arriva di regola entro 7 giorni lavorativi dalla liquidazione della banca; alcune posizioni possono essere rimborsate più tardi.
+- Se apri un conto nuovo, rifai il passo 1 e il passo 2 per quella banca.
+- Per i tuoi casi particolari chiedi alla banca o leggi le informazioni sul sito del fondo.
+
+## Fonti
+- FITD, opuscolo "Cosa facciamo" (letto il 19/12/2026): https://www.fitd.it/Content/public/FITD_opuscolo_informativo_cosa_facciamo.pdf
+- FITD, brochure informativa: https://www.fitd.it/Content/public/FITD_brochure.pdf
+
+Metodo didattico per conoscere la tutela dei depositi: non indica prodotti né società, non promette guadagni. Esempio didattico. Non è consulenza finanziaria.

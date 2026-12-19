@@ -1,0 +1,139 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.75,
+  9.58,
+  11.68,
+  16.83,
+  20.36,
+  22.065,
+  24.425,
+  27.925
+ ],
+ "subs": [
+  [
+   0.0,
+   1.81,
+   "Il tuo conto è davvero protetto?"
+  ],
+  [
+   1.81,
+   4.75,
+   "Sì, fino a centomila euro per banca."
+  ],
+  [
+   4.75,
+   7.49,
+   "Uno: chiedi alla banca a quale fondo aderisce."
+  ],
+  [
+   7.49,
+   9.58,
+   "Tutte le banche ne hanno uno."
+  ],
+  [
+   9.58,
+   11.68,
+   "Due: somma i conti nella stessa banca."
+  ],
+  [
+   11.68,
+   14.16,
+   "Ma attenzione: non tutto è un deposito."
+  ],
+  [
+   14.16,
+   16.83,
+   "Azioni e obbligazioni non sono coperte."
+  ],
+  [
+   16.83,
+   20.36,
+   "Tre: dividi la lista. Depositi sì, titoli no."
+  ],
+  [
+   20.36,
+   22.065,
+   "Ora sai cosa è al sicuro."
+  ],
+  [
+   22.065,
+   24.425,
+   "Segui: ogni giorno un metodo nuovo."
+  ],
+  [
+   24.425,
+   27.925,
+   "Commenta ZEN con cosa hai in banca: ti dico cosa è coperto."
+  ]
+ ],
+ "b1": [
+  1.81,
+  2.74,
+  1.05,
+  2.48,
+  1.765,
+  0.853,
+  1.18,
+  1.75
+ ],
+ "b2": [
+  3.563,
+  3.622,
+  1.575,
+  3.863,
+  2.648,
+  1.279,
+  1.77,
+  2.625
+ ],
+ "frasi": [
+  [
+   "Il tuo conto è davvero protetto?",
+   1.73
+  ],
+  [
+   "Sì, fino a centomila euro per banca.",
+   2.66
+  ],
+  [
+   "Uno: chiedi alla banca a quale fondo aderisce.",
+   2.66
+  ],
+  [
+   "Tutte le banche ne hanno uno.",
+   1.81
+  ],
+  [
+   "Due: somma i conti nella stessa banca.",
+   1.82
+  ],
+  [
+   "Ma attenzione: non tutto è un deposito.",
+   2.4
+  ],
+  [
+   "Azioni e obbligazioni non sono coperte.",
+   2.39
+  ],
+  [
+   "Tre: dividi la lista. Depositi sì, titoli no.",
+   3.25
+  ],
+  [
+   "Ora sai cosa è al sicuro.",
+   1.41
+  ],
+  [
+   "Segui: ogni giorno un metodo nuovo.",
+   2.08
+  ],
+  [
+   "Commenta ZEN con cosa hai in banca: ti dico cosa è coperto.",
+   3.22
+  ]
+ ]
+}
