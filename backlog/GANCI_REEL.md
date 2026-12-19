@@ -28,6 +28,7 @@ Valutazione critica:
 |---|---|---|
 | Risparmiare non vuol dire rinunciare al caffè. | Parti dalle spese fisse, non dai caffè. | budget |
 | La palestra pagata all'anno non è un risparmio. | Lo è solo se ci vai davvero. | #9 palestra (21/12) |
+| La tredicesima non è un regalo. | È paga tua: decidi prima dove va. | tredicesima, da tenere per dicembre 2027 (Osservatore 18/12, Stratega 18/12) |
 | Il tasso zero non sempre costa zero. | Guarda il TAEG: dentro ci sono anche le spese. | rate (IDEE_REEL "Il tasso a zero che ti costa di più") |
 
 ## Conversazione (domanda che fa rispondere con una parola)
