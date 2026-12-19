@@ -11,4 +11,5 @@ Formato "gancio interrotto": Sara attacca il gancio di un Metodo Zen già uscito
 - Pubblicazione: Windsor `instagram_create_story`, account 17841479743394003, `video_url` = URL raw GitHub del file su main, dopo che lo Short dello stesso Metodo Zen è uscito su YouTube.
 
 ## Registro
-- 2026-12-15 | 2026-12-15_seguici_youtube.mp4 | gancio Metodo Zen #3 | prova, in attesa del "vai"
+- 2026-12-15 | 2026-12-15_seguici_youtube.mp4 | gancio Metodo Zen #3 | pubblicata 19/12 20:32 (ora italiana) dopo il "vai" di Gianni
+- Frequenza proposta: 1 storia a settimana, con il gancio di un Metodo Zen già uscito come Short su YouTube.
