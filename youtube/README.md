@@ -11,9 +11,16 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 - Regole Zenith: max 1-2 numeri detti, niente promesse né titoli/fondi, fonti primarie con link nella descrizione
   (video della lezione + studio), chiusura "Esempio didattico. Non è consulenza finanziaria.", voce IA dichiarata.
 
-## Frequenza proposta
-- 1 video a settimana, la domenica alle 10:30 (ora italiana), sul Metodo Zen della settimana.
-- La voce costa 3-4 richieste Gemini TTS (limite gratuito: 10 al giorno per modello; il Regista ne usa 1 al giorno).
+## Frequenza (approvata da Jonny il 19/12/2026)
+- 1 video a settimana, esce la domenica alle 9:12 (ora italiana), sul Metodo Zen della settimana.
+- Attività "Regista Approfondimento YouTube" (venerdì): prepara il video e lo mette in youtube/CODA_YOUTUBE.txt come
+  in_attesa per la domenica dopo (silenzio-assenso: esce salvo STOP di Jonny).
+- Attività "Pubblicatore Approfondimento YouTube" (domenica 9:12): pubblica la riga di oggi della coda.
+- Windsor gratuito: 1 solo upload YouTube al giorno (si azzera alle 9:00 italiane). La domenica lo usa l'approfondimento:
+  il Pubblicatore scrive una riga "youtube | saltato: approfondimento" in reels/ESITI_PIATTAFORME.txt, così lo Short
+  della domenica non parte e il Pubblicatore TikTok/YouTube lo recupera lunedì.
+- La voce costa 3-4 richieste Gemini TTS (limite gratuito: 10 al giorno per modello; il Regista dei Reel ne usa 1).
+  Per le ancore usare gemini-3.5-flash-lite: gemini-flash-latest ha solo 20 richieste al giorno.
 
 ## Come si fa
 1. Contenuto: `reels/src/yt_<data>_<tema>.py` (modello: yt_2026-12-15_scarica_dividi_scegli.py).
@@ -27,4 +34,4 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 ## Registro
 | data | file | stato |
 |---|---|---|
-| 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | prova, in attesa del "vai" di Jonny |
+| 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | "vai" di Jonny il 19/12, esce il 20/12 |
