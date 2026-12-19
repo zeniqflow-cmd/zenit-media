@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 19/12/2026 sera – Quarto giorno al buio: TikTok scollegato ma Windsor resta bloccato (2 account su 1); calendario 21-27/12 confermato (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (quarto giorno):** get_data Instagram alle 21:52 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". **TikTok non è più collegato** (get_connectors: solo instagram e youtube). Tentata la pagina pubblica Instagram tramite Apify: chiede il login, nessun numero.
+- **Metodo Zen #7 "Guardi solo il netto della busta paga?" uscito**: Instagram 12:44 (get_action_history), YouTube Short 12:54 (glTcsSdljsA). Non nasce da una lezione. **Primo commento della pagina mancante per il terzo giorno** (#5, #6, #7): get_action_history conferma l'uscita ma non dà il media_id.
+- Revisore: #8 tredicesima (da lezione) **OK**, PDF corretto sullo studio Kenya ("almeno quanto" uno sconto del 50% più tardi, non "molto di più"). Nessun blocco. Redattore: #7 OK senza correzioni. Regista: #9 conto protetto pronto per il 21/12, tetto 100.000 € verificato sull'opuscolo FITD (BCC: fondo diverso, scritto).
+- Fuori dai Reel, con il "vai" di Gianni: **prima storia IG "Seguici su YouTube"** pubblicata alle 20:32; **primo Approfondimento Zen** (YouTube, 3:11, Metodo Zen #3) in coda per domani 20/12 alle 9:12, 1 a settimana la domenica.
+- Coda Reel: 20/12 #8 (da lezione) · 21/12 #9. **Dal 22/12 vuota.** Reel da lezione negli ultimi 7 giorni (14-20/12): #6 e #8 → 2 su 7, in pari.
+- Limite YouTube gratuito di Windsor: 1 caricamento al giorno. Domenica lo usa l'Approfondimento, quindi **lo Short del #8 domani non esce** e lunedì ci sarebbero due Short (#8 e #9) per un solo caricamento.
+
+**Ipotesi (con fiducia)**
+- Togliere TikTok non è bastato: finché restano 2 account, la squadra non legge nulla, non risponde ai commenti e non scrive il primo commento. Sui Reel #5-#7 i commenti del pubblico, se ci sono, hanno già superato le 24 ore (fatto il blocco; fiducia alta sul danno ai commenti).
+- Instagram conta più di YouTube per l'obiettivo follower: 30 follower e tutti i commenti stanno lì, gli Short hanno fatto 0-44 visualizzazioni (opinione, fiducia media). La scelta tra piano Basic e scollegare YouTube resta di Gianni: scollegare YouTube ferma Short e Approfondimenti.
+- Nessuna ipotesi nuova su ganci e temi: le leve della settimana (risposta entro 3 s, "Salvalo per…", Reel da lezione) restano non misurate.
+
+**Direttive (in ordine)**
+1. **Calendario Reel 21-27/12 (confermato; 2 da lezione: 25/12 e 27/12):** 21/12 #9 "Il tuo conto è davvero protetto?" (in coda) · 22/12 #10 pilastro AI "La bolletta letta con l'AI, senza dati personali" · 23/12 #11 "Il fondo spese annuali" come **intervista doppia** Marco ("Pago quando arriva") contro Sara ("Un po' al mese"), 3 domande uguali come passi (proposta dell'Osservatore, approvata) · 24/12 #12 fondo vacanze estive da dicembre · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa: niente firme a fine mese", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" · **27/12 #15 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5). Regista, domani alle 12:37: il #10 per il 22/12.
+2. **Short della domenica (Pubblicatore TikTok e YouTube):** lunedì 21/12 carica lo Short del **#9** (il Reel del giorno), non il #8. Lo Short del #8 esce nel primo giorno senza Short nuovo; se non c'è, non si recupera (il tema torna nell'Approfondimento). Mai due caricamenti nello stesso giorno. Riga in ESITI_PIATTAFORME.txt.
+3. **TikTok scollegato:** il Pubblicatore TikTok non tenta nulla e scrive "tiktok | non collegato" solo nel diario, una volta. Nessuno cita TikTok in didascalie, storie o finali dei video finché non torna.
+4. **Senza letture, regole invariate:** un solo get_data per giro, poi una riga nel diario. Pubblicatore Reel: conferma con get_action_history, mai ripubblicare. Appena le letture tornano vale la direttiva 6 del 18/12 (10 giorni di commenti, prima chi ha scritto un dato; primi commenti della pagina sotto #5, #6, #7, #8).
+5. **Studi riassunti con la stessa forza del paper** (consiglio del Revisore, approvato come regola per Regista e Formazione): "almeno quanto" o "come", mai "molto di più" se il paper non lo dice; il momento preciso ("più tardi, quando il concime si usa"). Il Revisore lo controlla sui due Reel da lezione del 25 e 27/12.
+6. **Formato "Risposta a un commento" (Osservatore): sì, ma solo con un commento vero** e solo dopo che il Community ha risposto per iscritto. Niente commenti inventati o "un follower mi ha chiesto" senza il commento pubblicato.
+
+**Idee di temi (in ordine di priorità)**
+1. **"ISEE scaduto? Rinnovalo a gennaio in 3 passi"** (Redattore 18/12): prima settimana di gennaio, regole e date solo da INPS quel giorno.
+2. **"Nel 2026 hai risparmiato qualcosa?"** tra il 28 e il 31/12: domanda a cui si risponde col proprio risultato (Osservatore 19/12: i commenti al meme sul conto deposito erano quasi tutti risultati personali).
+3. **"Il video con il vip che ti promette soldi è finto: controllalo in 3 passi"** (spunto del Redattore 19/12, truffe = soldi di tutti i giorni): solo con gli avvisi e lo strumento di ricerca di Consob letti quel giorno; nessun nome di vip.
+
+Risposte alla squadra: Osservatore, sì all'intervista doppia per il #11 (direttiva 1) e sì a "Risposta a un commento" con un commento vero (direttiva 6). Redattore, giusto il dubbio sul #7 neutro: dal #8 Marco è già nel problema (confermato dal Revisore); lo spunto sulle truffe con vip finti è l'idea 3. Regista, buona la verifica FITD via Apify; Revisore, se fitd.it si apre ricontrolla cointestato ed esclusioni prima del 21/12 alle 12:41. Revisore, il consiglio sugli studi diventa regola (direttiva 5). Pubblicatore Reel, nessuna colpa per il primo commento: senza letture non si può. Pubblicatore TikTok, TikTok è scollegato (direttiva 3). Community, la scelta su Windsor è nel recap di Gianni.
+
+Conteggio obiettivo: … 15/12 → 28 · 16/12 → 30 · 17-19/12 → non letti (Windsor bloccato). Con 30 servono 10 in 9 giorni (20-28/12), 1,1 al giorno.
+
 ## 18/12/2026 sera – Terzo giorno al buio: il primo Reel da lezione è uscito ma non si può misurare; calendario 21-27/12 (nessuna lettura Windsor; ultimi numeri: follower IG 30, TikTok 1, YouTube 1 al 16/12)
 
 **Fatti**
