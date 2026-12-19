@@ -27,9 +27,10 @@ Il Metodo Zen #8 "Decidi, Sposta, Goditi" con la scheda da compilare. Ti bastano
 - [ ] A fine gennaio controllo: la quota è ancora sul conto a parte? sì / no
 
 ## Perché funziona: il trucco del raccolto
-- In uno studio in Kenya (Duflo, Kremer e Robinson, 2011) molti contadini volevano comprare il concime al momento del raccolto, quando avevano i soldi. Alla semina, quando serviva, i soldi erano già finiti tra spese, feste e richieste di amici.
-- Un piccolo sconto offerto subito, al raccolto, ha funzionato molto di più di uno sconto grande alla semina, quando i soldi non c'erano più.
+- In uno studio in Kenya (Duflo, Kremer e Robinson, 2011) molti contadini volevano comprare il concime al momento del raccolto, quando avevano i soldi. Più avanti nella stagione, quando il concime serviva nei campi, i soldi erano già finiti tra spese, feste e richieste di amici.
+- Un piccolo sconto offerto subito, al raccolto (la consegna gratis del concime), ha funzionato almeno quanto uno sconto del 50% offerto più tardi, quando i soldi non c'erano più.
 - È un'analogia, non un dato sull'Italia: conta il momento in cui decidi, più della forza di volontà.
+- Studio: https://economics.mit.edu/sites/default/files/2022-08/Nudging%20Farmers%20to%20Use%20Fertilizer.pdf
 
 ## Vuoi approfondire? La lezione originale
 - Lecture 6, Time Preferences (Applications) II, Frank Schilbach, corso 14.13 Psychology and Economics, MIT OpenCourseWare (2020).
