@@ -34,4 +34,4 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 ## Registro
 | data | file | stato |
 |---|---|---|
-| 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | "vai" di Jonny il 19/12, esce il 20/12 |
+| 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | pubblicato 20/12 09:13, id 2rltNQvtXcs (https://www.youtube.com/watch?v=2rltNQvtXcs) |

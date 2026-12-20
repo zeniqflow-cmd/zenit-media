@@ -1,3 +1,3 @@
 # Coda degli Approfondimenti Zen su YouTube (video lunghi). Campi: data di uscita | video in youtube/ | testo in youtube/ (riga 1 = titolo) | stato
 # Stati: in_attesa (esce da solo, silenzio-assenso come i Reel) · approvato · bloccato · pubblicato HH:MM id <id> · errore: <motivo>
-2026-12-20 | 2026-12-15_approfondimento_zen3.mp4 | 2026-12-15_approfondimento_zen3_youtube.txt | approvato
+2026-12-20 | 2026-12-15_approfondimento_zen3.mp4 | 2026-12-15_approfondimento_zen3_youtube.txt | pubblicato 09:13 id 2rltNQvtXcs
