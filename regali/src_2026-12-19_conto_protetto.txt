@@ -5,6 +5,7 @@ Il Metodo Zen #9 "Chiedi, Somma, Dividi" con la scheda da compilare. Ti bastano 
 - La regola in una riga: i depositi sono garantiti fino a 100.000 € per depositante, in ogni banca. Lo dice il FITD, il Fondo Interbancario di Tutela dei Depositi.
 - La garanzia serve se la banca va in liquidazione: il fondo rimborsa i depositanti entro il limite di legge.
 - Tutte le banche italiane aderiscono al FITD, tranne le banche di credito cooperativo, che aderiscono al Fondo di Garanzia dei Depositanti del Credito Cooperativo.
+- Conto alle Poste? Banca d'Italia scrive: "I depositi presso le poste, quindi, non sono protetti dal Fondo ma godono della garanzia dello Stato."
 - Non scrivere IBAN, codici o password su questo foglio né in un assistente AI.
 
 ## Passo 1: Chiedi (a quale fondo aderisce la tua banca)
@@ -35,5 +36,6 @@ Il Metodo Zen #9 "Chiedi, Somma, Dividi" con la scheda da compilare. Ti bastano 
 ## Fonti
 - FITD, opuscolo "Cosa facciamo" (letto il 19/12/2026): https://www.fitd.it/Content/public/FITD_opuscolo_informativo_cosa_facciamo.pdf
 - FITD, brochure informativa: https://www.fitd.it/Content/public/FITD_brochure.pdf
+- Banca d'Italia, "La tutela dei depositi in 5 domande" (letta il 20/12/2026): https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/la-tutela-dei-depositi-in-5-domande/
 
 Metodo didattico per conoscere la tutela dei depositi: non indica prodotti né società, non promette guadagni. Esempio didattico. Non è consulenza finanziaria.
