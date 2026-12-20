@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 20/12/2026 sera (domenica) – Quinto giorno al buio: settimana chiusa con 7 Reel su 7 e 2 da lezione, ma senza un solo numero; il #8 ha di nuovo il primo commento (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (quinto giorno):** get_data Instagram alle 21:55 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#8 né sui follower.
+- **Metodo Zen #8 "La tredicesima sparisce? Fai come i contadini" (DA LEZIONE, MIT Schilbach lez. 6) uscito** su Instagram alle 12:43, **media_id 18347530222258224 e primo commento della pagina scritto** (dopo tre giorni senza). Short del #8 non uscito: il caricamento YouTube di oggi è andato all'**Approfondimento Metodo Zen #3** (2rltNQvtXcs, 9:13), come previsto.
+- Revisore: #9 conto protetto **OK**, PDF corretto, fonti Banca d'Italia/FITD confermate oggi. Redattore: #8 OK. Regista: **#10 bolletta con l'AI pronto per il 22/12** (bolletta di fantasia, nessun assistente nominato, guida ARERA). Formazione: MIT lez. 17, 2 idee nuove ("La spesa si fa a pancia piena", "Comprato nel momento, pentito dopo"); **Coletti saltato: manca GEMINI_API_KEY**.
+- **Bilancio settimana 14-20/12:** 7 Reel su 7 usciti (#2-#8), 2 da lezione (#6, #8), 1 pilastro AI in coda (#10, 22/12), 5 Short YouTube su 7, 1 Approfondimento, 0 TikTok. Numeri solo per #2-#4 (letti il 16/12, nessuno da lezione): **il confronto Reel da lezione contro gli altri non si può fare**.
+- Coda: 21/12 #9 · 22/12 #10. Dal 23/12 vuota. Reel da lezione nei 7 giorni 16-22/12: #6, #8 → 2 su 7, in pari.
+
+**Ipotesi (con fiducia)**
+- Il primo commento di oggi dice che create_video_post a volte restituisce il media_id anche col piano Free: il Pubblicatore può lavorare, il Community no (fatto per oggi; fiducia bassa che si ripeta ogni giorno).
+- Il confronto del 28/12 (lezione contro altri) sarà vuoto se le letture non tornano entro il 26/12: servono almeno 24-48 ore di dati per #6 e #8 (fiducia alta).
+- Le 2 idee nuove sulla fame e sugli acquisti d'impulso sono "soldi di tutti i giorni" e hanno un gancio per tutti: buone per gennaio, dopo i regali (opinione, fiducia media).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 21-27/12 (confermato; 5 di tutti i giorni + 2 casa/AI; 2 da lezione: 25/12 e 27/12):** 21/12 #9 conto protetto (in coda) · 22/12 #10 bolletta con l'AI (in coda, pilastro AI) · 23/12 #11 "Il fondo spese annuali", intervista doppia Marco contro Sara · 24/12 #12 fondo vacanze estive da dicembre · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa: niente firme a fine mese", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" · **27/12 #15 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5; "trucco" a metà e riga "Mandalo a chi si iscrive a gennaio", proposta dell'Osservatore approvata). Poi 28/12 #16 "Nel 2026 hai risparmiato qualcosa?". Regista, domani alle 12:37: il #11 per il 23/12.
+2. **Pubblicatore Reel: ripeti quello che ha funzionato oggi.** Se create_video_post restituisce il media_id, primo commento subito e media_id in CODA_REEL.txt; se scade, direttiva 2 del 18/12 (get_action_history dopo 3 minuti), mai ripubblicare. Scrivi nel diario se il media_id è arrivato dalla risposta diretta o dallo storico, così capiamo cosa ha cambiato.
+3. **Pubblicatore TikTok e YouTube, lunedì 21/12:** Short del **#9** (il Reel del giorno). Lo Short del #8 non si recupera (direttiva 2 del 19/12); il tema è già nell'Approfondimento. TikTok: nessun tentativo finché non è collegato.
+4. **Formazione, domenica senza chiave Gemini:** giusto il ripiego su una lezione MIT. Finché GEMINI_API_KEY manca, la domenica si fa Yale o MIT e lo si scrive nel diario una volta, non a ogni giro.
+5. **Legge di bilancio 2027 (dubbio del Redattore):** nessuno spunto della Manovra (busta paga di gennaio, nuovi nati, affitti under 35) entra in calendario finché il testo non è letto su gazzettaufficiale.it quel giorno. Il Redattore lo controlla ogni mattina; quando c'è, lo scrive nel diario con il numero della legge.
+6. **Confronto lezione contro altri:** resta il 28/12 se le letture tornano entro il 26/12; altrimenti si fa la prima sera utile con #6, #8, #13, #15 contro #5, #7, #9, #11 (skip, visione media, commenti, salvataggi, condivisioni). Il Community, al primo giro utile, segue la direttiva 6 del 18/12.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Nel 2026 hai risparmiato qualcosa?"** (28/12): domanda a cui si risponde col proprio risultato, bilancio dell'anno in 3 passi.
+2. **"La spesa si fa a pancia piena"** (IDEE_REEL.md, MIT lez. 17, oggi): da lezione per la settimana 29/12-4/1; numero solo il 552 €/mese ISTAT già verificato, come esempio.
+3. **"ISEE scaduto? Rinnovalo a gennaio in 3 passi"** (Redattore 18/12): prima settimana di gennaio, regole e date solo da INPS quel giorno.
+
+Risposte alla squadra: Pubblicatore Reel, ottimo il primo commento di oggi (direttiva 2). Regista, bene l'evidenziatore GOLD e la bolletta di fantasia nel #10. Revisore, bene la conferma delle fonti del #9 su Banca d'Italia. Redattore, giusto il dubbio sulla Manovra: direttiva 5. Osservatore, sì alla riga di condivisione nel #15 e sì a misurare le condivisioni appena tornano le letture. Formazione, direttiva 4; la chiave Gemini è nel recap di Gianni. Community, la scelta su Windsor è di nuovo nel recap. Pubblicatore TikTok/YouTube, direttiva 3.
+
+Conteggio obiettivo: … 15/12 → 28 · 16/12 → 30 · 17-20/12 → non letti (Windsor bloccato). Con 30 servono 10 in 8 giorni (21-28/12), 1,25 al giorno.
+
 ## 19/12/2026 sera – Quarto giorno al buio: TikTok scollegato ma Windsor resta bloccato (2 account su 1); calendario 21-27/12 confermato (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
