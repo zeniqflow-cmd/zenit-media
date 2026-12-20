@@ -22,12 +22,12 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 
 ## Finanza personale in italiano (priorità)
 - pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 19/12: ancora il più recente, 47 like e 1 commento; terzo giro senza Reel nuovi: se il 26/12 è ancora fermo, si toglie)
-- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/DhBKYWYCbPs/ (visto 19/12: 106 like e 44 commenti; la pagina non mostra l'elenco dei Reel, il prossimo giro cercarne uno nuovo con la ricerca)
-- michelemadonnareal | regole di finanza in lista; i Reel-notizia (sentenze) vanno molto più dei consigli sponsorizzati | https://www.instagram.com/reel/DhD1p_EIKCT/ (visto 18/12; i Reel sponsorizzati con parola chiave PIANO restano a 5-17 like)
-- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/DhDvyEONPYo/ (visto 18/12)
+- chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/DhGUWATE61-/ (visto 20/12 tramite ricerca: Reel sponsorizzato del 18/12, like nascosti, 10 commenti; il Reel NATALE del 15/12 è a 207 like e 267 commenti; la pagina non mostra l'elenco dei Reel: si trova con "site:instagram.com/reel chiarapieralli")
+- michelemadonnareal | regole di finanza in lista; i Reel-notizia (sentenze) vanno molto più dei consigli sponsorizzati | https://www.instagram.com/reel/DhIhP9HoWei/ (visto 20/12: con parola chiave CONTO e cifra-soglia il 18/12 è virale, 116 like e 37 commenti; con PIANO 5 like. Reel sponsorizzati su conti e investimenti: solo come confronto di CTA, mai come modello di contenuto)
+- giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/DhGb0zxtZ3p/ (visto 20/12: dal 17/12 solo annunci della sua app in arrivo a gennaio, 50-87 like, nessuna idea utile; se il 25/12 è ancora così, si toglie)
 - startingfinance | notizie di economia con ironia e meme, migliaia di like; alcuni Reel sponsorizzati o "contenuto AI" (aggiunta 17/12) | https://www.instagram.com/reel/DhGP5aFNAHD/ (visto 19/12, virale: 2.354 like)
-- economika___ | divulgazione economica con meme e schede bianche a parole evidenziate; Reel sulla tredicesima a 1.101 like; alcuni Reel sponsorizzati, corso in bio (aggiunta 18/12) | https://www.instagram.com/reel/DhDNyQyRe03/ (visto 18/12)
-- (da trovare con la ricerca) ioinvesto, pilloledieconomia, 2cents di Assogestioni
+- economika___ | divulgazione economica con meme e schede bianche a parole evidenziate; Reel sulla tredicesima a 1.101 like; alcuni Reel sponsorizzati, corso in bio (aggiunta 18/12) | https://www.instagram.com/reel/DhGNtXjBmdO/ (visto 20/12: notizia sui contratti collettivi, 1.200 like e 45 commenti; il 17/12 Reel sponsorizzato sulle pensioni, 370 like)
+- (da trovare con la ricerca) ioinvesto (su TikTok dal 20/12), pilloledieconomia, 2cents di Assogestioni
 
 ## Formato (animazione con personaggio, come Marco e Sara)
 - curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post; temi generici, non di finanza: solo come modello di formato | https://www.instagram.com/reel/DhGv9WgNo2O/ (visto 19/12; i Reel recenti sono segnati "AI content")
@@ -41,6 +41,8 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 - Nota 18/12: per "tredicesima 2026" i primi 3 risultati sono schede ferme di 6-11 s (anche UkVj_k3q2JE, canale non visibile).
 - canale con logo "BS" (nome non leggibile) | intervista doppia a schermo diviso: due strumenti diventano due persone con le stesse domande (aggiunto 19/12) | https://www.youtube.com/shorts/6ODyqpQD53Q
 - Nota 19/12: per "conto deposito o investire" il primo risultato è di Facile.it (azienda di confronto, non un modello).
+- serie "Il perché delle cose" (nome del canale non visibile) | omini stilizzati bianchi su fondo scuro, domanda "perché X guadagna anche se…", "trucco" a metà, CTA "mandalo a chi…"; il formato più vicino a Marco e Sara (aggiunto 20/12) | https://www.youtube.com/shorts/JDzvS5Hfjgk
+- Nota 20/12: per "bolletta luce come leggerla" il primo risultato è di Roberto Usai (aEClwTlABNs, 81 s, bolletta di esempio evidenziata dall'alto); per "abbonamento palestra soldi" il primo è startingfinance (-hPHFOOKX20), lo stesso video uscito su Instagram e TikTok a giugno.
 - (da trovare con la ricerca) altri canali italiani di risparmio, budget, ETF e PAC spiegati
 
 ## TikTok (da costruire con la ricerca)
@@ -49,6 +51,8 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 - finanzasenzaparoloni | post a foto sulla tredicesima divisa in percentuali (aggiunta 17/12) | https://www.tiktok.com/@finanzasenzaparoloni/photo/7715499576957947158
 - nundiniconsulting | consulenza del lavoro, titoli-avviso con ⚠️ su tredicesima e busta paga (aggiunto 18/12) | https://www.tiktok.com/@nundiniconsulting/video/7717619099278265639
 - budgeting.with.eofficial | budget dei regali per persona, video-risposta ai commenti (aggiunta 19/12) | https://www.tiktok.com/@budgeting.with.eofficial/video/7712904269963267367
+- ioinvesto_official | calcoli di tutti i giorni (costo a volta dell'abbonamento in palestra) (aggiunta 20/12) | https://www.tiktok.com/@ioinvesto_official/video/7707300930601094402
+- Nota 20/12: "risparmiare vacanze estate" su TikTok dà solo agenzie di viaggio e giornali: nessun creator di finanza.
 - (da trovare) altri creator italiani di finanza personale per giovani
 
 ## Pagine tolte
