@@ -1,0 +1,139 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.16,
+  10.62,
+  13.69,
+  18.06,
+  20.55,
+  23.04,
+  25.38,
+  28.69
+ ],
+ "subs": [
+  [
+   0.0,
+   2.22,
+   "La bolletta non torna? Leggila così."
+  ],
+  [
+   2.22,
+   5.16,
+   "Copri i tuoi dati, poi chiedi all'AI."
+  ],
+  [
+   5.16,
+   7.57,
+   "Uno: copri nome, indirizzo e codici."
+  ],
+  [
+   7.57,
+   10.62,
+   "Poi la foto. Il passo tre è il più importante."
+  ],
+  [
+   10.62,
+   13.69,
+   "Due: chiedi all'AI di spiegarti ogni voce."
+  ],
+  [
+   13.69,
+   16.08,
+   "Ma attenzione: l'AI a volte sbaglia."
+  ],
+  [
+   16.08,
+   18.06,
+   "Per questo c'è il passo tre."
+  ],
+  [
+   18.06,
+   20.55,
+   "Tre: confronta con la guida ufficiale ARERA."
+  ],
+  [
+   20.55,
+   23.04,
+   "Ora sai cosa paghi, voce per voce."
+  ],
+  [
+   23.04,
+   25.38,
+   "Segui: ogni giorno un metodo nuovo."
+  ],
+  [
+   25.38,
+   28.69,
+   "Commenta ZEN con la voce che non capisci: te la spiego."
+  ]
+ ],
+ "b1": [
+  2.22,
+  2.41,
+  1.535,
+  2.39,
+  1.245,
+  1.245,
+  1.17,
+  1.655
+ ],
+ "b2": [
+  3.87,
+  4.095,
+  2.303,
+  3.278,
+  1.868,
+  1.868,
+  1.755,
+  2.483
+ ],
+ "frasi": [
+  [
+   "La bolletta non torna? Leggila così.",
+   2.14
+  ],
+  [
+   "Copri i tuoi dati, poi chiedi all'AI.",
+   2.66
+  ],
+  [
+   "Uno: copri nome, indirizzo e codici.",
+   2.33
+  ],
+  [
+   "Poi la foto. Il passo tre è il più importante.",
+   2.77
+  ],
+  [
+   "Due: chiedi all'AI di spiegarti ogni voce.",
+   2.79
+  ],
+  [
+   "Ma attenzione: l'AI a volte sbaglia.",
+   2.31
+  ],
+  [
+   "Per questo c'è il passo tre.",
+   1.7
+  ],
+  [
+   "Tre: confronta con la guida ufficiale ARERA.",
+   2.21
+  ],
+  [
+   "Ora sai cosa paghi, voce per voce.",
+   2.21
+  ],
+  [
+   "Segui: ogni giorno un metodo nuovo.",
+   2.06
+  ],
+  [
+   "Commenta ZEN con la voce che non capisci: te la spiego.",
+   3.03
+  ]
+ ]
+}

@@ -49,6 +49,7 @@ for raw in L[2:]:
         y-=4; continue
     c.setFillColorRGB(*NAVY); c.setFont("R",11.5)
     lines=simpleSplit(t,"R",11.5,W-2*M-(18 if bullet else 0))
+    if y-16.5*(len(lines)-1)<52: c.showPage(); page_bg(); y=H-70; c.setFillColorRGB(*NAVY); c.setFont("R",11.5)  # niente righe sopra il piè di pagina (Regista 20/12)
     for i,l in enumerate(lines):
         if bullet and i==0: c.setFillColorRGB(*GOLD); c.circle(M+4,y+4,2.6,fill=1,stroke=0); c.setFillColorRGB(*NAVY)
         c.drawString(M+(18 if bullet else 0),y,l); y-=16.5

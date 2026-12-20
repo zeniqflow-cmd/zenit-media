@@ -1,0 +1,41 @@
+La bolletta letta con l'AI: la checklist in 3 passi
+Il Metodo Zen #10 "Copri, Chiedi, Confronta" con le domande pronte da usare. Ti bastano 10 minuti. @zeni_thdigital, dicembre 2026.
+
+## Prima di iniziare
+- La regola in una riga: copri i tuoi dati, poi chiedi all'AI. L'AI ti aiuta a capire, non decide al posto tuo.
+- Ti serve: l'ultima bolletta (carta o PDF), un foglietto o un dito per coprire i dati, un assistente AI che accetti immagini.
+- Google, nel Centro per la privacy delle app Gemini, scrive di non inserire informazioni riservate che non vorresti far vedere a un revisore. Vale per qualsiasi assistente: leggi sempre le regole sulla privacy di quello che usi.
+
+## Passo 1: Copri (nome, indirizzo e codici)
+- Prima della foto copri tutto quello che parla di te.
+- [ ] Nome e cognome coperti
+- [ ] Indirizzo di casa e di fornitura coperti
+- [ ] Codici (codice cliente, codice del contatore, codice fiscale) coperti
+- [ ] IBAN e dati di pagamento coperti
+- [ ] Ricontrollo la foto prima di inviarla: si leggono solo voci e importi
+
+## Passo 2: Chiedi (ogni voce, in parole semplici)
+- Domanda pronta da copiare: "Spiegami ogni voce di questa bolletta in parole semplici, come a chi la legge per la prima volta."
+- Seconda domanda: "Quali voci dipendono da quanto consumo e quali no?"
+- [ ] Ho la spiegazione di ogni voce
+- [ ] Ho segnato le voci che ancora non mi tornano: ______
+
+## Passo 3: Confronta (con la guida ufficiale ARERA)
+- L'AI a volte sbaglia: le app Gemini, per esempio, avvisano che possono presentare informazioni inesatte come se fossero vere.
+- ARERA, l'autorità di regolazione per energia, reti e ambiente, spiega le voci di spesa della bolletta della luce: spesa per la materia energia, spesa per il trasporto e la gestione del contatore, spesa per oneri di sistema, imposte. Alcune voci compaiono solo a volte: ricalcoli, altre partite, bonus sociale, canone TV.
+- [ ] Materia energia: la spiegazione dell'AI coincide con la guida ARERA
+- [ ] Trasporto e gestione del contatore: coincide
+- [ ] Oneri di sistema: coincide
+- [ ] Imposte: coincide
+- [ ] Se qualcosa non torna, chiedo al mio fornitore con i riferimenti della bolletta
+
+## Da ricordare
+- Rifai il metodo con la prossima bolletta: la seconda volta bastano due minuti.
+- Questa checklist parla della bolletta della luce: per il gas confronta con la guida ARERA dedicata al gas.
+- Non incollare mai nome, indirizzo, codici o IBAN in un assistente AI.
+
+## Fonti
+- ARERA, Guida alla lettura delle voci di spesa (letta il 20/12/2026): https://www.arera.it/bolletta/guida-alla-lettura-delle-voci-di-spesa
+- Google, Centro per la privacy delle app Gemini (aggiornato il 14/12/2026, letto il 20/12/2026): https://support.google.com/gemini/answer/13594961?hl=it
+
+Metodo didattico per capire la propria bolletta: non indica fornitori, offerte né assistenti AI da scegliere e non promette risparmi. Esempio didattico. Non è consulenza finanziaria.
