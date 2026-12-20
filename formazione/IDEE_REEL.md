@@ -22,6 +22,26 @@ Trascrizione: <link>
 
 ---
 
+## La spesa si fa a pancia piena
+stato: libera
+gancio: Fai la spesa affamato? Ti costa di più
+passi: (risposta netta: la lista si scrive a pancia piena e al supermercato vale lei) 1) scrivi la lista a casa, dopo un pasto: è la lista del "te sazio"; 2) prima di entrare al supermercato (o di aprire l'app della spesa) mangia qualcosa, anche solo un frutto; 3) davanti a ogni cosa fuori lista chiediti: "l'avrei scritta anche a pancia piena?"; se no, torna sullo scaffale.
+perché funziona (dalla lezione): studi negli Stati Uniti citati nella lezione (a partire da Nisbett e Kanouse, 1969) trovano che chi fa la spesa affamato compra di più e più cibo poco sano. In uno studio su impiegati (Read e van Leeuwen) chi sceglieva uno snack da ricevere dopo una settimana lo prendeva poco sano nel 78% dei casi se era affamato sia al momento della scelta sia alla consegna, e nel 26% se era sazio in entrambi i momenti: lo stato del momento trascina la scelta, anche per il futuro.
+dato utilizzabile: nel 2025 una famiglia spende in media 552 euro al mese per alimentari e bevande analcoliche (ISTAT, Spese per consumi delle famiglie, anno 2025, 8/10/2026, https://www.istat.it/comunicato-stampa/spese-per-consumi-delle-famiglie-anno-2025/). Dire "una famiglia in media", non "un giovane".
+lezione: Lecture 17 – State-Dependent Preferences, Projection, and Attribution Bias, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec17-pref-proj-bias/
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/0475cfe3aa7a19653e8ee6ef02e948f7_3UTfFMTqH70.pdf
+
+## Comprato nel momento, pentito dopo
+stato: libera
+gancio: Compri d'impulso e poi fai il reso?
+passi: (risposta netta: decidi per la tua vita normale, non per come ti senti adesso) 1) prima di pagare chiediti: "lo voglio per la mia vita di tutti i giorni o per come mi sento adesso (freddo, stanco, annoiato, euforico)?"; 2) se la risposta è "adesso", lascialo nel carrello e ridecidi in un altro momento, il giorno dopo o in un'altra ora; 3) se compri online, guarda prima chi vende: da un'azienda hai 14 giorni per ripensarci, ma il reso di solito lo paghi tu; da un privato non hai questo diritto.
+perché funziona (dalla lezione): in studi negli Stati Uniti chi ordina capi invernali in una giornata fredda li restituisce più spesso (Conlin e colleghi), e con il bel tempo si vendono più decappottabili e con il brutto più fuoristrada, con resi che seguono lo stesso schema (Busse e colleghi). Sappiamo che i gusti cambiano, ma sottovalutiamo di quanto.
+dato utilizzabile: acquisti online da un'impresa: 14 giorni per annullare senza giustificazione, dalla consegna; spese del reso di solito a carico di chi compra; non vale per acquisti da privati (Unione europea, La tua Europa, "Restituzione dei prodotti", ultima verifica 28/04/2026, https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm).
+lezione: Lecture 17 – State-Dependent Preferences, Projection, and Attribution Bias, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec17-pref-proj-bias/
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/0475cfe3aa7a19653e8ee6ef02e948f7_3UTfFMTqH70.pdf
+
 ## La settimana rossa: niente firme a fine mese
 stato: libera
 gancio: Al verde a fine mese? Non firmare niente
