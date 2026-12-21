@@ -21,16 +21,17 @@ Il profilo (instagram.com/<nome>/) NON funziona senza login: serve sempre un Ree
 Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più recente visto)
 
 ## Finanza personale in italiano (priorità)
-- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 19/12: ancora il più recente, 47 like e 1 commento; terzo giro senza Reel nuovi: se il 26/12 è ancora fermo, si toglie)
+- pecuniami | finanza personale, CTA a parola chiave con moltissimi commenti | https://www.instagram.com/reel/Dg97QrXBUp5/ (visto 21/12: ancora il più recente; quarto giro senza Reel nuovi: se il 26/12 è ancora fermo, si toglie)
 - chiarapieralli | risparmio e budget, ganci "perché X ≠ Y" | https://www.instagram.com/reel/DhGUWATE61-/ (visto 20/12 tramite ricerca: Reel sponsorizzato del 18/12, like nascosti, 10 commenti; il Reel NATALE del 15/12 è a 207 like e 267 commenti; la pagina non mostra l'elenco dei Reel: si trova con "site:instagram.com/reel chiarapieralli")
 - michelemadonnareal | regole di finanza in lista; i Reel-notizia (sentenze) vanno molto più dei consigli sponsorizzati | https://www.instagram.com/reel/DhIhP9HoWei/ (visto 20/12: con parola chiave CONTO e cifra-soglia il 18/12 è virale, 116 like e 37 commenti; con PIANO 5 like. Reel sponsorizzati su conti e investimenti: solo come confronto di CTA, mai come modello di contenuto)
 - giadas_pretties | risparmio mensile, domanda nel gancio | https://www.instagram.com/reel/DhGb0zxtZ3p/ (visto 20/12: dal 17/12 solo annunci della sua app in arrivo a gennaio, 50-87 like, nessuna idea utile; se il 25/12 è ancora così, si toglie)
-- startingfinance | notizie di economia con ironia e meme, migliaia di like; alcuni Reel sponsorizzati o "contenuto AI" (aggiunta 17/12) | https://www.instagram.com/reel/DhGP5aFNAHD/ (visto 19/12, virale: 2.354 like)
-- economika___ | divulgazione economica con meme e schede bianche a parole evidenziate; Reel sulla tredicesima a 1.101 like; alcuni Reel sponsorizzati, corso in bio (aggiunta 18/12) | https://www.instagram.com/reel/DhGNtXjBmdO/ (visto 20/12: notizia sui contratti collettivi, 1.200 like e 45 commenti; il 17/12 Reel sponsorizzato sulle pensioni, 370 like)
+- startingfinance | notizie di economia con ironia e meme, migliaia di like; alcuni Reel sponsorizzati o "contenuto AI" (aggiunta 17/12) | https://www.instagram.com/reel/DhLX68ANB8f/ (visto 21/12: 4 Reel dal 19 al 21/12 tra circa 117 e 434 like, nessuno virale; il PNRR del 20/12 è #adv e "AI content")
+- economika___ | divulgazione economica con meme e schede bianche a parole evidenziate; Reel sulla tredicesima a 1.101 like; alcuni Reel sponsorizzati, corso in bio (aggiunta 18/12) | https://www.instagram.com/reel/DhLYNwexw_O/ (visto 21/12: Reel sulle pause al lavoro, 0 commenti dopo 12 ore; il 18/12 contratti collettivi, 1.200 like e 45 commenti)
+- investitore.efficace | budget e spese annuali, parola chiave BUDGET in cambio di un file da compilare: 32 commenti su 23 like (aggiunta 21/12; il nome parla di investimenti: se compaiono segnali o promesse di guadagno, si toglie) | https://www.instagram.com/reel/DfUrnA6FXJp/ (4/11; il 20/12 ha pubblicato 6 contenuti nuovi, da aprire al prossimo giro)
 - (da trovare con la ricerca) ioinvesto (su TikTok dal 20/12), pilloledieconomia, 2cents di Assogestioni
 
 ## Formato (animazione con personaggio, come Marco e Sara)
-- curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post; temi generici, non di finanza: solo come modello di formato | https://www.instagram.com/reel/DhGv9WgNo2O/ (visto 19/12; i Reel recenti sono segnati "AI content")
+- curiosita.lab | spiegazioni animate con omino, 68K follower con 73 post; temi generici, non di finanza: solo come modello di formato | https://www.instagram.com/reel/DhLzJYAtr6M/ (visto 21/12: 3,9K like sul Reel del 20/12, 417 e 449 sui due dopo; tutti "AI content")
 
 ## YouTube Shorts (canali italiani)
 - Economia Svelata | animazione illustrata, sottotitoli con parole chiave gialle, liste "7 principi" | https://www.youtube.com/shorts/Z2PHvWx0TQY
@@ -43,6 +44,7 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 - Nota 19/12: per "conto deposito o investire" il primo risultato è di Facile.it (azienda di confronto, non un modello).
 - serie "Il perché delle cose" (nome del canale non visibile) | omini stilizzati bianchi su fondo scuro, domanda "perché X guadagna anche se…", "trucco" a metà, CTA "mandalo a chi…"; il formato più vicino a Marco e Sara (aggiunto 20/12) | https://www.youtube.com/shorts/JDzvS5Hfjgk
 - Nota 20/12: per "bolletta luce come leggerla" il primo risultato è di Roberto Usai (aEClwTlABNs, 81 s, bolletta di esempio evidenziata dall'alto); per "abbonamento palestra soldi" il primo è startingfinance (-hPHFOOKX20), lo stesso video uscito su Instagram e TikTok a giugno.
+- Nota 21/12: per "speso troppo a Natale" il primo è GlbJbrOWEKw (logo "Omney", probabilmente un marchio: solo come modello di CTA di salvataggio); per "risparmiare per le vacanze" il secondo è di Cofidis (31cmuLCFkqo, finanziaria: non un modello). Per "spese annuali" esce solo un video sui depositi postali, fuori tema.
 - (da trovare con la ricerca) altri canali italiani di risparmio, budget, ETF e PAC spiegati
 
 ## TikTok (da costruire con la ricerca)
@@ -53,6 +55,7 @@ Formato: nome | perché la seguiamo | Reel di partenza (aggiornalo con il più r
 - budgeting.with.eofficial | budget dei regali per persona, video-risposta ai commenti (aggiunta 19/12) | https://www.tiktok.com/@budgeting.with.eofficial/video/7712904269963267367
 - ioinvesto_official | calcoli di tutti i giorni (costo a volta dell'abbonamento in palestra) (aggiunta 20/12) | https://www.tiktok.com/@ioinvesto_official/video/7707300930601094402
 - Nota 20/12: "risparmiare vacanze estate" su TikTok dà solo agenzie di viaggio e giornali: nessun creator di finanza.
+- lesslydaily | spese annuali divise in 12 quote, carosello di foto con domanda finale (aggiunta 21/12) | https://www.tiktok.com/@lesslydaily/photo/7719949343620468007
 - (da trovare) altri creator italiani di finanza personale per giovani
 
 ## Pagine tolte
