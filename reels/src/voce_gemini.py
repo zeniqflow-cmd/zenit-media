@@ -96,8 +96,13 @@ def synth_all(texts, voice, model, cache):
         else: i += 1
     n = len(texts); chars = np.cumsum([len(t) + 6 for t in texts]); chars = chars / chars[-1]
     exp = first + chars[:-1] * (last - first)            # dove mi aspetto i tagli (in base al testo)
-    try: exp = np.array(anchors(au, texts)[1:]) * 100   # meglio: chiedo a Gemini dove inizia ogni frase
-    except Exception as e: print("ancore non disponibili, uso la lunghezza del testo:", e)
+    if os.environ.get("ANCORE"):                        # ancore a mano (secondi sull'audio con le pause accorciate):
+        exp = np.array([float(x) for x in os.environ["ANCORE"].split(",")]) * 100   # nessuna richiesta in piu' (Regista 21/12)
+    else:
+        try: exp = np.array(anchors(au, texts)[1:]) * 100   # meglio: chiedo a Gemini dove inizia ogni frase
+        except Exception as e: print("ancore non disponibili, uso la lunghezza del testo:", e)
+    if os.environ.get("PAUSE_DEBUG"):
+        print("pause (s):", [(round(a / 100, 2), round(b / 100, 2)) for a, b in gaps])
     G = len(gaps); INF = 1e18
     cost = lambda k, g: ((gaps[g][0] + gaps[g][1]) / 2 - exp[k]) ** 2 / 50 ** 2 - (gaps[g][1] - gaps[g][0]) / 15
     D = np.full((n - 1, G), INF); P = np.zeros((n - 1, G), int)

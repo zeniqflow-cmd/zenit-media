@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.54,
+  10.59,
+  14.64,
+  17.86,
+  21.725,
+  24.115,
+  26.745,
+  30.0
+ ],
+ "subs": [
+  [
+   0.0,
+   2.83,
+   "Imprevisti? No, arrivano ogni anno."
+  ],
+  [
+   2.83,
+   5.54,
+   "Le spese annuali si dividono per 12."
+  ],
+  [
+   5.54,
+   7.78,
+   "Uno: quali spese arrivano ogni anno?"
+  ],
+  [
+   7.78,
+   10.59,
+   "Sara ha la lista. La tre è decisiva."
+  ],
+  [
+   10.59,
+   12.53,
+   "Due: quanto metti via al mese?"
+  ],
+  [
+   12.53,
+   14.64,
+   "Sara divide il totale per 12."
+  ],
+  [
+   14.64,
+   17.86,
+   "Ma attenzione: se resta sul conto, la spendi."
+  ],
+  [
+   17.86,
+   19.365,
+   "Tre: dove la tieni?"
+  ],
+  [
+   19.365,
+   21.725,
+   "Su un conto a parte, in automatico."
+  ],
+  [
+   21.725,
+   24.115,
+   "Arriva la spesa e Sara è serena."
+  ],
+  [
+   24.115,
+   26.745,
+   "Segui: un metodo nuovo ogni giorno."
+  ],
+  [
+   26.745,
+   30.0,
+   "Commenta ZEN con le spese annuali: ti calcolo la quota."
+  ]
+ ],
+ "b1": [
+  2.83,
+  2.24,
+  1.94,
+  1.61,
+  1.505,
+  1.195,
+  1.315,
+  1.755
+ ],
+ "b2": [
+  4.155,
+  3.787,
+  3.037,
+  2.415,
+  2.899,
+  1.793,
+  1.973,
+  2.633
+ ],
+ "frasi": [
+  [
+   "Imprevisti? No, arrivano ogni anno.",
+   2.75
+  ],
+  [
+   "Le spese annuali si dividono per 12.",
+   2.43
+  ],
+  [
+   "Uno: quali spese arrivano ogni anno?",
+   2.16
+  ],
+  [
+   "Sara ha la lista. La tre è decisiva.",
+   2.53
+  ],
+  [
+   "Due: quanto metti via al mese?",
+   1.86
+  ],
+  [
+   "Sara divide il totale per 12.",
+   1.83
+  ],
+  [
+   "Ma attenzione: se resta sul conto, la spendi.",
+   2.94
+  ],
+  [
+   "Tre: dove la tieni?",
+   1.15
+  ],
+  [
+   "Su un conto a parte, in automatico.",
+   2.08
+  ],
+  [
+   "Arriva la spesa e Sara è serena.",
+   2.11
+  ],
+  [
+   "Segui: un metodo nuovo ogni giorno.",
+   2.35
+  ],
+  [
+   "Commenta ZEN con le spese annuali: ti calcolo la quota.",
+   3.23
+  ]
+ ]
+}

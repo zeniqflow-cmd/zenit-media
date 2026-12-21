@@ -22,13 +22,31 @@ y=H-110
 for l in simpleSplit(L[0],"B",26,W-2*M): c.drawString(M,y,l); y-=32
 c.setFont("R",12); c.setFillColorRGB(0.8,0.83,0.88)
 for l in simpleSplit(L[1],"R",12,W-2*M): c.drawString(M,y-4,l); y-=16
-y=H-250
+y=H-250; prev=None
 for raw in L[2:]:
-    if not raw.strip(): y-=8; continue
+    if not raw.strip(): y-=8; prev=None; continue
     if y<80: c.showPage(); page_bg(); y=H-70
     if raw.startswith("## "):
-        if y<140: c.showPage(); page_bg(); y=H-70  # niente titoli orfani a fondo pagina (proposta Redattore 29/11, approvata dallo Stratega)
+        prev=None; k=L.index(raw,2)+1; nr=0
+        while k<len(L) and L[k].startswith("|"): nr+=1; k+=1
+        if y<140 or y-36-24*nr<52: c.showPage(); page_bg(); y=H-70  # titolo e tabella insieme  # niente titoli orfani a fondo pagina (proposta Redattore 29/11, approvata dallo Stratega)
         y-=10; c.setFillColorRGB(*GOLD); c.rect(M,y-4,4,20,fill=1,stroke=0); c.setFillColorRGB(*NAVY); c.setFont("B",15); c.drawString(M+14,y,raw[3:]); y-=26; continue
+    if raw.startswith("|"):  # tabella da compilare: "| a | b | c |"; la prima riga di ogni tabella e' l'intestazione (Regista 21/12)
+        cells=[x.strip() for x in raw.strip().strip("|").split("|")]; n=len(cells); rh=24
+        fr=[0.5]+[0.5/(n-1)]*(n-1) if n>1 else [1.0]; xs=[M+(W-2*M)*sum(fr[:i]) for i in range(n)]  # prima colonna larga
+        head=not (prev or "").startswith("|")
+        if head:  # la tabella non si spezza tra due pagine
+            k=L.index(raw,2); nr=0
+            while k<len(L) and L[k].startswith("|"): nr+=1; k+=1
+            if y-rh*nr<52: c.showPage(); page_bg(); y=H-70
+        elif y-rh<52: c.showPage(); page_bg(); y=H-70
+        if head: c.setFillColorRGB(*NAVY); c.rect(M,y-rh+16,W-2*M,rh,fill=1,stroke=0)
+        c.setStrokeColorRGB(*SAGE); c.setLineWidth(0.8); c.rect(M,y-rh+16,W-2*M,rh,fill=0,stroke=1)
+        for i,txt in enumerate(cells):
+            if i: c.line(xs[i],y-rh+16,xs[i],y+16)
+            c.setFillColorRGB(*(CREAM if head else NAVY)); c.setFont("B" if head else "R",10.5); c.drawString(xs[i]+8,y-1,txt)
+        y-=rh; prev=raw; continue
+    prev=raw
     bullet=raw.startswith("- "); t=raw[2:] if bullet else raw
     m=re.search(r"https?://\S+",t)
     if m:  # riga con link (es. "Video: https://..."): testo + link cliccabile spezzato a misura (REGOLE_ZENITH, Formazione nei Reel, 15/12/2026)
