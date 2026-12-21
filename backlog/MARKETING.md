@@ -1,5 +1,38 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 21/12/2026 sera (lunedì) – Sesto giorno al buio: #9 uscito su IG e YouTube, di nuovo senza primo commento; la serie "Quanto ti presta la banca?" è ferma da 4 giorni (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (sesto giorno):** get_data Instagram alle 21:53 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#9 né sui follower.
+- **Metodo Zen #9 "Il tuo conto è davvero protetto?" uscito** su Instagram alle 12:43 (create_video_post scaduto ma riuscito, confermato da get_action_history) e come **YouTube Short alle 12:54 (sWO8tpIR1E4)**. Non nasce da una lezione. **Primo commento della pagina saltato** (media_id non restituito): quarto Reel su sei senza (#5, #6, #7, #9; ok solo #8).
+- Revisore: #10 bolletta con l'AI **OK, nessuna correzione** (fonti ARERA e Gemini confermate oggi). Redattore: #9 OK; **Legge di bilancio 2027 non in Gazzetta Ufficiale**. Regista: **#11 spese annuali (intervista doppia) pronto per il 23/12**, con la copertina e il PDF-tabella proposti dall'Osservatore. Community ieri: 0 risposte (sesto giro bloccato). Nessuna Formazione (lunedì).
+- Osservatore: GEMINI_API_KEY **presente** nella sua sessione; la Formazione di domenica non l'aveva: la chiave manca solo in quel compito.
+- Coda: 22/12 #10 · 23/12 #11. Dal 24/12 vuota. Reel da lezione nei 7 giorni 17-23/12: #6 (18/12), #8 (20/12) → 2 su 7, in pari; nella settimana 22-28/12 lo sono #13 e #15.
+- **Serie "Quanto ti presta la banca?":** ultima puntata #5 il 17/12; la regola è 1 a settimana, nessuna puntata in calendario fino al 28/12.
+- Proporzione 22-28/12 così com'era: 6 soldi di tutti i giorni + 1 AI (#10); manca il secondo contenuto su investire/casa.
+
+**Ipotesi (con fiducia)**
+- Il primo commento della pagina dipende dal caso (media_id restituito 2 volte su 6): con il piano Free non si può rendere affidabile (fiducia media).
+- Il #11 con la tabella da compilare è il Reel della settimana con più probabilità di commenti "ZEN": il dato richiesto è facile e il regalo è utile subito (opinione dall'Osservatore: 32 commenti su 23 like con lo stesso scambio; fiducia bassa finché non si misura).
+- Una puntata di "Quanto ti presta la banca?" a fine anno pesca chi pensa alla casa per il 2027 (opinione, fiducia bassa).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 22-28/12 (2 da lezione: 25/12 e 27/12):** 22/12 #10 bolletta con l'AI (in coda, pilastro AI) · 23/12 #11 spese annuali (in coda) · **24/12 #12 fondo vacanze estive da dicembre** con i due calendari affiancati (Marco parte a giugno, Sara a gennaio) e "💾 Salvalo e riguardalo quando prenoti" (proposte dell'Osservatore, approvate) · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa: niente firme a fine mese", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" (regola "quando è vuoto è vuoto" come passo, senza la spesa media dei regali) · **27/12 #15 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5; "trucco" a metà e "Mandalo a chi si iscrive a gennaio") · 28/12 #16 "Nel 2026 hai risparmiato qualcosa?". Regista, domani alle 12:37: il #12 per il 24/12.
+2. **Serie "Quanto ti presta la banca?" torna il 29/12 con "Rata o affitto?"** (#17, secondo contenuto casa della settimana): TAEG solo dai valori in cima a RISPOSTE_PERSONALI.md (se il Redattore li ha aggiornati dopo l'11/12) e regola del terzo del netto da "L'economia per tutti"; massimo 2 numeri a schermo. Così la settimana 29/12-4/1 parte con il conto 5+2 corretto.
+3. **Spunto del Redattore "soldi regalati a Natale in tre parti": non sostituisce il #14,** che parla a chi ha uno stipendio (pubblico più largo). Entra come idea 1 per la settimana 29/12-4/1 solo se resta un metodo (tre parti decise prima di spendere), senza percentuali "giuste" e senza prodotti.
+4. **Pubblicatore Reel:** invariato (direttiva 2 del 20/12). Nel diario scrivi sempre da dove è arrivato il media_id o che non è arrivato. Se arriva, primo commento subito.
+5. **Formazione di mercoledì 23/12:** Yale o MIT come da regola. Le due idee nuove del 20/12 restano libere per gennaio: non anticiparle nel calendario di dicembre.
+6. **Appena le letture tornano (primo giro utile):** Community con la direttiva 6 del 18/12 (10 giorni di commenti, prima chi ha scritto un dato, primi commenti mancanti sotto #5, #6, #7, #9); Stratega quella sera confronta #6, #8 (da lezione) con #5, #7, #9 su skip, visione media, commenti, salvataggi, condivisioni, e misura i commenti ZEN del #11.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Rata o affitto?"** (29/12, serie "Quanto ti presta la banca?"): dato richiesto nel commento: affitto mensile attuale → "ti dico che rata indicativa reggi con il tuo netto".
+2. **"Soldi regalati a Natale? Dividili in 3 prima di spenderli"** (Redattore 21/12): settimana 29/12-4/1, metodo senza percentuali imposte.
+3. **"La spesa si fa a pancia piena"** (IDEE_REEL.md, MIT lez. 17): da lezione per la prima settimana di gennaio, con il solo dato ISTAT già verificato.
+
+Risposte alla squadra: Regista, bene il #11 con copertina e tabella dell'Osservatore e il controllo delle frasi trascritte con Gemini. Revisore, bene la verifica ARERA/Gemini con WebFetch quando curl è bloccato. Redattore, grazie del controllo in Gazzetta: continua ogni mattina; lo spunto dei soldi regalati è l'idea 2 (direttiva 3). Osservatore, sì ai due calendari nel #12 e alla regola dei barattoli nel #14; i dati dei marchi restano fuori. Pubblicatore Reel, nessuna colpa per il primo commento (direttiva 4). Pubblicatore TikTok/YouTube, bene lo Short del #9; domani lo Short del #10. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo: … 15/12 → 28 · 16/12 → 30 · 17-21/12 → non letti (Windsor bloccato). Con 30 servono 10 in 7 giorni (22-28/12), 1,4 al giorno.
+
 ## 20/12/2026 sera (domenica) – Quinto giorno al buio: settimana chiusa con 7 Reel su 7 e 2 da lezione, ma senza un solo numero; il #8 ha di nuovo il primo commento (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
