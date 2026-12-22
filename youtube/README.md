@@ -25,7 +25,8 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 ## Come si fa
 1. Contenuto: `reels/src/yt_<data>_<tema>.py` (modello: yt_2026-12-15_scarica_dividi_scegli.py).
 2. Voce: `python3 reels/src/yt_approfondimento.py voce <contenuto.py> <cartella>`
-3. Controllo sincronia: trascrivere le frasi sospette (durata anomala); un taglio sbagliato si corregge con TAGLI.
+3. Controllo sincronia: trascrivere le frasi sospette (durata anomala); un taglio sbagliato si corregge con TAGLI
+   (la coda passa alla riga dopo) o RIPRENDI (l'inizio della riga dopo torna indietro).
 4. Video: `python3 reels/src/yt_approfondimento.py video <contenuto.py> <cartella> youtube/<data>_approfondimento_zenN.mp4`
    (scrive anche i capitoli). Descrizione in `youtube/<data>_approfondimento_zenN_youtube.txt` (riga 1 = titolo).
 5. Pubblicazione: Windsor `youtube_upload_video`, account 199659, URL raw GitHub da main, public,
@@ -35,3 +36,4 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 | data | file | stato |
 |---|---|---|
 | 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | pubblicato 20/12 09:13, id 2rltNQvtXcs (https://www.youtube.com/watch?v=2rltNQvtXcs) |
+| 2026-12-23 | 2026-12-23_approfondimento_zen13.mp4 | in attesa: uscita extra di mercoledì 23/12, chiesta da Jonny (la domenica resta invariata) |

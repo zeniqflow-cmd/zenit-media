@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.93,
+  9.54,
+  14.61,
+  17.01,
+  22.68,
+  24.93,
+  27.41,
+  30.68
+ ],
+ "subs": [
+  [
+   0.0,
+   2.43,
+   "Mutuo: tasso fisso o variabile?"
+  ],
+  [
+   2.43,
+   4.93,
+   "Se la rata non può salire, meglio il fisso."
+  ],
+  [
+   4.93,
+   7.83,
+   "Uno, blocca: col fisso la rata non cambia."
+  ],
+  [
+   7.83,
+   9.54,
+   "Di solito parte più alta."
+  ],
+  [
+   9.54,
+   12.55,
+   "Due, segui: il variabile va con il mercato."
+  ],
+  [
+   12.55,
+   14.61,
+   "Parte più basso, ma può salire."
+  ],
+  [
+   14.61,
+   17.01,
+   "Ma attenzione: quanto può salire?"
+  ],
+  [
+   17.01,
+   20.27,
+   "Tre, limita: il variabile con tetto ha un massimo."
+  ],
+  [
+   20.27,
+   22.68,
+   "Ti protegge, ma all'inizio costa di più."
+  ],
+  [
+   22.68,
+   24.93,
+   "Così Sara sa già la rata massima."
+  ],
+  [
+   24.93,
+   27.41,
+   "Segui: un metodo nuovo ogni giorno."
+  ],
+  [
+   27.41,
+   30.68,
+   "Commenta ZEN con importo e anni: ti calcolo la rata."
+  ]
+ ],
+ "b1": [
+  2.43,
+  2.9,
+  3.01,
+  1.2,
+  3.26,
+  1.125,
+  1.24,
+  1.635
+ ],
+ "b2": [
+  3.698,
+  3.457,
+  3.802,
+  1.8,
+  4.253,
+  1.688,
+  1.86,
+  2.453
+ ],
+ "frasi": [
+  [
+   "Mutuo: tasso fisso o variabile?",
+   2.35
+  ],
+  [
+   "Se la rata non può salire, meglio il fisso.",
+   2.22
+  ],
+  [
+   "Uno, blocca: col fisso la rata non cambia.",
+   2.82
+  ],
+  [
+   "Di solito parte più alta.",
+   1.43
+  ],
+  [
+   "Due, segui: il variabile va con il mercato.",
+   2.93
+  ],
+  [
+   "Parte più basso, ma può salire.",
+   1.78
+  ],
+  [
+   "Ma attenzione: quanto può salire?",
+   2.12
+  ],
+  [
+   "Tre, limita: il variabile con tetto ha un massimo.",
+   3.18
+  ],
+  [
+   "Ti protegge, ma all'inizio costa di più.",
+   2.13
+  ],
+  [
+   "Così Sara sa già la rata massima.",
+   1.97
+  ],
+  [
+   "Segui: un metodo nuovo ogni giorno.",
+   2.2
+  ],
+  [
+   "Commenta ZEN con importo e anni: ti calcolo la rata.",
+   2.99
+  ]
+ ]
+}

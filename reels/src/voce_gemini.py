@@ -80,7 +80,8 @@ def synth_all(texts, voice, model, cache):
         if en[i] <= 0.02:
             j = i
             while j < len(en) and en[j] <= 0.02: j += 1
-            if j - i > 30: keep[i + 15: j - 15] = False
+            m = int(round(float(os.environ.get("PAUSA_MAX", "0.3")) * 50))   # meta' pausa in frame; 0.2 = Reel piu' svelto, voce uguale
+            if j - i > 2 * m: keep[i + m: j - m] = False
             i = j
         else: i += 1
     au = np.concatenate([au[k * hop:(k + 1) * hop] for k in np.where(keep)[0]]); en = en[keep]
