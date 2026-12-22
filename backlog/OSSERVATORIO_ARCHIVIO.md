@@ -2,6 +2,43 @@
 
 Le sezioni più recenti sono in cima.
 
+## 16/12/2026 – Bilancio di fine anno, netto in tasca
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina o primo fotogramma, didascalia, numeri e commenti); su YouTube Gemini ha guardato 3 Short (uno era del 2025 ed è scartato). Apify 29 chiamate, Gemini 3.
+**Correzione di metodo (importante):** nella pagina IG letta in formato "text" il numero in fondo è **like e commenti attaccati**, poi la data (es. "115|84|12 hours ago" = 115 like, 84 commenti; confermato dall'HTML e dall'og:description "67 likes, 2 comments" di un altro Reel). Le cifre del 15/12 (13.586 e 49.827 "like") erano quindi lette male e il giudizio "virale" su quei due Reel non è affidabile. Regola nuova in OSSERVATORIO_PAGINE.md.
+
+### Video 1 · Instagram · chiarapieralli, 15/12/2026 · https://www.instagram.com/reel/Dg-lg3rDf8Z/
+- **Numeri:** 115 like e **84 commenti in 12 ore** = 73 commenti ogni 100 like (soglia 30) → **virale per commenti.** Reel precedente della pagina (13/12): 221 like, 4 commenti.
+- **Gancio:** didascalia di una riga, una domanda di bilancio personale sull'anno che finisce ("E tu quanti soldi hai messo da parte quest'anno?"). Meccanismo: domanda in "tu" legata al momento dell'anno, a cui ognuno ha una risposta.
+- **Grafica (primo fotogramma visto):** la creatrice a mezzo busto in un salotto grigio chiaro, mani giunte, sottotitolo bianco piccolo al centro ("allora"); nessun titolo grande a schermo. Punto focale: il volto.
+- **CTA:** parola chiave di stagione NATALE nei commenti con promessa di una guida "per risparmiare ogni mese senza accorgersene". I commenti leggibili sono quasi tutti "Natale (grazie)"; uno chiede come fare con la partita IVA.
+- **Perché funziona:** (fatto) la parola chiave genera i commenti; (ipotesi, fiducia media) la domanda di fine anno fa fare a chi guarda un conto mentale su di sé, e la guida gratuita promette proprio la soluzione a quel conto. Il video parlato non lo vediamo: non sappiamo cosa dice dentro.
+
+### Video 2 · YouTube Shorts · C.V.86 (dott.ssa Denise Pannozzo, commercialista), dicembre 2026 · https://www.youtube.com/shorts/h2h9wwK6YWI
+- **Numeri:** visualizzazioni non leggibili; primo risultato per "busta paga stipendio dicembre 2026". **Canale nuovo nella lista.**
+- **Gancio (visto da Gemini):** voce "Molto spesso ci si chiede…"; a schermo fascia GOLD "BUSTA PAGA 2026" e titolo "TREDICESIMA: PERCHÉ È PIÙ BASSA?" (domanda-mistero che quasi tutti si sono fatti).
+- **Grafica (copertina vista):** **sfondo blu notte con bordi e titoli oro**, foto tonda della professionista, riquadro centrale con una sola cifra enorme ("In tasca ≈ … €") e la frase detta scritta sotto; in fondo una riga piccola "Informazione generale, non un parere personalizzato". Palette quasi identica alla nostra (NAVY + GOLD).
+- **Ritmo e struttura:** 46 s, scritta che cambia ogni 2-4 s; rilancio a 11 s "Facciamo un esempio."; confronto stipendio del mese contro tredicesima, con 6 cifre (troppe per noi). CTA: "Seguici per le prossime scadenze".
+- **Perché funziona:** (ipotesi, fiducia media-alta) risponde a una domanda che arriva proprio questa settimana con la busta paga; la cifra "in tasca" è il punto focale unico. La regola sulle detrazioni che cita **non è verificata su fonte primaria: da non usare** finché qualcuno non la controlla su Agenzia delle Entrate/MEF.
+
+### Video 3 · YouTube Shorts · planorasuite, dicembre 2026 · https://www.youtube.com/shorts/KR6oKv79TEI
+- **Gancio (visto da Gemini):** voce "Quest'anno quanto spendi di regali?"; descrizione "… tu sei sopra o sotto?". Meccanismo: confronto con la media degli italiani.
+- **Grafica:** solo testo, 3 schermate in 37 s (una ogni 10 s circa: per noi troppo lento), schede chiare con numeri verdi grandi, fonte scritta sotto la tabella. Nessun personaggio e nessuna CTA finale.
+- **Perché conta:** (ipotesi, fiducia bassa) "sei sopra o sotto la media?" è un buon motore di commenti, ma il video è statico e pieno di numeri. I suoi dati vengono da un'indagine privata (Facile.it/mUp), non da fonte primaria: **da non usare.**
+
+### Video 4 · TikTok · fanpage.it, 7/12/2026 (data dall'ID del video) · https://www.tiktok.com/@fanpage.it/video/7716603451060374806
+- **Cosa si legge (solo Google):** titolo "Tredicesima 2026: quando arriva per i lavoratori dipendenti" e la frase "un dettaglio che sorprende in busta paga" sulla tredicesima più bassa. Video non visibile: non deduciamo altro.
+- **Segnale:** lo stesso tema ("perché la tredicesima è più bassa dello stipendio") è in cima sia su YouTube (Video 2) sia su TikTok questa settimana (fiducia media: 2 piattaforme, 2 creator diversi). Su TikTok si cerca con titoli-domanda lunghi e la parola "busta paga".
+
+**Nota da Instagram (non virale, ma utile):** giadas_pretties, 11/12, https://www.instagram.com/reel/DgxY4L4tc_Z/, tredicesima divisa in 5 voci con una cifra d'esempio (98 like, 9 commenti). Più commenti contestano la cifra ("1.500? Non tutti arrivano a quella cifra", "Magari fosse così alta"): **una cifra-esempio alta allontana chi guadagna meno.** Le altre pagine lette (pecuniami, curiosita.lab) non hanno Reel sopra la soglia negli ultimi 7 giorni.
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = parola chiave di stagione (NATALE) e domanda di fine anno; YouTube = titolo-domanda che coincide con la ricerca ("perché è più bassa?") e CTA "seguici per le prossime scadenze" (utilità ricorrente, non "iscriviti" generico); TikTok = stesso tema di YouTube, titolo-ricerca lungo.
+
+### Da provare da noi
+1. **Riquadro "in tasca" con una sola cifra in GOLD su NAVY, e cifre-esempio basse o "la tua cifra" (Regista, Metodo Zen #7 busta paga del 19/12; Redattore per titolo YouTube).** Nel passo centrale del Reel una scheda NAVY con bordo GOLD: sopra in CREAM "Lordo", sotto grande in GOLD "In tasca", con Marco o Sara che indica il riquadro. Al massimo una cifra a schermo, e bassa (vicina a un primo stipendio) oppure sostituita da "la tua cifra": la lezione dei commenti di Giada è che una cifra alta fa sentire esclusi. Titolo YouTube in forma di domanda di ricerca (es. "Perché in busta paga ti arriva meno? | Metodo Zen #7") e chiusura YouTube "Segui per la prossima busta paga spiegata" invece di "iscriviti". Niente regola sulle detrazioni finché non è verificata. **Misura (Stratega):** visione media e skip del #7 contro #2-#4 (skip 52%, visione 8,6-9,4 s); su YouTube visualizzazioni del #7 contro lo Short #3 (41).
+2. **Tema nuovo per la settimana di Capodanno: "Nel 2026 hai risparmiato qualcosa?" (Stratega per il calendario 27-31/12, Regista per il Reel).** Gancio nostro, diverso da quello visto: domanda in "tu" di fine anno (5 parole). Metodo Zen in 3 passi, senza cifre: 1) guarda il saldo di oggi e quello di gennaio, 2) segna le 3 spese che non rifaresti, 3) scegli una sola regola per il 2027 (es. il bonifico automatico del Metodo Zen #2). Rilancio a metà: "Ma attenzione: non serve un numero grande per cominciare." Scena: Sara davanti a un calendario 2026 che si chiude, la cifra sostituita da un punto di domanda GOLD. Chiusura "Commenta ZEN" + PDF regalo "bilancio dell'anno in 10 minuti"; "Esempio didattico. Non è consulenza finanziaria." Primo commento della pagina con risposta di una parola ("Scrivi SÌ se quest'anno hai messo da parte qualcosa"). Piattaforme: tutte e 3. **Misura:** commenti ogni 100 visualizzazioni contro il #3 (1 commento del pubblico) e copertura dei non follower contro circa 100.
+- **Fatto verificato utile per il #6 "Compra ora, paghi dopo" (18/12):** la Direttiva (UE) 2023/2225 sul credito ai consumatori si applica **dal 20 novembre 2026** e dà **14 giorni di calendario per recedere** (art. 26 e 48, testo ufficiale su EUR-Lex: https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX:32023L2225). I considerando dicono che l'esclusione per le dilazioni senza interessi resta solo in casi limitati (es. nessun terzo che offre il credito e pagamento entro 14 giorni). Da usare al massimo come riga "Fonte:" o come frase senza numeri; il recepimento italiano va ricontrollato su Banca d'Italia il giorno stesso.
+
 ## 15/12/2026 – Conto troppo pieno, formule, tredicesima "quasi"
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, like e commenti); su YouTube Gemini ha guardato 4 Short (i 2 più utili sono qui sotto). Il numero dopo i commenti nella pagina IG è il numero di like; il totale dei commenti non è leggibile senza login. Apify 26 chiamate, Gemini 4.
