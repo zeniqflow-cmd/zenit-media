@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  3.99,
+  8.88,
+  13.39,
+  16.76,
+  20.46,
+  23.46,
+  25.85,
+  29.16
+ ],
+ "subs": [
+  [
+   0.0,
+   1.72,
+   "Le vacanze ti svuotano il conto?"
+  ],
+  [
+   1.72,
+   3.99,
+   "Dividi il costo per i mesi che mancano."
+  ],
+  [
+   3.99,
+   6.1,
+   "Uno: stima quanto costa il viaggio."
+  ],
+  [
+   6.1,
+   8.88,
+   "Cene comprese. La tre è decisiva."
+  ],
+  [
+   8.88,
+   10.86,
+   "Due: conta i mesi che mancano."
+  ],
+  [
+   10.86,
+   13.39,
+   "Marco inizia a giugno, Sara a gennaio."
+  ],
+  [
+   13.39,
+   16.76,
+   "Ma attenzione: prima inizi, più la quota è leggera."
+  ],
+  [
+   16.76,
+   18.46,
+   "Tre: programma il bonifico."
+  ],
+  [
+   18.46,
+   20.46,
+   "Parte da solo, dopo lo stipendio."
+  ],
+  [
+   20.46,
+   23.46,
+   "Ad agosto Sara parte con tutto già pagato."
+  ],
+  [
+   23.46,
+   25.85,
+   "Segui: un metodo nuovo ogni giorno."
+  ],
+  [
+   25.85,
+   29.16,
+   "Commenta ZEN con costo e mese: ti calcolo la quota."
+  ]
+ ],
+ "b1": [
+  1.72,
+  2.11,
+  1.98,
+  1.685,
+  1.7,
+  1.5,
+  1.195,
+  1.655
+ ],
+ "b2": [
+  2.993,
+  3.667,
+  3.382,
+  2.528,
+  2.775,
+  2.25,
+  1.793,
+  2.483
+ ],
+ "frasi": [
+  [
+   "Le vacanze ti svuotano il conto?",
+   1.64
+  ],
+  [
+   "Dividi il costo per i mesi che mancano.",
+   1.99
+  ],
+  [
+   "Uno: stima quanto costa il viaggio.",
+   2.03
+  ],
+  [
+   "Cene comprese. La tre è decisiva.",
+   2.5
+  ],
+  [
+   "Due: conta i mesi che mancano.",
+   1.9
+  ],
+  [
+   "Marco inizia a giugno, Sara a gennaio.",
+   2.25
+  ],
+  [
+   "Ma attenzione: prima inizi, più la quota è leggera.",
+   3.09
+  ],
+  [
+   "Tre: programma il bonifico.",
+   1.62
+  ],
+  [
+   "Parte da solo, dopo lo stipendio.",
+   1.72
+  ],
+  [
+   "Ad agosto Sara parte con tutto già pagato.",
+   2.72
+  ],
+  [
+   "Segui: un metodo nuovo ogni giorno.",
+   2.11
+  ],
+  [
+   "Commenta ZEN con costo e mese: ti calcolo la quota.",
+   3.03
+  ]
+ ]
+}

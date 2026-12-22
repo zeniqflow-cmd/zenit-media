@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 24/12/2026 | Reel Metodo Zen #12: Stima, Conta, Programma (il fondo vacanze) | [Il fondo vacanze: il piano in 3 passi (PDF)](2026-12-22_fondo_vacanze.pdf) |
 | 23/12/2026 | Reel Metodo Zen #11: Elenca, Dividi, Sposta (le spese annuali, intervista doppia) | [Le spese annuali: la tabella da compilare (PDF)](2026-12-21_spese_annuali.pdf) |
 | 22/12/2026 | Reel Metodo Zen #10: Copri, Chiedi, Confronta (come leggere la bolletta con l'AI) | [La bolletta letta con l'AI: la checklist in 3 passi (PDF)](2026-12-20_bolletta_ai.pdf) |
 | 21/12/2026 | Reel Metodo Zen #9: Chiedi, Somma, Dividi (il tuo conto è davvero protetto?) | [Il conto protetto: la checklist in 3 passi (PDF)](2026-12-19_conto_protetto.pdf) |
