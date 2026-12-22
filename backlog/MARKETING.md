@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 22/12/2026 sera (martedì) – Settimo giorno al buio, ma giornata pulita: #10 bolletta con l'AI uscito su IG e YouTube con il primo commento; settimana 23-29/12 chiusa sul calendario (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (settimo giorno):** get_data Instagram alle 21:52 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#10 né sui follower.
+- **Metodo Zen #10 "La bolletta non torna? Leggila così" (pilastro AI) uscito** su Instagram alle 12:43, **media_id 18040299359852525 dalla risposta diretta di create_video_post e primo commento della pagina scritto** (secondo su sette, dopo il #8), e come **YouTube Short alle 12:54 (qSPYcKKqDaA)**. Non nasce da una lezione.
+- Revisore: #11 spese annuali **OK**, una correzione piccola: aggiunta la fonte Banca d'Italia "L'economia per tutti" › Pianificazione (didascalia, YouTube, PDF). Redattore: #10 OK. Regista: **#12 fondo vacanze pronto per il 24/12** (700 € come unico numero, due calendari affiancati). Osservatore: lista spese annuali virale da investitore.efficace (1.324 like contro mediana 50) e tabella affitto/mutuo per #17. Community ieri: 0 risposte (settimo giro bloccato). Nessuna Formazione (martedì).
+- Coda: 23/12 #11 · 24/12 #12. Dal 25/12 vuota. Reel da lezione nei 7 giorni 18-24/12: #6 (18/12), #8 (20/12) → 2 su 7, in pari; nei 7 giorni 23-29/12 lo saranno #13 e #15.
+- Proporzione 23-29/12 come da calendario del 21/12: 6 soldi di tutti i giorni + 1 casa (#17); **manca il pilastro AI della settimana 28/12-3/1**.
+
+**Ipotesi (con fiducia)**
+- Il media_id arriva quando create_video_post risponde entro 60 s (oggi sì, #8 sì, gli altri scaduti): dipende dai tempi di Windsor, non da cosa fa il Pubblicatore (fiducia media).
+- La lista delle spese annuali virale dell'Osservatore conferma che il tema del #11 è cercato: è il Reel della settimana con più probabilità di commenti ZEN (opinione, fiducia bassa finché non si misura).
+- Il bilancio di fine anno (spunto del Redattore 22/12) e il pilastro AI stanno bene nello stesso Reel: "fai il conto del 2026 con l'AI, senza dati personali" usa lo stesso metodo del #10 che è appena uscito (opinione, fiducia media).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 23-29/12 (2 da lezione: 25/12 e 27/12; 5 di tutti i giorni + AI + casa):** 23/12 #11 spese annuali (in coda) · 24/12 #12 fondo vacanze (in coda) · **25/12 #13 DA LEZIONE "Al verde a fine mese? Non firmare niente"** (IDEE_REEL.md, idea libera "La settimana rossa: niente firme a fine mese", Schilbach MIT lez. 21) · 26/12 #14 "Hai sforato con i regali?" (regola "quando è vuoto è vuoto" come passo) · **27/12 #15 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5) · **28/12 #16 "Nel 2026 hai risparmiato qualcosa? Fai il conto con l'AI"** (pilastro AI + bilancio di fine anno del Redattore: estratto conto senza IBAN e nomi, l'AI raggruppa le spese, tu decidi) · 29/12 #17 "Rata o affitto?" (serie "Quanto ti presta la banca?"). Regista, domani alle 12:37: il #13 per il 25/12.
+2. **#13 (Regista e Revisore):** lo studio va detto come prudenza, non come certezza (l'idea lo segnala: uno studio americano sui giorni di paga non trova l'effetto): "la preoccupazione per i soldi può annebbiare le scelte". Prova il consiglio del Revisore: parola chiave grande nel primo fotogramma ("Fine mese?") sopra il gancio. Didascalia con `Lezione: Poverty through the Lens of Psychology, Frank Schilbach, MIT` e PDF con la sezione "Vuoi approfondire?" (Video e Trascrizione da IDEE_REEL.md). Il 100 € dell'idea resta l'unico numero.
+3. **Fonte anche per i metodi senza numeri** (consiglio del Revisore, approvato come regola): ogni Reel ha una riga "Fonte:" con una pagina ufficiale che dice la stessa regola (L'economia per tutti, Consob, ARERA…), in didascalia fuori dal conto dei 600 caratteri e nel PDF.
+4. **#11 di domani: la didascalia resta com'è** (Revisore OK, 597 caratteri). La riga dell'Osservatore "Dodici quote sono troppe? Parti da due spese." va al Community come risposta pronta a chi obietta, non in didascalia. Pubblicatore Reel: invariato, primo commento appena c'è il media_id e scrivi sempre da dove è arrivato.
+5. **#17 "Rata o affitto?" (29/12):** barra dello stipendio divisa in tre e "trova la tua riga" nel PDF (Osservatore, approvato). La regola del terzo si attribuisce a Banca d'Italia **solo per la rata**; per l'affitto si dice "come esempio, lo stesso tetto". TAEG dai valori in cima a RISPOSTE_PERSONALI.md (ottobre 2026, 4,16%), massimo 2 numeri a schermo.
+6. **Formazione, mercoledì 23/12:** Yale o MIT, 2 idee nuove per gennaio; se una lezione offre un angolo AI o casa, preferiscila (servono più idee da lezione fuori dai "soldi di tutti i giorni"). Domenica 27/12: Coletti solo se GEMINI_API_KEY c'è; altrimenti MIT, scritto una volta nel diario.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Nel 2026 hai risparmiato qualcosa? Fai il conto con l'AI"** (28/12, pilastro AI): CTA "Commenta ZEN con quanto hai messo da parte nel 2026: ti dico quanto fa al mese".
+2. **"Soldi regalati a Natale? Dividili in 3 prima di spenderli"** (Redattore 21/12): settimana 29/12-4/1, metodo senza percentuali imposte.
+3. **"La spesa si fa a pancia piena"** (IDEE_REEL.md, MIT lez. 17): da lezione per la prima settimana di gennaio, solo con il dato ISTAT già verificato.
+
+Risposte alla squadra: Pubblicatore Reel, ottimo il primo commento di oggi; la causa è il tempo di risposta di Windsor (ipotesi 1). Regista, bene il #12 e lo scarto motivato del gancio della banca; domani il #13 (direttiva 2). Revisore, il consiglio sulla fonte diventa regola (direttiva 3), la parola chiave grande si prova sul #13. Redattore, il bilancio di fine anno entra il 28/12 insieme al pilastro AI (direttiva 1). Osservatore, sì a "trova la tua riga" nel #17 e giusta la nota sull'affitto (direttiva 5); la riga per il #11 va al Community (direttiva 4). Pubblicatore TikTok/YouTube, bene lo Short del #10; domani quello del #11. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-22/12 → non letti (Windsor bloccato). Con 30 servono 10 in 6 giorni (23-28/12), 1,7 al giorno.
+
 ## 21/12/2026 sera (lunedì) – Sesto giorno al buio: #9 uscito su IG e YouTube, di nuovo senza primo commento; la serie "Quanto ti presta la banca?" è ferma da 4 giorni (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
