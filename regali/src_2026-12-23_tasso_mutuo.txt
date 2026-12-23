@@ -1,0 +1,51 @@
+Fisso, variabile o con tetto? La tabella delle rate
+Metodo Zen #13 "Blocca, Segui, Limita". Ti bastano 15 minuti. @zeni_thdigital, dicembre 2026.
+
+## La regola in una riga
+- Prima guarda quanto può salire la tua rata, poi scegli il tasso. Se non può salire, parti dal fisso.
+
+## I tre tassi a confronto
+| La tua rata… | Fisso | Variabile | Con tetto |
+| Se i tassi salgono | Non cambia | Sale | Ha un tetto |
+| Se i tassi scendono | Non cambia | Scende | Scende |
+
+- Il prezzo della protezione: di solito all'inizio il fisso costa più del variabile, e il variabile con tetto costa più di quello senza tetto.
+
+## Passo 1: Blocca (conta quanto puoi permetterti)
+- La rata che pago oggi, o quella che mi propongono: ______ €
+- La rata più alta che riesco a pagare senza problemi: ______ €
+- Riferimento della Banca d'Italia: è ragionevole che la rata non superi un terzo del reddito disponibile.
+
+## Passo 2: Segui (guarda come cambia la rata)
+| Rata al mese per 100.000 € | Tasso 3% | Tasso 4% | Tasso 5% | Tasso 6% |
+| 20 anni | 555 € | 606 € | 660 € | 716 € |
+| 25 anni | 474 € | 528 € | 585 € | 644 € |
+| 30 anni | 422 € | 477 € | 537 € | 600 € |
+
+| Rata al mese per 150.000 € | Tasso 3% | Tasso 4% | Tasso 5% | Tasso 6% |
+| 20 anni | 832 € | 909 € | 990 € | 1.075 € |
+| 25 anni | 711 € | 792 € | 877 € | 966 € |
+| 30 anni | 632 € | 716 € | 805 € | 899 € |
+
+- Tassi d'esempio, non offerte né previsioni. Le rate sono arrotondate all'euro, senza spese e assicurazioni.
+- Esempio del video: 150.000 € in 25 anni. Dal 3% al 5% la rata passa da 711 € a 877 €: circa 165 € in più al mese, se il tasso sale a inizio mutuo.
+
+## Passo 3: Limita (tre domande sul tetto)
+- [ ] Qual è il tasso massimo scritto nel contratto? ______ %
+- [ ] Quanto costa in più rispetto al variabile senza tetto? ______
+- [ ] Quanto diventa la mia rata se arrivo al tetto? ______ €
+- Esempio: con 150.000 € in 25 anni e un tetto al 4,5%, la rata massima è circa 834 € (tetto raggiunto a inizio mutuo).
+
+## Prima di firmare
+- [ ] Ho chiesto il PIES, il prospetto europeo gratuito con le condizioni personalizzate, e l'ho confrontato con altre offerte
+- [ ] Ho confrontato il TAEG, che comprende anche le spese; per i tassi variabili è solo un esempio
+- [ ] Ho controllato che la rata più alta possibile stia nel mio limite del Passo 1
+- La scelta non è per sempre: con la portabilità puoi spostare il mutuo in un'altra banca che ti accetta, senza spese né penali.
+
+## Fonti
+- Banca d'Italia, guida "Comprare una casa: il mutuo ipotecario in parole semplici" (febbraio 2026)
+Link: https://www.bancaditalia.it/pubblicazioni/guide-bi/guida-mutuo/index.html
+- Banca d'Italia, L'economia per tutti: "Mutui: non solo tasso fisso o variabile"
+Link: https://economiapertutti.bancaditalia.it/notizie-e-rubriche/notizie/mutui-non-solo-tasso-fisso-o-variabile
+
+Metodo didattico: non indica banche o mutui da scegliere e non prevede l'andamento dei tassi. Esempio didattico. Non è consulenza finanziaria.

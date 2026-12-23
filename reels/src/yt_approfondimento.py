@@ -294,6 +294,9 @@ def voce(m, cartella):
     for i, s in sorted(getattr(m, "TAGLI", {}).items()):
         k0 = int(s * SR); coda = clips[i][k0:-1200]; clips[i] = clips[i][:k0]
         clips[i + 1] = np.concatenate([coda, clips[i + 1]])
+    # RIPRENDI = {indice_riga: secondi}: il contrario, i primi secondi della clip successiva tornano a quella riga
+    for i, s in sorted(getattr(m, "RIPRENDI", {}).items()):
+        k0 = int(s * SR); clips[i] = np.concatenate([clips[i][:-1200], clips[i + 1][:k0]]); clips[i + 1] = clips[i + 1][k0:]
     t = 0.0; scene = [0.0]; inizi = []; pezzi = []; k = 0
     for s in m.SCENE:
         for r in s["righe"]:

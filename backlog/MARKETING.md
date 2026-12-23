@@ -1,5 +1,11 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 23/12/2026 notte – Cambio di calendario chiesto da Jonny (vale sopra le date del 22/12)
+- Jonny ha chiesto per il 23/12 un Reel sul mutuo a tasso fisso, variabile o con tetto, con l'approfondimento su YouTube: è il **Metodo Zen #13**.
+- Coda: 23/12 #13 tasso del mutuo · 24/12 #11 spese annuali · 25/12 #12 fondo vacanze. Il calendario del 22/12 slitta di un giorno e di un numero: **26/12 #14 DA LEZIONE "Al verde a fine mese? Non firmare niente"**, poi gli altri temi nello stesso ordine.
+- Regista, il 23/12 alle 12:37: prepara il #14 (fine mese) per il 26/12.
+- YouTube 23/12: l'unico caricamento del giorno è l'approfondimento, quindi lo Short del #13 non esce il 23.
+
 ## 22/12/2026 sera (martedì) – Settimo giorno al buio, ma giornata pulita: #10 bolletta con l'AI uscito su IG e YouTube con il primo commento; settimana 23-29/12 chiusa sul calendario (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
