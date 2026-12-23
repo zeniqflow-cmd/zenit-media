@@ -43,7 +43,8 @@ Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/re
 Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/0475cfe3aa7a19653e8ee6ef02e948f7_3UTfFMTqH70.pdf
 
 ## La settimana rossa: niente firme a fine mese
-stato: libera
+stato: usata
+usata: 2026-12-26 2026-12-23_fine_mese_voce_sara.mp4 (Metodo Zen #14)
 gancio: Al verde a fine mese? Non firmare niente
 passi: (risposta netta: le decisioni grosse sui soldi si prendono nella settimana dello stipendio) 1) segna sul calendario la "settimana rossa", gli ultimi 7 giorni prima dello stipendio; 2) in quella settimana niente firme: finanziamenti, rate, abbonamenti nuovi e acquisti sopra i 100 euro finiscono in una nota "da decidere"; 3) nei primi 3 giorni dopo lo stipendio riapri la nota e decidi a mente fredda.
 perché funziona (dalla lezione): in uno studio negli Stati Uniti (centro commerciale nel New Jersey), chi aveva meno soldi, dopo aver pensato a una riparazione dell'auto da 1.500 dollari, faceva circa 12 punti percentuali peggio nei test di ragionamento; chi ne aveva di più no. In India gli stessi agricoltori ragionavano meglio dopo il raccolto, con i soldi in tasca. La preoccupazione per i soldi occupa la testa. Attenzione: uno studio americano sui giorni di paga non trova l'effetto, quindi dirlo come prudenza, non come certezza.
