@@ -22,6 +22,26 @@ Trascrizione: <link>
 
 ---
 
+## L'aumento si divide prima che arrivi
+stato: libera
+gancio: Ti aumentano lo stipendio? Metà va ai risparmi
+passi: (risposta netta: decidi adesso quanto di ogni aumento metti da parte) 1) prima che arrivi l'aumento (rinnovo del contratto, scatto, nuovo lavoro) decidi la quota da risparmiare, per esempio metà; 2) il giorno in cui lo vedi in busta paga, alza della stessa cifra il bonifico automatico verso il conto dei risparmi; 3) l'altra metà spendila senza sensi di colpa: il tuo tenore di vita sale lo stesso e non senti la rinuncia.
+perché funziona (dalla lezione): in un'azienda negli Stati Uniti (programma "Save More Tomorrow" di Thaler e Benartzi) chi si è impegnato a versare una parte dei futuri aumenti è passato da un risparmio medio del 3,5% al 13,6% dello stipendio in quattro aumenti; chi non ha aderito è rimasto intorno al 6%. Funziona perché l'impegno è per il futuro, la busta paga non scende mai e poi va avanti da solo. Attenzione: i gruppi non erano scelti a caso, quindi dirlo come "in un'azienda americana", non come legge universale.
+dato utilizzabile: nella media del 2025 le retribuzioni contrattuali orarie sono cresciute del 3,1%, contro un'inflazione dell'1,7% (ISTAT, Retribuzioni contrattuali ottobre-dicembre 2025, 29/1/2026, https://www.istat.it/wp-content/uploads/2026/01/Comunicato-OTTOBRE-DICEMBRE-2025.pdf). È una media di tutti i contratti: dire "in media", non "il tuo stipendio".
+lezione: Lecture 23 – Policy with Behavioral Agents, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec23-policy-behavior/
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/28cfca34468e54ee91f675bc0457a9b0_UI4Hjug3rEc.pdf
+
+## Cashback e rimborsi: chiedili il giorno stesso
+stato: libera
+gancio: Cashback promesso, mai incassato? Fallo oggi
+passi: (risposta netta: un rimborso vale solo se lo chiedi subito) 1) prima di comprare per un cashback, un rimborso o un "secondo pezzo gratis", leggi cosa devi fare per averlo (modulo, foto dello scontrino, scadenza): se è complicato, considera vero solo il prezzo pieno; 2) se compri, fai subito la foto a scontrino e codice e compila la richiesta il giorno stesso, non "stasera"; 3) metti le prove d'acquisto in una cartella sul telefono: servono anche per la garanzia legale di 2 anni.
+perché funziona (dalla lezione): Thaler e Sunstein chiamano "sludge" (melma) gli ostacoli che ti fanno perdere soldi: nell'esempio della lezione, i rimborsi che richiedono di spedire un modulo vengono riscattati da pochi, e le aziende lo sanno. Se rimandi, l'attenzione limitata e la procrastinazione fanno il resto. È un ragionamento della lezione, senza un numero italiano: non promettere quanto si risparmia.
+dato utilizzabile: nell'Unione europea il venditore risponde dei difetti per almeno 2 anni dalla consegna (Unione europea, La tua Europa, "Garanzie e resi", ultima verifica 05/10/2026, https://europa.eu/youreurope/citizens/consumers/shopping/guarantees-returns/indexamp_it.htm).
+lezione: Lecture 23 – Policy with Behavioral Agents, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec23-policy-behavior/
+Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/28cfca34468e54ee91f675bc0457a9b0_UI4Hjug3rEc.pdf
+
 ## La spesa si fa a pancia piena
 stato: libera
 gancio: Fai la spesa affamato? Ti costa di più
