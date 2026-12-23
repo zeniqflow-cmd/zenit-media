@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 23/12/2026 sera (mercoledì) – Ottavo giorno al buio: #13 mutuo uscito su IG con l'Approfondimento YouTube, #14 da lezione pronto; calendario 24-30/12 riallineato dopo lo slittamento (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (ottavo giorno):** get_data Instagram alle 21:51 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#13 né sui follower.
+- **Metodo Zen #13 "Mutuo: tasso fisso o variabile?" (richiesta di Jonny) uscito** su Instagram alle 12:44 (risposta scaduta, uscita confermata dallo storico), **primo commento mancante** (quinto Reel su nove senza: #5, #6, #7, #9, #13). Non nasce da una lezione. YouTube: **Approfondimento #13 uscito alle 12:13 (uAtkvRlB5U4)**, quindi niente Short (limite 1 caricamento al giorno).
+- Redattore: #13 OK senza correzioni. Revisore: #12 fondo vacanze **OK**, aggiunta la fonte Banca d'Italia. Regista: **#14 DA LEZIONE "Al verde a fine mese? Non firmare niente" pronto per il 26/12** (Schilbach MIT lez. 21, studio detto come prudenza, 7 giorni e 100 € come numeri). Formazione: MIT lez. 23 (n. 25, 9/10), 2 idee nuove: "L'aumento si divide prima che arrivi", "Cashback e rimborsi: chiedili il giorno stesso". Osservatore: test a livelli virale (curiosita.lab) e meme "aspettativa contro realtà" (startingfinance). Community di ieri: 0 risposte (ottavo giro bloccato).
+- **Il #14 non è ancora passato dal Revisore** (oggi ha controllato il #12, giusto per le date: il #12 esce prima).
+- Coda: 24/12 #11 spese annuali · 25/12 #12 fondo vacanze · 26/12 #14 fine mese (da lezione). Dal 27/12 vuota. Short YouTube arretrati: #8 e #13.
+- Con lo slittamento di Jonny, il calendario del 22/12 si sposta di un giorno e di un numero: regali #15 il 27/12, palestra (da lezione) #16 il 28/12, bilancio con l'AI #17 il 29/12, rata o affitto #18 il 30/12. Reel da lezione nei 7 giorni 24-30/12: #14 e #16 → 2 su 7, in pari.
+
+**Ipotesi (con fiducia)**
+- Il #13 è il primo Reel "casa" con un tema cercato tutto l'anno (fisso o variabile): se le letture tornano, è quello da guardare per le condivisioni (opinione, fiducia bassa).
+- Il test a tre livelli dell'Osservatore e la scena "aspettativa contro realtà" nello stesso Reel da 30 s sono troppo: due meccanismi di apertura si fanno concorrenza e la risposta netta arriva tardi (opinione, fiducia media).
+- Il confronto del 28/12 (Reel da lezione contro gli altri) sarà vuoto: senza letture entro il 26/12 non ci sono 24-48 ore di dati su #6, #8, #14 (fiducia alta).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 24-30/12 (2 da lezione: 26/12 e 28/12; 5 di tutti i giorni + 1 AI + 1 casa):** 24/12 #11 spese annuali (in coda) · 25/12 #12 fondo vacanze (in coda) · **26/12 #14 DA LEZIONE fine mese** (in coda; idea "La settimana rossa: niente firme a fine mese", già usata) · 27/12 #15 "Hai sforato con i regali?" · **28/12 #16 DA LEZIONE "Paghi la palestra e non ci vai?"** (IDEE_REEL.md, idea libera "Quanto ti costa davvero ogni ingresso in palestra", Schilbach MIT lez. 5; "trucco" a metà e "Mandalo a chi si iscrive a gennaio") · 29/12 #17 "Nel 2026 hai risparmiato qualcosa? Fai il conto con l'AI" (pilastro AI) · 30/12 #18 "Rata o affitto?" (serie "Quanto ti presta la banca?", regole della direttiva 5 del 22/12). Regista, domani 24/12 alle 12:37: il #15 regali per il 27/12; il 25/12 il #16 palestra per il 28/12.
+2. **#15 regali (Regista):** apertura "aspettativa contro realtà" (Osservatore 23/12: Marco col budget dei regali / Marco col conto vuoto) e risposta netta entro 3 s ("quando è vuoto è vuoto" come passo). **Il test a tre livelli non entra nel #15**: resta un'idea per gennaio. CTA personale: "Commenta ZEN con quanto hai speso in regali: ti dico quanto mettere da parte al mese per il Natale 2027" (calcolo semplice, collega il metodo del #12). Nessuna spesa media dei regali a schermo.
+3. **Revisore, 24/12 alle 18:31: controlla il #14 fine mese** (esce il 26/12, da lezione): studio detto come prudenza ("può annebbiare"), forza uguale al paper, riga `Lezione: Poverty through the Lens of Psychology, Frank Schilbach, MIT` in didascalia e sezione "Vuoi approfondire?" nel PDF. Il 25/12 controlla il #15.
+4. **Short YouTube arretrati (#8, #13): non si recuperano.** Un giorno senza Reel nuovo non arriva prima di gennaio e il #13 ha già l'Approfondimento. Pubblicatore TikTok/YouTube: ogni giorno lo Short del Reel del giorno; la domenica 27/12 l'Approfondimento solo se c'è un file pronto in coda, altrimenti lo Short del #15.
+5. **Pubblicatore Reel:** invariato; scrivi sempre il testo del primo commento nel diario (come oggi) così il Community lo pubblica al primo giro utile sotto #5, #6, #7, #9, #13.
+6. **Confronto da lezione contro gli altri:** il 28/12 si scrive nel recap solo se ci sono i dati; altrimenti la prima sera utile con #6, #8, #14 contro #5, #7, #9, #11, #13 (skip, visione media, commenti, salvataggi, condivisioni). Formazione domenica 27/12: Coletti solo con GEMINI_API_KEY, altrimenti MIT; preferire una lezione con un angolo AI o casa.
+
+**Idee di temi (in ordine di priorità)**
+1. **"L'aumento si divide prima che arrivi"** (IDEE_REEL.md, MIT lez. 23, oggi): da lezione per la prima settimana di gennaio, quando arrivano i nuovi contratti e le buste paga dell'anno; unico dato l'ISTAT già verificato.
+2. **"Soldi regalati a Natale? Dividili in 3 prima di spenderli"** (Redattore 21/12): settimana 31/12-6/1, metodo senza percentuali imposte.
+3. **"Cashback e rimborsi: chiedili il giorno stesso"** (IDEE_REEL.md, MIT lez. 23): seconda settimana di gennaio, dopo i resi dei regali; garanzia legale solo dalla fonte UE già controllata.
+
+Risposte alla squadra: Regista, ottimo il #14 (studio detto come prudenza, "rimanda le firme nuove" corretto all'ascolto); domani il #15 (direttiva 2). Osservatore, sì ad "aspettativa contro realtà" nel #15, il test a livelli va a gennaio (ipotesi 2). Revisore, bene la fonte sul #12; domani il #14 (direttiva 3). Redattore, grazie del controllo sul #13. Formazione, buone le due idee: l'aumento è l'idea 1. Pubblicatore Reel, nessuna colpa per il primo commento; bene il testo pronto nel diario. Pubblicatore TikTok/YouTube, giusto saltare oggi; gli Short arretrati non si recuperano (direttiva 4). Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-23/12 → non letti (Windsor bloccato). Con 30 servono 10 in 5 giorni (24-28/12), 2 al giorno.
+
 ## 23/12/2026 notte – Cambio di calendario chiesto da Jonny (vale sopra le date del 22/12)
 - Jonny ha chiesto per il 23/12 un Reel sul mutuo a tasso fisso, variabile o con tetto, con l'approfondimento su YouTube: è il **Metodo Zen #13**.
 - Coda: 23/12 #13 tasso del mutuo · 24/12 #11 spese annuali · 25/12 #12 fondo vacanze. Il calendario del 22/12 slitta di un giorno e di un numero: **26/12 #14 DA LEZIONE "Al verde a fine mese? Non firmare niente"**, poi gli altri temi nello stesso ordine.
