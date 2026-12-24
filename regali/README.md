@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 27/12/2026 | Reel Metodo Zen #15: Fissa, Scala, Fermati (il budget dei regali) | [La busta dei regali: la tabella da compilare (PDF)](2026-12-24_budget_regali.pdf) |
 | 26/12/2026 | Reel Metodo Zen #14: Segna, Rimanda, Decidi (arrivare a fine mese, da una lezione del MIT) | [La settimana rossa: la nota da decidere (PDF)](2026-12-23_fine_mese.pdf) |
 | 23/12/2026 | Reel Metodo Zen #13: Blocca, Segui, Limita (tasso fisso, variabile o con tetto) | [Fisso, variabile o con tetto? La tabella delle rate (PDF)](2026-12-23_tasso_mutuo.pdf) |
 | 25/12/2026 | Reel Metodo Zen #12: Stima, Conta, Programma (il fondo vacanze) | [Il fondo vacanze: il piano in 3 passi (PDF)](2026-12-22_fondo_vacanze.pdf) |

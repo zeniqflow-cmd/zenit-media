@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.86,
+  9.84,
+  14.245,
+  16.905,
+  21.135,
+  23.685,
+  25.885,
+  29.905
+ ],
+ "subs": [
+  [
+   0.0,
+   1.91,
+   "Hai sforato con i regali di Natale?"
+  ],
+  [
+   1.91,
+   4.86,
+   "La regola: busta vuota, regali finiti."
+  ],
+  [
+   4.86,
+   7.7,
+   "Uno: fissa una cifra e mettila in busta."
+  ],
+  [
+   7.7,
+   9.84,
+   "Il passo tre salva il conto."
+  ],
+  [
+   9.84,
+   12.54,
+   "Due: scala ogni regalo appena lo paghi."
+  ],
+  [
+   12.54,
+   14.245,
+   "Così vedi quanto resta."
+  ],
+  [
+   14.245,
+   16.905,
+   "Ma attenzione: contano anche i pensierini."
+  ],
+  [
+   16.905,
+   18.935,
+   "Tre: la busta è vuota? Fermati."
+  ],
+  [
+   18.935,
+   21.135,
+   "Il prossimo regalo lo fai a mano."
+  ],
+  [
+   21.135,
+   23.685,
+   "A gennaio Sara guarda il conto e sorride."
+  ],
+  [
+   23.685,
+   25.885,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   25.885,
+   29.905,
+   "Commenta ZEN con quanto hai speso: ti dico quanto mettere da parte al mese."
+  ]
+ ],
+ "b1": [
+  1.91,
+  2.84,
+  2.7,
+  1.33,
+  2.03,
+  1.275,
+  1.1,
+  2.01
+ ],
+ "b2": [
+  3.645,
+  3.735,
+  3.304,
+  1.995,
+  3.173,
+  1.913,
+  1.65,
+  3.015
+ ],
+ "frasi": [
+  [
+   "Hai sforato con i regali di Natale?",
+   1.83
+  ],
+  [
+   "La regola: busta vuota, regali finiti.",
+   2.67
+  ],
+  [
+   "Uno: fissa una cifra e mettila in busta.",
+   2.76
+  ],
+  [
+   "Il passo tre salva il conto.",
+   1.86
+  ],
+  [
+   "Due: scala ogni regalo appena lo paghi.",
+   2.62
+  ],
+  [
+   "Così vedi quanto resta.",
+   1.21
+  ],
+  [
+   "Ma attenzione: contano anche i pensierini.",
+   2.38
+  ],
+  [
+   "Tre: la busta è vuota? Fermati.",
+   1.95
+  ],
+  [
+   "Il prossimo regalo lo fai a mano.",
+   1.92
+  ],
+  [
+   "A gennaio Sara guarda il conto e sorride.",
+   2.27
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.82
+  ],
+  [
+   "Commenta ZEN con quanto hai speso: ti dico quanto mettere da parte al mese.",
+   3.74
+  ]
+ ]
+}
