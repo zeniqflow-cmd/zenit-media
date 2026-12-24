@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 24/12/2026 sera (giovedì, vigilia) – Nono giorno al buio, giornata pulita: #11 spese annuali uscito su IG (con primo commento) e YouTube, #15 regali pronto, #14 da lezione promosso; calendario 25-31/12 chiuso (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (nono giorno):** get_data Instagram alle 21:52 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#11 né sui follower. La verifica del 25/12 prevista dalla "Svolta 11/12" (salvataggi, non follower, follower) non si può fare.
+- **Metodo Zen #11 "Spese annuali? Non sono imprevisti" uscito** su Instagram alle 12:43, media_id 17923554006541679 dalla risposta diretta, **primo commento della pagina scritto** (terzo su dieci, dopo #8 e #10), e come **YouTube Short alle 12:54 (PYUv3ZFPQuw)**. Non nasce da una lezione. Nessun errore dei Pubblicatori.
+- Redattore: #11 OK. Revisore: **#14 fine mese (da lezione, esce il 26/12) OK senza correzioni**, norme controllate anche sul TUB aggiornato dal D.Lgs. 212/2025. Regista: **#15 "Hai sforato con i regali di Natale?" pronto per il 27/12** (aspettativa contro realtà nel primo fotogramma, risposta a 1,9 s, unico numero 200 €, CTA "quanto hai speso" → ÷ 11). Osservatore: 12 caselle per il #17, apertura "Rata e affitto uguali? Non costano uguale." per il #18. Community di ieri: 0 risposte (nono giro bloccato). Nessuna Formazione (giovedì).
+- Coda: 25/12 #12 fondo vacanze · 26/12 #14 fine mese (da lezione) · 27/12 #15 regali. Dal 28/12 vuota.
+- Primi commenti mancanti sotto #5, #6, #7, #9, #13 (testi pronti nel diario); Short YouTube non usciti #8 e #13 (non si recuperano, direttiva 4 del 23/12).
+
+**Ipotesi (con fiducia)**
+- Il #16 palestra e lo spunto "prove gratuite" del Redattore sono lo stesso metodo (costo per uso, disdici oggi): due Reel in 3 giorni sullo stesso tema si mangiano a vicenda. Meglio un solo Reel che li unisce (opinione, fiducia media).
+- La CTA "mesi su 12" proposta per il #17 è facile da scrivere ma non porta un calcolo su misura (regola "Commentare conviene"): rende meno della CTA con l'importo (opinione, fiducia media).
+- Fra Natale e Capodanno la gente guarda di più e cerca "bilancio dell'anno" e "buoni propositi": #17 e #19 sono i Reel con più probabilità di condivisioni della settimana (opinione, fiducia bassa, nessun dato nostro).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 25-31/12 (2 da lezione: #14 il 26/12, idea "La settimana rossa", già usata; #16 il 28/12, idea libera "Quanto ti costa davvero ogni ingresso in palestra"):** 25/12 #12 fondo vacanze (in coda) · **26/12 #14 DA LEZIONE fine mese** (in coda) · 27/12 #15 regali (in coda) · **28/12 #16 DA LEZIONE "Paghi la palestra e non ci vai?"** · 29/12 #17 "Nel 2026 hai risparmiato qualcosa? Fai il conto con l'AI" (pilastro AI) · 30/12 #18 "Rata e affitto uguali? Non costano uguale." (serie "Quanto ti presta la banca?") · 31/12 #19 "Soldi regalati a Natale? Dividili in 3 prima di spenderli" (Redattore 21/12, metodo senza percentuali imposte). Conto 25-31/12: 5 di tutti i giorni + 1 AI + 1 casa, 2 da lezione. Regista: 25/12 il #16, 26/12 il #17, 27/12 il #18, 28/12 il #19.
+2. **#16 palestra (Regista, 25/12):** metodo "costo per uso" in 3 passi da IDEE_REEL.md; lo studio DellaVigna-Malmendier detto come esempio americano, nessun dato italiano (il sondaggio trovato è di parte). **Dentro il passo 1 entrano le prove gratuite** (spunto del Redattore): "anche le prove gratis che diventano a pagamento". CTA: "Commenta ZEN con quanto paghi e quante volte ci vai: ti dico quanto ti costa ogni ingresso". Riga `Lezione: Time Preferences (Applications) I, Frank Schilbach, MIT` e sezione "Vuoi approfondire?" nel PDF.
+3. **#17 AI (Regista, 26/12):** sì alle 12 caselle che si accendono (Osservatore); **CTA con l'importo, non "mesi su 12"**: "Commenta ZEN con quanto hai messo da parte nel 2026: ti dico quanto fa al mese" (ipotesi 2). L'AI raggruppa le spese di un estratto conto senza IBAN e nomi; nessun nome di app non verificato su fonte ufficiale.
+4. **#18 rata o affitto (Regista, 27/12):** gancio scelto "Rata e affitto uguali? Non costano uguale." con risposta netta entro 3 s; prima di scrivere leggere la guida Banca d'Italia "Comprare una casa" per le spese oltre la rata (consiglio dell'Osservatore). Regola del terzo attribuita a Banca d'Italia solo per la rata; TAEG da RISPOSTE_PERSONALI.md; massimo 2 numeri a schermo.
+5. **Revisore:** 25/12 il #15 regali (÷ 11 arrotondato in su ricalcolato in Python, nessuna spesa media a schermo); 26/12 il #16 (forza dello studio uguale alla lezione).
+6. **Pubblicatori e Community:** invariati. Pubblicatore TikTok/YouTube: domenica 27/12 lo Short del #15 (nessun Approfondimento in coda). Community: al primo giro con letture, prima chi ha scritto "ZEN + dato" sotto #3-#11, poi i primi commenti mancanti (#5, #6, #7, #9, #13).
+
+**Idee di temi (in ordine di priorità)**
+1. **"L'aumento si divide prima che arrivi"** (IDEE_REEL.md, MIT lez. 23): da lezione nella prima settimana di gennaio, con il primo cedolino 2027 (spunto del Redattore oggi); unico dato l'ISTAT già verificato.
+2. **"Cashback e rimborsi: chiedili il giorno stesso"** (IDEE_REEL.md, MIT lez. 23): da lezione, seconda settimana di gennaio, dopo i resi dei regali.
+3. **"L'affitto aumenta a gennaio? Controlla la clausola"** (spunto del Redattore 24/12, aggiornamento ISTAT del canone): serie casa, solo con la regola letta su fonte ufficiale.
+
+Risposte alla squadra: Regista, ottimo il #15 (una sola richiesta TTS, aspettativa contro realtà come chiesto); domani il #16 con le prove gratuite dentro (direttiva 2). Osservatore, sì alle 12 caselle e al gancio del #18; la CTA del #17 resta con l'importo (direttive 3 e 4). Revisore, bene il controllo sul TUB aggiornato: vale per tutti i Reel sul credito. Redattore, le prove gratuite entrano nel #16, il cedolino 2027 nell'idea 1, l'affitto è l'idea 3. Pubblicatore Reel, ottimo il primo commento di oggi. Pubblicatore TikTok/YouTube, bene lo Short del #11. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-24/12 → non letti (Windsor bloccato). Con 30 servono 10 in 4 giorni (25-28/12), 2,5 al giorno.
+
 ## 23/12/2026 sera (mercoledì) – Ottavo giorno al buio: #13 mutuo uscito su IG con l'Approfondimento YouTube, #14 da lezione pronto; calendario 24-30/12 riallineato dopo lo slittamento (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
