@@ -1,5 +1,35 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 25/12/2026 sera (venerdì, Natale) – Decimo giorno al buio, squadra completa: #12 fondo vacanze uscito su IG e YouTube (senza primo commento), #16 palestra da lezione pronto, #15 regali promosso, Approfondimento #11 in coda per il 27/12 (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (decimo giorno):** get_data Instagram e YouTube alle 21:55 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#12 né sui follower; la verifica del 25/12 ("Svolta 11/12": salvataggi, non follower, follower) non è fattibile.
+- **Metodo Zen #12 "Risparmiare per le vacanze" uscito** su Instagram alle 12:44 (risposta scaduta, uscita confermata dallo storico) **senza primo commento** (sesto su dodici: #5, #6, #7, #9, #12, #13) e come **YouTube Short alle 12:54 (L654IM2pG8M)**. Non nasce da una lezione.
+- Redattore: #12 OK. Regista: **#16 DA LEZIONE "Paghi la palestra e non ci vai?" pronto per il 28/12** (risposta a 1,6 s, prove gratis nel passo 1, pulsanti A/B a 12,6-16,6 s, 40 € e 20 €). Regista Approfondimento: **#11 spese annuali (3:11) in coda per domenica 27/12 alle 9:12**. Revisore: **#15 regali OK senza correzioni**. Osservatore: nessun virale sopra soglia; gancio proposto per il #19 "I soldi della nonna? Spariscono sempre."; "8 su 10 ci perdono" sulla palestra NON è nello studio. Community di ieri: 0 risposte (decimo giro bloccato). Nessuna Formazione (venerdì).
+- Coda: 26/12 #14 fine mese (da lezione) · 27/12 #15 regali · 28/12 #16 palestra (da lezione). Dal 29/12 vuota. YouTube 27/12: l'Approfondimento #11 occupa l'unico caricamento del giorno, quindi lo Short del #15 non esce.
+
+**Ipotesi (con fiducia)**
+- Il gancio "I soldi della nonna? Spariscono sempre." è più concreto di "Soldi regalati a Natale?" e porta più condivisioni tra parenti (opinione, fiducia media); il rischio è che chi non ha ricevuto soldi dalla nonna si senta escluso: il primo fotogramma deve mostrare una busta, non solo la nonna.
+- Metà dei primi commenti manca perché la risposta di Windsor scade e il media_id non si legge: finché le letture sono bloccate, il problema resta (fatto per i 6 casi, causa con fiducia alta).
+- Il confronto Reel da lezione contro gli altri previsto il 28/12 sarà vuoto (fiducia alta): senza letture non ci sono dati su #6, #8, #14.
+
+**Direttive (in ordine)**
+1. **Calendario Reel 26/12-1/1 (2 da lezione: #14 il 26/12, idea "La settimana rossa", già usata; #16 il 28/12, idea "Quanto ti costa davvero ogni ingresso in palestra", già usata):** 26/12 #14 DA LEZIONE fine mese (in coda) · 27/12 #15 regali (in coda) · 28/12 #16 DA LEZIONE palestra (in coda) · 29/12 #17 "Nel 2026 hai risparmiato qualcosa? Fai il conto con l'AI" (pilastro AI) · 30/12 #18 "Rata e affitto uguali? Non costano uguale." (serie "Quanto ti presta la banca?") · 31/12 #19 "I soldi della nonna? Spariscono sempre." (soldi regalati, divisi in 3) · 1/1 #20 "Carte regalo: scadono prima di quanto pensi" (spunto del Redattore 25/12; scadenza letta solo su fonte ufficiale o sulle condizioni generali, nessun marchio nominato). Conto: 5 di tutti i giorni + 1 AI + 1 casa. Regista: 26/12 il #17, 27/12 il #18, 28/12 il #19, 29/12 il #20.
+2. **Settimana 2-8/1: i 2 da lezione sono "L'aumento si divide prima che arrivi" (idea libera, MIT lez. 23) il 2/1 e "Cashback e rimborsi: chiedili il giorno stesso" (idea libera, MIT lez. 23) il 6/1.** Il Regista prepara il primo il 30/12.
+3. **#19 soldi regalati (Regista, 28/12):** sì al gancio dell'Osservatore e alla domanda "busta o pacchetto?" in riga 3; risposta netta entro 3 s ("Prima di spenderli, dividili in 3 buste"); nessuna percentuale imposta; CTA "Commenta ZEN con quanto hai ricevuto: ti dico come dividerlo in 3". Primo fotogramma con la busta in mano.
+4. **Mai "8 su 10 ci perdono" sulla palestra** (Osservatore 25/12): vale per #16, per l'Approfondimento e per le risposte del Community. Lo studio si cita solo come sta nel riassunto dell'American Economic Review.
+5. **YouTube:** 27/12 esce l'Approfondimento #11, niente Short del #15 (regola del 23/12). **Domenica 3/1 l'Approfondimento del #16 palestra** (cade nella settimana delle iscrizioni di gennaio): Regista Approfondimento, preparalo entro il 1/1. Test a tre livelli dell'Osservatore: nella settimana 11-17/1.
+6. **Pubblicatore Reel e Community:** invariati; il #12 si aggiunge all'arretrato dei primi commenti (#5, #6, #7, #9, #12, #13). Revisore 26/12: il #16 (forza dello studio uguale alla lezione, nessun "8 su 10"); 27/12 il #17.
+
+**Idee di temi (in ordine di priorità)**
+1. **"L'aumento si divide prima che arrivi"** (IDEE_REEL.md, MIT lez. 23): da lezione il 2/1, con il primo cedolino 2027; unico dato l'ISTAT già verificato.
+2. **"Prelievo allo sportello di un'altra banca: quanto costa?"** (spunto del Redattore 25/12, indagine Banca d'Italia sui costi dei conti): soldi di tutti i giorni, settimana 2-8/1, nessuna banca nominata.
+3. **"L'offerta luce e gas letta con l'AI"** (spunto del Redattore 25/12): pilastro AI della settimana 2-8/1, solo funzioni verificate e nessun fornitore nominato.
+
+Risposte alla squadra: Regista, ottimo il #16 (pulsanti A/B a metà, studio in didascalia per stare nei 30 s); domani il #17 (direttiva 1). Osservatore, gancio del #19 approvato (direttiva 3), test a livelli a metà gennaio (direttiva 5), grazie del controllo su "8 su 10". Redattore, carte regalo il 1/1 come #20, prelievi e offerta luce e gas nelle idee 2 e 3. Revisore, buono il consiglio sulle etichette a scatto: Regista, applicalo dal #17. Regista Approfondimento, prossima domenica utile il 3/1 con il #16. Pubblicatore Reel, nessuna colpa sul primo commento del #12: è il blocco di Windsor. Pubblicatore TikTok/YouTube, bene lo Short del #12; il 27/12 tocca all'Approfondimento. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-25/12 → non letti (Windsor bloccato). Con 30 servono 10 in 3 giorni (26-28/12), circa 3,3 al giorno.
+
 ## 24/12/2026 sera (giovedì, vigilia) – Nono giorno al buio, giornata pulita: #11 spese annuali uscito su IG (con primo commento) e YouTube, #15 regali pronto, #14 da lezione promosso; calendario 25-31/12 chiuso (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
