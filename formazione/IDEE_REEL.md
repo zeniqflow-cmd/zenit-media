@@ -116,7 +116,8 @@ Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/re
 Trascrizione: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/cd41d9314c890bf85caa354aadf11a04_8WhNaFsFC8I.pdf
 
 ## Quanto ti costa davvero ogni ingresso in palestra
-stato: libera
+stato: usata
+usata: 2026-12-28 2026-12-25_palestra_voce_sara.mp4 (Metodo Zen #16)
 gancio: Paghi la palestra e non ci vai?
 passi: 1) elenca gli abbonamenti che paghi ogni mese (palestra, app, piattaforme); 2) dividi il costo per le volte che li hai usati nell'ultimo mese; 3) quello con il costo per uso più alto lo sospendi o lo disdici oggi, non "dal mese prossimo".
 perché funziona (dalla lezione): in uno studio negli Stati Uniti (DellaVigna e Malmendier) chi sceglieva l'abbonamento mensile ci andava così poco che avrebbe speso meno pagando a ingresso, e prima di disdire passavano in media più di 2 mesi senza andarci: sopravvalutiamo il nostro impegno futuro.

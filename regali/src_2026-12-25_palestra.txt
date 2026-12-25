@@ -1,0 +1,48 @@
+Quanto ti costa ogni ingresso: la tabella degli abbonamenti
+Il Metodo Zen #16 "Conta, Dividi, Disdici" con la tabella da compilare. Ti bastano 10 minuti. @zeni_thdigital, dicembre 2026.
+
+## La regola in una riga
+- Dividi il prezzo per le volte che ci vai: è il prezzo vero di ogni ingresso.
+
+## Passo 1: Conta (tutti gli abbonamenti)
+- Guarda i movimenti del conto e della carta dell'ultimo mese, poi le ricevute degli abbonamenti che paghi una volta l'anno.
+- [ ] Palestra e corsi
+- [ ] Film, serie, musica e giochi
+- [ ] App e spazio sul telefono
+- [ ] Prove gratis: segna il giorno in cui iniziano a costare
+
+## Passo 2: Dividi (il costo per ogni uso)
+- Costo al mese diviso le volte che l'hai usato nell'ultimo mese. Se paghi una volta l'anno, prima dividi per 12.
+- Esempio: 40 € al mese e due ingressi fanno 20 € a ingresso. Con otto ingressi sono 5 €.
+
+| Abbonamento | € al mese | Volte | € a volta |
+| Palestra (esempio) | 40 € | 2 | 20 € |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+- Se le volte sono zero non serve dividere: è il primo da guardare nel Passo 3.
+
+## Passo 3: Disdici (oggi, non il mese prossimo)
+- [ ] L'abbonamento che non uso, o che costa di più per ogni volta: ______
+- [ ] Ho letto nel contratto la durata minima, il preavviso e gli eventuali costi per chiudere
+- [ ] Ho confrontato con l'ingresso singolo o con il carnet: ______ € a volta
+- [ ] Ho mandato la disdetta, o ho chiesto la sospensione, il giorno: ______
+- [ ] Ho salvato la conferma
+- Se non puoi disdire subito, metti oggi un promemoria per la prima data utile.
+
+## Perché può funzionare
+- In uno studio su tre palestre negli Stati Uniti, chi sceglieva il mensile più caro andava in media 4,3 volte al mese e spendeva oltre 17 dollari a ingresso, mentre con il carnet ne avrebbe spesi 10.
+- Per gli autori la spiegazione principale è che sopravvalutiamo il nostro impegno futuro: quante volte andremo e quanto in fretta disdiremo.
+- Attenzione: è uno studio americano del 2006 e parla di medie. Se in palestra ci vai spesso, l'abbonamento può convenirti.
+- Studio: DellaVigna e Malmendier, "Paying Not to Go to the Gym", American Economic Review (letto il 25/12/2026).
+- Pagina: https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694
+
+## Vuoi approfondire? La lezione originale
+- Lecture 5, Time Preferences (Applications) I, Frank Schilbach, corso 14.13 Psychology and Economics, MIT OpenCourseWare (2020).
+- Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec5-time-pref-app-i
+- Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3d2d8d286019041dc1c5d46c61b5c8a6_bBOBSC16NLU.pdf
+
+Metodo didattico per organizzare le spese: non indica palestre, prodotti né società. Esempio didattico. Non è consulenza finanziaria.

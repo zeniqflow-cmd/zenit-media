@@ -1,0 +1,139 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  3.85,
+  8.88,
+  12.58,
+  16.58,
+  20.755,
+  22.695,
+  24.905,
+  29.065
+ ],
+ "subs": [
+  [
+   0.0,
+   1.61,
+   "Paghi la palestra e non ci vai?"
+  ],
+  [
+   1.61,
+   3.85,
+   "Dividi il prezzo per le volte che ci vai."
+  ],
+  [
+   3.85,
+   6.82,
+   "Uno: conta gli abbonamenti, prove gratis comprese."
+  ],
+  [
+   6.82,
+   8.88,
+   "Il passo tre lo rimandi sempre."
+  ],
+  [
+   8.88,
+   12.58,
+   "Due: dividi il costo per gli ingressi del mese."
+  ],
+  [
+   12.58,
+   16.58,
+   "Ma tu ci vai, o la paghi e basta?"
+  ],
+  [
+   16.58,
+   19.05,
+   "Tre: quello che non usi, disdicilo oggi."
+  ],
+  [
+   19.05,
+   20.755,
+   "Non il mese prossimo."
+  ],
+  [
+   20.755,
+   22.695,
+   "Sara paga solo quello che usa."
+  ],
+  [
+   22.695,
+   24.905,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   24.905,
+   29.065,
+   "Commenta ZEN con quanto paghi e quante volte ci vai: ti dico il costo a ingresso."
+  ]
+ ],
+ "b1": [
+  1.61,
+  2.97,
+  1.85,
+  2.0,
+  2.47,
+  0.97,
+  1.105,
+  2.08
+ ],
+ "b2": [
+  2.888,
+  3.772,
+  2.775,
+  3.0,
+  3.131,
+  1.455,
+  1.658,
+  3.12
+ ],
+ "frasi": [
+  [
+   "Paghi la palestra e non ci vai?",
+   1.53
+  ],
+  [
+   "Dividi il prezzo per le volte che ci vai.",
+   1.96
+  ],
+  [
+   "Uno: conta gli abbonamenti, prove gratis comprese.",
+   2.89
+  ],
+  [
+   "Il passo tre lo rimandi sempre.",
+   1.78
+  ],
+  [
+   "Due: dividi il costo per gli ingressi del mese.",
+   2.39
+  ],
+  [
+   "Ma tu ci vai, o la paghi e basta?",
+   1.78
+  ],
+  [
+   "Tre: quello che non usi, disdicilo oggi.",
+   2.39
+  ],
+  [
+   "Non il mese prossimo.",
+   1.08
+  ],
+  [
+   "Sara paga solo quello che usa.",
+   1.66
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.93
+  ],
+  [
+   "Commenta ZEN con quanto paghi e quante volte ci vai: ti dico il costo a ingresso.",
+   3.88
+  ]
+ ]
+}

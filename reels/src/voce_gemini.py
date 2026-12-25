@@ -128,6 +128,7 @@ if __name__ == "__main__":
     model = sys.argv[4] if len(sys.argv) > 4 else os.environ.get("MODELLO_TTS", "gemini-3.8-flash-tts")
     cache = os.path.join(out, "frasi"); os.makedirs(cache, exist_ok=True)
     r = load(script); spoken = getattr(r, "SPOKEN", {})
+    MIN_SCENE = {**MIN_SCENE, **getattr(r, "MIN_SCENE", {})}   # lo script puo' allungare una scena (es. pausa dopo una domanda)
     nsc = len(r.SC) - 1
     by_scene = [[s for a, b, s in r.SUBS if r.SC[i] <= a < r.SC[i + 1]] for i in range(nsc)]
     t = 0.0; scenes = [0.0]; subs = []; b1 = []; b2 = []; clips = []; log = []
