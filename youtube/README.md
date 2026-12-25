@@ -37,3 +37,4 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 |---|---|---|
 | 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | pubblicato 20/12 09:13, id 2rltNQvtXcs (https://www.youtube.com/watch?v=2rltNQvtXcs) |
 | 2026-12-23 | 2026-12-23_approfondimento_zen13.mp4 | pubblicato 23/12 12:13, id uAtkvRlB5U4 (https://www.youtube.com/watch?v=uAtkvRlB5U4); uscita extra chiesta da Jonny, la domenica resta invariata |
+| 2026-12-25 | 2026-12-25_approfondimento_zen11.mp4 | in_attesa, esce domenica 27/12 alle 9:12 (Metodo Zen #11, spese annuali) |
