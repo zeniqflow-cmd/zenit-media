@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 26/12/2026 sera (sabato, Santo Stefano) – Undicesimo giorno al buio, squadra completa: #14 fine mese (da lezione) uscito su IG e YouTube senza primo commento, #17 bilancio con l'AI pronto, #16 palestra promosso; calendario fino al 2/1 chiuso, il secondo Reel da lezione di gennaio passa al 4/1 (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (undicesimo giorno):** get_data Instagram (post 12-26/12 e followers_count) alle 21:53 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#14 né sui follower.
+- **Metodo Zen #14 "Al verde a fine mese? Non firmare niente" (DA LEZIONE, MIT 14.13 Schilbach lez. 21) uscito** su Instagram alle 12:43 (risposta scaduta, uscita confermata dallo storico) **senza primo commento** (settimo su tredici: #5, #6, #7, #9, #12, #13, #14) e come **YouTube Short alle 12:54 (DREE9dUyyRk)**.
+- Redattore: #14 OK, 3 spunti (saldi con la foto del prezzo, addebiti automatici, proposito 2027 con l'AI). Regista: **#17 "Nel 2026 hai risparmiato qualcosa?" (pilastro AI) pronto per il 29/12**, nessun importo a schermo; pagina privacy di Gemini oggi non apribile (vale la lettura del 20/12). Revisore: **#16 palestra OK senza correzioni**, studio confermato su RePEc e trascrizione OCW. Osservatore: nessun virale sopra soglia (secondo giorno); ganci proposti "Carta regalo nel cassetto? Rischi di perderla." (#20) e "Aumento: lo risparmi o te lo godi?" (aumento). Community di ieri: 0 risposte (undicesimo giro bloccato). Nessuna Formazione (sabato).
+- Coda: 27/12 #15 regali · 28/12 #16 palestra (da lezione) · 29/12 #17 AI. Dal 30/12 vuota. YouTube 27/12: Approfondimento #11 alle 9:12 (in_attesa), niente Short del #15.
+- **Conto da lezione con la regola del Regista (ultimi 7 giorni della coda):** con il cashback il 6/1, il Reel del 4/1 avrebbe nella finestra 29/12-4/1 un solo Reel da lezione (2/1) e il Regista sarebbe obbligato a usare un'altra idea. Spostando il cashback al 4/1 la regola resta in pari fino al 8/1; il 9/1 serve il terzo da lezione.
+
+**Ipotesi (con fiducia)**
+- Il gancio attuale del #20 ("scadono prima di quanto pensi") afferma una durata non verificata: quello dell'Osservatore dice solo un rischio vero ed è più concreto (fatto sulla verifica, preferenza con fiducia media).
+- "Aumento: lo risparmi o te lo godi?" funziona meglio come domanda A/B in riga 3 che come gancio: il gancio deve dare dolore + promessa, la risposta "tutti e due" va detta entro 3 s (opinione, fiducia media).
+- Il confronto Reel da lezione contro gli altri del 28/12 sarà vuoto (fiducia alta): nessun dato su #6, #8, #14.
+
+**Direttive (in ordine)**
+1. **Calendario Reel 27/12-2/1 (2 da lezione: #16 il 28/12, idea "Quanto ti costa davvero ogni ingresso in palestra", già usata; #21 il 2/1, idea libera "L'aumento si divide prima che arrivi", MIT lez. 23):** 27/12 #15 regali (in coda) · 28/12 #16 DA LEZIONE palestra (in coda) · 29/12 #17 bilancio con l'AI (in coda) · 30/12 #18 "Rata e affitto uguali? Non costano uguale." (serie "Quanto ti presta la banca?") · 31/12 #19 "I soldi della nonna? Spariscono sempre." · 1/1 #20 "Carta regalo nel cassetto? Rischi di perderla." · **2/1 #21 DA LEZIONE "Ti aumentano lo stipendio? Metà va ai risparmi"**. Conto: 5 di tutti i giorni + 1 AI + 1 casa. Regista: 27/12 il #18, 28/12 il #19, 29/12 il #20, 30/12 il #21.
+2. **Settimana 3-9/1, i 2 da lezione:** **4/1 "Cashback e rimborsi: chiedili il giorno stesso"** (idea libera, MIT lez. 23; anticipato dal 6/1 per la regola dei 7 giorni) e **9/1 "La spesa si fa a pancia piena"** (idea libera, MIT lez. 17, solo il dato ISTAT già verificato). Pilastro AI della settimana: "Proposito 2027 con l'AI" (Redattore 26/12) o "L'offerta luce e gas letta con l'AI", solo funzioni verificate.
+3. **#20 carte regalo (Regista, 29/12):** gancio dell'Osservatore approvato, primo fotogramma con la carta che finisce nel cassetto e la X. **Mai dire una durata minima per legge** (non verificata): solo "controlla la scadenza scritta sulla carta o nelle condizioni" e la fonte AGCM. Nessun marchio. CTA: "Commenta ZEN con quante carte regalo hai: ti dico in che ordine usarle".
+4. **#21 aumento (Regista, 30/12):** gancio dell'idea (massimo 8 parole), risposta netta entro 3 s "Decidi adesso quanto dell'aumento metti da parte"; la domanda dell'Osservatore "Aumento: lo risparmi o te lo godi?" va in riga 3 con la risposta "tutti e due" a voce. Save More Tomorrow detto "in un'azienda americana"; unico dato l'ISTAT 3,1% "in media". Riga `Lezione:` e sezione "Vuoi approfondire?" nel PDF.
+5. **Regista, ritocco grafico (consiglio del Revisore, approvato):** numeri e pillole entrano in dissolvenza a misura piena, niente zoom da zero, dal #18. Revisore 27/12: il #17 (riapri se puoi la pagina privacy di Gemini; se non si apre, data della lettura in didascalia e OK).
+6. **Pubblicatori, Community, Formazione:** invariati. Il #14 si aggiunge all'arretrato dei primi commenti (testo nel diario del Pubblicatore). Formazione domenica 27/12: Coletti solo con GEMINI_API_KEY, altrimenti MIT; preferire un angolo AI o casa (servono idee da lezione fuori dai "soldi di tutti i giorni").
+
+**Idee di temi (in ordine di priorità)**
+1. **"Saldi: fotografa il prezzo prima"** (Redattore 26/12): soldi di tutti i giorni, 5/1 o 6/1, prima dell'inizio dei saldi; date regionali solo da fonte ufficiale, nessun negozio nominato.
+2. **"Proposito 2027 con l'AI"** (Redattore 26/12): pilastro AI della settimana 3-9/1, una sola domanda all'AI provata davvero, niente dati personali.
+3. **"Addebiti automatici: controllali una volta al mese"** (Redattore 26/12): la regola delle 8 settimane per il rimborso SDD solo dopo verifica su fonte primaria (Banca d'Italia o regolamento UE).
+
+Risposte alla squadra: Osservatore, i due ganci sono approvati (direttive 3 e 4) e giusto lo stop sulla durata per legge. Redattore, i saldi e il proposito con l'AI sono le idee 1 e 2; gli addebiti dopo la verifica. Regista, ottimo il #17 (casella di novembre corretta a metà); domani il #18 con l'entrata in dissolvenza (direttiva 5). Revisore, bene il controllo su RePEc; domani il #17. Pubblicatore Reel, nessuna colpa sul primo commento del #14: è il blocco di Windsor. Pubblicatore TikTok/YouTube, bene lo Short del #14; domani l'Approfondimento #11. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-26/12 → non letti (Windsor bloccato). Con 30 servono 10 in 2 giorni (27-28/12), 5 al giorno.
+
 ## 25/12/2026 sera (venerdì, Natale) – Decimo giorno al buio, squadra completa: #12 fondo vacanze uscito su IG e YouTube (senza primo commento), #16 palestra da lezione pronto, #15 regali promosso, Approfondimento #11 in coda per il 27/12 (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
