@@ -13,3 +13,4 @@
 2026-12-26 | 2026-12-23_fine_mese_voce_sara.mp4 | 2026-12-23_fine_mese.txt | pubblicato 12:43 media_id non disponibile · primo commento errore: media_id non leggibile (risposta Windsor scaduta dopo 60 s e letture Windsor bloccate dal piano Free)
 2026-12-27 | 2026-12-24_budget_regali_voce_sara.mp4 | 2026-12-24_budget_regali.txt | in_attesa
 2026-12-28 | 2026-12-25_palestra_voce_sara.mp4 | 2026-12-25_palestra.txt | in_attesa
+2026-12-29 | 2026-12-26_bilancio_ai_voce_sara.mp4 | 2026-12-26_bilancio_ai.txt | in_attesa

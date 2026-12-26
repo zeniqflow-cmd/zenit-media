@@ -10,6 +10,7 @@ import sys, os, json, time, base64, hashlib, urllib.request, urllib.error
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from voce_reel import load, MIN_SUB, SCENE_TAIL, MIN_SCENE
+SCENE_TAIL = float(os.environ.get("CODA_SCENA", SCENE_TAIL))   # coda muta a fine scena; piu' corta = Reel piu' svelto, voce uguale (Regista 26/12)
 PAUSE = 0.08           # le clip di Gemini hanno gia' il loro respiro: pausa piu' corta che con Kokoro
 
 SR = 24000

@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 29/12/2026 | Reel Metodo Zen #17: Segna, Chiedi, Controlla (il bilancio del 2026 con l'AI) | [Il tuo 2026 in 12 caselle: la tabella da compilare (PDF)](2026-12-26_bilancio_ai.pdf) |
 | 28/12/2026 | Reel Metodo Zen #16: Conta, Dividi, Disdici (palestra e abbonamenti, da una lezione del MIT) | [Quanto ti costa ogni ingresso: la tabella degli abbonamenti (PDF)](2026-12-25_palestra.pdf) |
 | 27/12/2026 | Reel Metodo Zen #15: Fissa, Scala, Fermati (il budget dei regali) | [La busta dei regali: la tabella da compilare (PDF)](2026-12-24_budget_regali.pdf) |
 | 26/12/2026 | Reel Metodo Zen #14: Segna, Rimanda, Decidi (arrivare a fine mese, da una lezione del MIT) | [La settimana rossa: la nota da decidere (PDF)](2026-12-23_fine_mese.pdf) |

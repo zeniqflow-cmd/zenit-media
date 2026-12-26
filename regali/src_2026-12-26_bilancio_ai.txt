@@ -1,0 +1,49 @@
+Il tuo 2026 in 12 caselle: la tabella da compilare
+Il Metodo Zen #17 "Segna, Chiedi, Controlla" con la domanda pronta per l'AI. Ti bastano 15 minuti. @zeni_thdigital, dicembre 2026.
+
+## La regola in una riga
+- Conta i mesi in cui il saldo è salito rispetto al mese prima.
+
+## Passo 1: Segna (il saldo di fine mese)
+- Apri l'app o gli estratti conto e copia il saldo dell'ultimo giorno di ogni mese. Parti da dicembre 2025: serve per capire se gennaio è salito.
+- Se hai spostato soldi su un conto risparmio, somma anche quelli: li hai messi da parte.
+
+| Mese | Saldo € | Salito? |
+| Dicembre 2025 |  | (partenza) |
+| Gennaio 2026 |  |  |
+| Febbraio |  |  |
+| Marzo |  |  |
+| Aprile |  |  |
+| Maggio |  |  |
+| Giugno |  |  |
+| Luglio |  |  |
+| Agosto |  |  |
+| Settembre |  |  |
+| Ottobre |  |  |
+| Novembre |  |  |
+| Dicembre 2026 |  |  |
+
+## Passo 2: Chiedi (all'AI, poi ricontrolla)
+- Copia solo mesi e numeri. Mai nome, IBAN, codice fiscale o nome della banca.
+- Domanda pronta: "Ti scrivo i miei saldi di fine mese, in euro. Dimmi in quali mesi il saldo è salito rispetto al mese prima, in quali è sceso e qual è il mese in cui è sceso di più. Fammi una tabella con la differenza mese per mese."
+- L'abbiamo provata il 26/12/2026 con saldi inventati e i conti erano giusti. Ma l'AI può sbagliare: ricontrolla.
+- [ ] Ho ricalcolato almeno tre mesi a mano (saldo del mese meno saldo del mese prima)
+- [ ] Mesi in cui il saldo è salito: ______ su 12
+- [ ] Messo da parte in un anno (dicembre 2026 meno dicembre 2025): ______ €
+- [ ] Diviso 12, al mese: ______ €
+- Se preferisci non usare l'AI, bastano la tabella e una calcolatrice.
+
+## Passo 3: Controlla (il mese andato peggio)
+- [ ] Il mese in cui il saldo è sceso di più: ______
+- [ ] La spesa che ha pesato di più: ______
+- [ ] È una spesa che torna ogni anno (vacanze, auto, regali)? Dividila per 12 e mettila da parte ogni mese: è il Metodo Zen #11.
+- [ ] È stato un imprevisto? Segnalo e non colpevolizzarti: un mese in rosso può capitare.
+- La mia mossa per il 2027, una sola: ______
+
+## Fonti
+- Banca d'Italia, L'economia per tutti, "Pianificazione" (letta il 26/12/2026): il primo passo è appuntare entrate e uscite passate, meglio se dell'ultimo anno.
+- Pagina: https://economiapertutti.bancaditalia.it/aree-tematiche/risparmio-e-investimenti/la-pianificazione/index.html
+- Google, Centro per la privacy delle app Gemini (letto il 20/12/2026): non inserire informazioni riservate; le risposte possono essere inesatte. Vale come prudenza per qualsiasi assistente.
+- Pagina: https://support.google.com/gemini/answer/13594961?hl=it
+
+Metodo didattico per guardare i propri conti: non indica banche, prodotti né assistenti AI da scegliere e non promette risparmi. Esempio didattico. Non è consulenza finanziaria.
