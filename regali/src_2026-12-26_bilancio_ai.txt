@@ -37,7 +37,7 @@ Il Metodo Zen #17 "Segna, Chiedi, Controlla" con la domanda pronta per l'AI. Ti 
 - [ ] Il mese in cui il saldo è sceso di più: ______
 - [ ] La spesa che ha pesato di più: ______
 - [ ] È una spesa che torna ogni anno (vacanze, auto, regali)? Dividila per 12 e mettila da parte ogni mese: è il Metodo Zen #11.
-- [ ] È stato un imprevisto? Segnalo e non colpevolizzarti: un mese in rosso può capitare.
+- [ ] È stato un imprevisto? Segnalalo e non colpevolizzarti: un mese in rosso può capitare.
 - La mia mossa per il 2027, una sola: ______
 
 ## Fonti
