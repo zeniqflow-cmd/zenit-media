@@ -1,0 +1,59 @@
+Rata o affitto? Il conto di un anno
+Metodo Zen #18 "Aggiungi, Separa, Confronta". Ti bastano 15 minuti. @zeni_thdigital, dicembre 2026.
+
+## La regola in una riga
+- Non confrontare la rata con l'affitto: confronta quanto ti costa ogni casa in un anno.
+
+## Passo 1: Aggiungi (le spese che tornano ogni anno)
+| Spesa in un anno | Con la rata | In affitto |
+| Rata o affitto (× 12) | ______ € | ______ € |
+| Ascensore, pulizie, servizi | ______ € | ______ € |
+| Assicurazione della casa | ______ € | di solito no |
+| Lavori e riparazioni | ______ € | solo piccoli |
+| Totale di un anno | ______ € | ______ € |
+
+- In affitto: pulizie, ascensore, acqua e riscaldamento comuni sono a carico tuo, salvo accordi diversi nel contratto.
+- In affitto: le riparazioni necessarie le fa il proprietario; a te resta la piccola manutenzione.
+- Con la rata: chiedi all'amministratore le spese di condominio dell'ultimo anno e i lavori già decisi.
+
+## Passo 2: Separa (quello che paghi all'inizio)
+- [ ] Notaio, per l'acquisto e per il mutuo: ______ €
+- [ ] Imposte sull'acquisto e sul mutuo: ______ €
+- [ ] Istruttoria e perizia della banca: ______ €
+- [ ] Anticipo: di solito la banca non supera l'80% del valore della casa stabilito dalla perizia: ______ €
+- Anche in affitto c'è una spesa all'inizio: chiedi a quanto ammonta il deposito e quando ti viene restituito.
+
+## Passo 3: Confronta (un esempio con cifre inventate)
+| Un anno, stessa cifra al mese | Con la rata | In affitto |
+| 600 € al mese × 12 | 7.200 € | 7.200 € |
+| Servizi del condominio | 600 € | 600 € |
+| Assicurazione | 300 € | 0 € |
+| Lavori, messi da parte | 900 € | 0 € |
+| Totale di un anno | 9.000 € | 7.800 € |
+
+- Nell'esempio la casa con la rata costa 1.200 € in più all'anno. Le cifre servono solo a mostrare il conto: usa le tue.
+- Il totale non dice chi vince. Una parte della rata restituisce il prestito e la casa resta tua; l'affitto ti lascia più libero di cambiare casa.
+
+## Trova la tua riga: la rata prudente
+| Stipendio netto al mese | Un terzo al mese | In un anno |
+| 1.200 € | 400 € | 4.800 € |
+| 1.400 € | 460 € | 5.520 € |
+| 1.600 € | 530 € | 6.360 € |
+| 1.800 € | 600 € | 7.200 € |
+| 2.000 € | 660 € | 7.920 € |
+| 2.500 € | 830 € | 9.960 € |
+| 3.000 € | 1.000 € | 12.000 € |
+
+- La Banca d'Italia considera ragionevole una rata che non supera un terzo del reddito disponibile. Se paghi già altre rate, toglile da questa cifra.
+- Per l'affitto puoi usare lo stesso tetto come esempio: è una scelta di prudenza nostra, non una regola della Banca d'Italia.
+- Cifre arrotondate per difetto alla decina di euro. La cifra vera del mutuo la decide la banca.
+
+## Fonti
+- Banca d'Italia, guida "Comprare una casa: il mutuo ipotecario in parole semplici" (agosto 2026)
+Link: https://www.bancaditalia.it/pubblicazioni/guide-bi/guida-mutuo/index.html
+- Legge 392/1978, articolo 9: le spese a carico di chi è in affitto (Normattiva)
+Link: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392~art9
+- Codice civile, articolo 1576: le riparazioni in affitto (Normattiva)
+Link: https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art1576
+
+Metodo didattico: non dice se conviene comprare o affittare e non indica banche o mutui. Esempio didattico. Non è consulenza finanziaria.

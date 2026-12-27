@@ -1,0 +1,130 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.77,
+  10.14,
+  13.08,
+  16.97,
+  19.98,
+  22.54,
+  24.74,
+  28.75
+ ],
+ "subs": [
+  [
+   0.0,
+   2.81,
+   "Rata e affitto uguali? Non costano uguale."
+  ],
+  [
+   2.81,
+   4.77,
+   "Con la rata ci sono altre spese."
+  ],
+  [
+   4.77,
+   7.57,
+   "Uno: aggiungi l'assicurazione e i lavori di casa."
+  ],
+  [
+   7.57,
+   10.14,
+   "Il passo tre cambia il confronto."
+  ],
+  [
+   10.14,
+   13.08,
+   "Due: separa notaio e imposte, che paghi all'inizio."
+  ],
+  [
+   13.08,
+   16.97,
+   "Ma attenzione: ascensore e pulizie li paghi anche in affitto."
+  ],
+  [
+   16.97,
+   19.98,
+   "Tre: confronta il costo di un anno, non la rata."
+  ],
+  [
+   19.98,
+   22.54,
+   "Ora sai quanto costa davvero ogni casa."
+  ],
+  [
+   22.54,
+   24.74,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   24.74,
+   28.75,
+   "Commenta ZEN con il tuo stipendio netto: ti dico la tua rata prudente."
+  ]
+ ],
+ "b1": [
+  2.81,
+  2.8,
+  1.47,
+  1.945,
+  1.505,
+  1.28,
+  1.1,
+  2.005
+ ],
+ "b2": [
+  3.578,
+  4.027,
+  2.205,
+  2.918,
+  2.258,
+  1.92,
+  1.65,
+  3.008
+ ],
+ "frasi": [
+  [
+   "Rata e affitto uguali? Non costano uguale.",
+   2.73
+  ],
+  [
+   "Con la rata ci sono altre spese.",
+   1.68
+  ],
+  [
+   "Uno: aggiungi l'assicurazione e i lavori di casa.",
+   2.72
+  ],
+  [
+   "Il passo tre cambia il confronto.",
+   2.29
+  ],
+  [
+   "Due: separa notaio e imposte, che paghi all'inizio.",
+   2.66
+  ],
+  [
+   "Ma attenzione: ascensore e pulizie li paghi anche in affitto.",
+   3.61
+  ],
+  [
+   "Tre: confronta il costo di un anno, non la rata.",
+   2.73
+  ],
+  [
+   "Ora sai quanto costa davvero ogni casa.",
+   2.28
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.92
+  ],
+  [
+   "Commenta ZEN con il tuo stipendio netto: ti dico la tua rata prudente.",
+   3.73
+  ]
+ ]
+}

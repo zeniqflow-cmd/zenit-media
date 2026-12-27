@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 30/12/2026 | Reel Metodo Zen #18: Aggiungi, Separa, Confronta (rata o affitto) | [Rata o affitto? Il conto di un anno (PDF)](2026-12-27_rata_o_affitto.pdf) |
 | 29/12/2026 | Reel Metodo Zen #17: Segna, Chiedi, Controlla (il bilancio del 2026 con l'AI) | [Il tuo 2026 in 12 caselle: la tabella da compilare (PDF)](2026-12-26_bilancio_ai.pdf) |
 | 28/12/2026 | Reel Metodo Zen #16: Conta, Dividi, Disdici (palestra e abbonamenti, da una lezione del MIT) | [Quanto ti costa ogni ingresso: la tabella degli abbonamenti (PDF)](2026-12-25_palestra.pdf) |
 | 27/12/2026 | Reel Metodo Zen #15: Fissa, Scala, Fermati (il budget dei regali) | [La busta dei regali: la tabella da compilare (PDF)](2026-12-24_budget_regali.pdf) |
