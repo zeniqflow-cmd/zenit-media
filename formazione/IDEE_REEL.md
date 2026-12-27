@@ -22,6 +22,26 @@ Trascrizione: <link>
 
 ---
 
+## Il tuo prezzo, prima del cartellino
+stato: libera
+gancio: Il primo prezzo che vedi decide per te
+passi: (risposta netta: decidi il tuo prezzo massimo prima di guardare quello degli altri) 1) prima di aprire annunci, siti o negozi (telefono, usato, divano, regalo) scrivi sul telefono quanto vale per te al massimo; 2) quando guardi i prezzi, il primo prezzo alto o il prezzo "di listino" non è il tuo metro: lo è il numero che hai scritto; 3) se tutto supera il tuo numero, aspetta o cerca altro; se vuoi alzarlo, fallo il giorno dopo, non davanti al venditore.
+perché funziona (dalla lezione): in uno studio negli Stati Uniti su studenti del MIT (Ariely, Loewenstein e Prelec, 2003) bastava pensare alle ultime due cifre di un numero personale casuale per cambiare quanto si era disposti a pagare: per gli stessi cioccolatini, circa 10 dollari chi aveva cifre basse e circa 21 chi le aveva alte. Per le cose che non compri spesso il valore si costruisce sul momento, attorno al primo numero che vedi. Dirlo come "uno studio negli Stati Uniti", con piccole cifre.
+dato utilizzabile: nessuno.
+lezione: Lecture 20 – Malleability and Inaccessibility of Preferences, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec20-malleability-pref
+Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3bcbb538917567123357fa0e4a11daf0_Z0vdSf8m13k.pdf
+
+## Allo scaffale vince il prezzo al chilo
+stato: libera
+gancio: Prendi sempre il primo prodotto che vedi?
+passi: (risposta netta: allo scaffale scegli con il prezzo al chilo, non con gli occhi) 1) davanti allo scaffale non prendere il primo prodotto che ti capita davanti: guarda anche sopra, sotto e in fondo alla fila; 2) confronta il prezzo al chilo o al litro scritto in piccolo sull'etichetta, non il prezzo della confezione; 3) scegli quello con il prezzo al chilo più basso tra quelli che ti vanno bene e chiediti perché ti attirava l'altro: se la risposta è "era lì", hai appena risparmiato.
+perché funziona (dalla lezione): in un esperimento negli Stati Uniti (Nisbett e Wilson, 1977) con capi identici messi in fila, le persone sceglievano di più quelli a destra, ma nessuno lo ammetteva: tutti si davano motivi come il colore o la morbidezza. La posizione sposta la scelta senza che ce ne accorgiamo; un numero oggettivo come il prezzo al chilo la rimette in mano a te. Lo studio non dice dove i supermercati mettono i prodotti: non affermarlo.
+dato utilizzabile: nell'Unione europea, per i prodotti offerti ai consumatori va indicato di regola anche il prezzo per unità di misura, cioè al chilo o al litro (Commissione europea, direttiva 98/6/CE sull'indicazione dei prezzi, https://commission.europa.eu/law/law-topic/consumer-protection-law/unfair-commercial-practices-law/price-indication-directive_en).
+lezione: Lecture 20 – Malleability and Inaccessibility of Preferences, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
+Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec20-malleability-pref
+Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3bcbb538917567123357fa0e4a11daf0_Z0vdSf8m13k.pdf
+
 ## L'aumento si divide prima che arrivi
 stato: libera
 gancio: Ti aumentano lo stipendio? Metà va ai risparmi
