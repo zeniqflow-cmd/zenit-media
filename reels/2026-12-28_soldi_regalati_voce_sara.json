@@ -1,0 +1,139 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.25,
+  9.07,
+  14.23,
+  17.48,
+  20.17,
+  22.55,
+  24.75,
+  28.07
+ ],
+ "subs": [
+  [
+   0.0,
+   2.39,
+   "I soldi della nonna? Spariscono sempre."
+  ],
+  [
+   2.39,
+   4.25,
+   "Dividili in tre prima di spenderli."
+  ],
+  [
+   4.25,
+   7.05,
+   "Uno: versa i contanti sul conto, non nel portafoglio."
+  ],
+  [
+   7.05,
+   9.07,
+   "Il passo tre mette i soldi al sicuro."
+  ],
+  [
+   9.07,
+   11.03,
+   "Due: dividi la cifra in tre parti."
+  ],
+  [
+   11.03,
+   14.23,
+   "Una da spendere, una per un obiettivo, una per gli imprevisti."
+  ],
+  [
+   14.23,
+   17.48,
+   "Ma attenzione: la prima va spesa, senza sensi di colpa."
+  ],
+  [
+   17.48,
+   20.17,
+   "Tre: sposta subito le altre due su un conto a parte."
+  ],
+  [
+   20.17,
+   22.55,
+   "A febbraio Sara ha ancora i suoi soldi."
+  ],
+  [
+   22.55,
+   24.75,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   24.75,
+   28.07,
+   "Commenta ZEN con quanto hai ricevuto: ti divido la cifra in tre."
+  ]
+ ],
+ "b1": [
+  2.39,
+  2.8,
+  1.96,
+  1.625,
+  1.345,
+  1.19,
+  1.1,
+  1.66
+ ],
+ "b2": [
+  3.188,
+  3.615,
+  3.87,
+  2.438,
+  2.018,
+  1.785,
+  1.65,
+  2.49
+ ],
+ "frasi": [
+  [
+   "I soldi della nonna? Spariscono sempre.",
+   2.31
+  ],
+  [
+   "Dividili in tre prima di spenderli.",
+   1.74
+  ],
+  [
+   "Uno: versa i contanti sul conto, non nel portafoglio.",
+   2.72
+  ],
+  [
+   "Il passo tre mette i soldi al sicuro.",
+   1.9
+  ],
+  [
+   "Due: dividi la cifra in tre parti.",
+   1.88
+  ],
+  [
+   "Una da spendere, una per un obiettivo, una per gli imprevisti.",
+   3.08
+  ],
+  [
+   "Ma attenzione: la prima va spesa, senza sensi di colpa.",
+   3.13
+  ],
+  [
+   "Tre: sposta subito le altre due su un conto a parte.",
+   2.57
+  ],
+  [
+   "A febbraio Sara ha ancora i suoi soldi.",
+   2.26
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.52
+  ],
+  [
+   "Commenta ZEN con quanto hai ricevuto: ti divido la cifra in tre.",
+   3.2
+  ]
+ ]
+}
