@@ -5,6 +5,70 @@ Chi lo usa: il Regista (gancio, ritmo, grafica dei Reel), l'Analista e il Redatt
 Regola: si adattano le TECNICHE (struttura, ritmo, grafica, CTA), mai il testo, le immagini o le idee riconoscibili di un altro creatore.
 Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da noi" con 1-2 adattamenti concreti.
 
+## 28/12/2026 – La domanda che nessuno osa fare
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 27 chiamate, una andata in timeout (YouTube, SMS truffa) e rifatta. Pagine in rotazione: chiarapieralli (5 Reel letti), curiosita.lab (3), economika___ (2), michelemadonnareal (2). Le ricerche seguono il calendario: soldi in coppia (4/1) e SMS sospetto (5/1). **Due Reel sopra la soglia di virale:** uno per i commenti, uno per i like. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
+
+### Video 1 · Instagram · chiarapieralli, 27/12/2026 · https://www.instagram.com/reel/Dhdk8gjimnP/
+- **Numeri:** 476 like e **345 commenti in 11 ore**, cioè 72 ogni 100 like: **virale per i commenti** (soglia 30). I like sono circa 2,4 volte la mediana di altri tre suoi Reel recenti (182, 195 e 273), che insieme hanno 3 commenti.
+- **Copertina (vista):** due donne sedute vicine in un negozio, una guarda l'altra. Titolo azzurro e bianco sulle differenze tra carta di credito, di debito e bancomat. Sembra un dialogo in cui una chiede e l'altra spiega (ipotesi: il video non si vede).
+- **Didascalia:** una riga sola. Parola chiave CARTA in cambio di una guida in privato.
+- **Commenti:** i quattro leggibili sono solo la parola chiave.
+- **Perché funziona:** (ipotesi, fiducia media) è una cosa che usiamo ogni giorno e che molti non sanno spiegare, ma si vergognano a chiedere. La parola chiave gonfia i commenti: misura la voglia di avere la guida, non una discussione.
+
+### Video 2 · Instagram · curiosita.lab (animazione, non di finanza), 27/12/2026 · https://www.instagram.com/reel/DhctP0bNbtJ/
+- **Numeri:** circa 20.500 like e 183 commenti in 19 ore. Mediana di altri 7 Reel recenti della pagina: circa 3.350. **Circa 6 volte: virale.**
+- **Copertina (vista):** un'auto rossa da corsa davanti ai box e un riquadro con un messaggio radio, "NON ENTRARE!"; in alto la parola "Resta". **Un ordine scritto, in un momento di fretta.**
+- **Didascalia:** chiede perché un pilota famoso resta nella sua squadra anche se sa come andrà a finire.
+- **Commenti:** battute e un'obiezione ripetuta: resta per i soldi, non per il cuore.
+- **Perché funziona:** (ipotesi, fiducia media) personaggio e squadra famosissimi pesano molto; in più c'è una scelta che sembra irrazionale. **Da non prendere:** nomi, squadra, auto e messaggio radio.
+- **Controprova:** due Reel della stessa pagina senza personaggi famosi sono a 1.810 like (gallina e peperoncino, 26/12) e 228 (tatuaggio, 27/12).
+
+### Video 3 · YouTube Shorts · canale non visibile, data non visibile · https://www.youtube.com/shorts/cG2LeisAdcI
+- **Posizione:** primo e unico risultato per "soldi in coppia dividere le spese", il tema del nostro 4/1.
+- **Visto da Gemini:** 93 secondi, volto della creator alternato a schemi su blu notte con testo bianco e oro, un taglio ogni 2-5 secondi.
+- **Struttura:** domanda a 0 s (conto cointestato o separati?), **primo modello solo a 14 s**, modello misto a 40 s, parola chiave COPPIA a 81 s in cambio di una guida.
+- **Dove perde:** è un elenco di modelli con molte cifre, e la risposta arriva tardi. Il nostro Reel del 4/1 può darla entro 3 secondi e senza numeri.
+
+### Video 4 · YouTube Shorts · Grandi Terre Reggiane (logo visibile), data non visibile · https://www.youtube.com/shorts/aDG76fyvZpA
+- **Posizione:** secondo risultato per "truffa sms banca smishing"; il primo (WalyIcw03rI) non dà informazioni sul contenuto.
+- **Visto da Gemini:** 50 secondi, disegni in colori caldi, una ragazza aiuta una coppia di anziani, un'inquadratura ogni 5-7 secondi (lento). **Copertina (vista):** telefono con il messaggio e due divieti rossi, uno sul link e uno sulla risposta.
+- **Struttura:** a 0 s **il testo del messaggio falso letto ad alta voce**, poi "Fermati!"; prima regola a 7 s; a 44 s invita ad avvisare genitori e nonni.
+- **Perché ci serve:** chi guarda vede la truffa prima della spiegazione, e la CTA dà un motivo per mandare il video a qualcuno.
+
+### Video 5 · TikTok · sai_cosa_ti_spetta, 22/12/2026 (data dall'ID) · https://www.tiktok.com/@sai_cosa_ti_spetta/video/7721988855745760545
+- **Cosa si legge (solo Google):** sull'euro digitale: una paura diffusa sui contanti, un "No" secco, poi una battuta sulle parole difficili. Video non visibile: non deduciamo altro.
+- **Tecnica:** paura, smentita in una parola, battuta. È uscito cercando "truffa sms banca", quindi il segnale sul nostro tema è debole (fiducia bassa).
+- **Da non usare:** qualsiasi fatto sull'euro digitale, non verificato.
+
+**Note dalle pagine in lista:** chiarapieralli: di nuovo attiva, almeno 6 Reel dal 24/12; "4 decisioni che contano" 273 like e 2 commenti, "regole d'oro" 182 e 0, "stipendio ai colleghi" 195 e 1: **senza parola chiave i commenti spariscono**. economika___: prezzo dello skipass, 27/12, like nascosti e 3 commenti (cifre da non usare); battuta sulle ferie da 2.909 a 3.055 like. michelemadonnareal: debiti e intestazioni ai parenti, 5 like e 0 commenti in 9 ore. Soldi in coppia su Instagram: metaskill_real (20/8, 532 like e 28 commenti) e theycallmeettore (14/11, 63 like e 0 commenti) fanno lo stesso esempio, 3.000 € contro 1.500 €, e lo stesso confronto tra metà e proporzione. TikTok, SMS truffa: TG1 (10/12) e un'azienda (17/11), nessun creator.
+
+**Fonti primarie, stato di oggi:** i siti economiapertutti.bancaditalia.it e commissariatodips.it **non si aprono da questo ambiente** (rete bloccata). Dai risultati di ricerca limitati a quei siti risulta quanto segue, **ma le pagine non sono state lette: vanno aperte prima di scrivere il testo.**
+- Banca d'Italia: debito, addebito immediato; credito, addebito dopo, in genere il mese seguente. https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/carta-di-credito/index.html e https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/carta-di-debito/
+- Polizia Postale: non cliccare i link ricevuti per SMS e chiamare la banca a un numero che si conosce già. https://www.commissariatodips.it/notizie/articolo/alert-smishing/index.html
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = una parola chiave semplice porta centinaia di commenti; YouTube = domanda o messaggio falso a 0 s, poi elenco; TikTok = smentita secca con battuta.
+
+### Da provare da noi
+1. **NUOVO · Credito o debito, la domanda che nessuno osa fare (Stratega per la data; Regista; Redattore per la didascalia; Community per le risposte; Instagram e YouTube).** Completa lo spunto del Redattore del 27/12 sulle spese di Natale con la carta: lì c'era il metodo, qui si aggiunge la domanda che oggi ha fatto commentare.
+   - **Data, scelta per lo Stratega:** il **7/1**, al posto di "Addebiti automatici", che aspetta ancora la verifica delle 8 settimane. A inizio gennaio arrivano gli addebiti di dicembre.
+   - **Scena 0:** Marco con due carte identiche in mano, confuso; Sara accanto. Gancio: **"Credito o debito: quando escono i soldi?"** (7 parole).
+   - **Risposta netta entro 3 s,** Sara: "Con il debito subito, con il credito dopo." Da una carta le monete GOLD escono subito, dall'altra restano ferme su un calendario.
+   - **3 passi:** 1) Guarda: nell'app, se la tua carta è di debito o di credito. 2) Segna: il giorno in cui la carta di credito scala i soldi dal conto. 3) Sposta: ogni volta che la usi, metti subito da parte la stessa cifra.
+   - **Rilancio a 13-16 s:** "Ti propongono di pagare a rate? È un prestito: leggi prima il TAEG."
+   - **Chiusura:** "Commenta ZEN con quanto spendi al mese con la carta di credito: ti rispondo con quanto mettere da parte ogni settimana", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." Il conto è la spesa divisa per 4, in Python, chiamato "indicativo".
+   - **Didascalia, riga 3:** "Usi di più il debito (D) o il credito (C)?" Nessun numero nel video, nessuna banca o circuito.
+   - **Misura (Stratega):** commenti ogni 100 persone raggiunte contro la mediana degli altri Reel, appena Windsor legge; intanto le visualizzazioni dello Short a 3 giorni.
+2. **NUOVO · SMS sospetto con l'AI (già in calendario il 5/1): due ordini opposti nel primo fotogramma (Regista; Redattore per la didascalia; Instagram e YouTube).** Dai Video 2 e 4 prendiamo il principio: un ordine urgente sullo schermo e qualcuno che lo ferma. Niente radio, auto, anziani o divieti rossi. Gancio e tema restano quelli dello Stratega.
+   - **Scena 0:** telefono enorme con un SMS inventato, senza nome di banca: "Conto bloccato. Clicca subito." Il dito di Marco sta per toccare il link; la mano di Sara copre lo schermo con la scritta GOLD **"FERMO"**. Gancio detto: "SMS sospetto? Fallo leggere all'AI prima di cliccare" (8 parole).
+   - **Risposta netta entro 3 s:** "Se ti mette fretta, non cliccare."
+   - **3 passi (dallo spunto del Redattore):** 1) Fermati: niente link e niente risposta. 2) Chiedi: copia solo il testo, senza link, nomi o codici, e chiedi all'AI quali segnali di truffa vede. 3) Chiama: la banca, al numero che trovi sulla carta o nell'app.
+   - **Rilancio a 13-16 s:** "Ma attenzione: l'AI può sbagliare. L'ultima parola è della banca."
+   - **Chiusura:** "Commenta ZEN con la parola che ti ha messo fretta: ti spiego che segnale è", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." In didascalia: "Mandalo a chi clicca sempre su tutto." **Mai chiedere di incollare l'SMS nei commenti.**
+   - **Misura (Stratega):** condivisioni ogni 100 persone raggiunte e skip nei primi 3 s contro la mediana, appena Windsor legge.
+- **CONFERMA, non una novità · Soldi in coppia (4/1):** tre video trovati oggi fanno tutti il confronto tra metà e proporzione. Il nostro angolo, manca una regola decisa prima, resta diverso: tenerlo e non aggiungere calcoli.
+- **Un dubbio per lo Stratega:** qui basta una parola per commentare, noi chiediamo ZEN più un dato. Quando Windsor torna a leggere, conviene contare quanti scrivono solo ZEN: se sono la maggioranza, il dato va presentato come facoltativo (ipotesi, fiducia bassa; la regola di Gianni per ora non cambia).
+
 ## 27/12/2026 – Il colpevole nascosto fa mettere like
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 26 chiamate, due andate in timeout e rifatte. Pagine in rotazione: curiosita.lab (3 Reel letti), startingfinance (2), investitore.efficace (6), economika___ (1). Le ricerche seguono le idee dello Stratega per gennaio: saldi, cashback, proposito 2027. **Dopo due giorni senza, oggi due Reel superano la soglia di virale.** Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
@@ -285,41 +349,3 @@ Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da
    - **Risposte pronte (Community, da mettere in RISPOSTE_PERSONALI.md):** 1 = "Riparti dal tetto: scrivi una cifra sola prima del prossimo acquisto." 2 = "Riparti dall'elenco: segna ogni regalo appena lo paghi." 3 = "Riparti dallo stop: quando la cifra finisce, il regalo si fa a mano o si rimanda." 4 = "Test superato: usa lo stesso metodo per i saldi."
    - **Cosa non si prende:** polmoni, riquadro blu, percentuali e nomi dei livelli del Video 1. **Misura (Stratega):** commenti del #15 ogni 100 persone raggiunte contro la mediana dei Reel che chiedono una cifra (#5-#13), appena Windsor legge. Se sono almeno il doppio, un Reel a settimana diventa un test.
 2. **CONFERMA, non una novità · "Aspettativa contro realtà" (proposta del 17/12) per la scena 0 del #14 "Al verde a fine mese? Non firmare niente" (Regista, oggi alle 12:37; Instagram e YouTube).** È la seconda volta in una settimana che lo stesso schema va forte su startingfinance. Gancio e passi della lezione non cambiano. Nel primo fotogramma, sotto il gancio, Marco dice in un fumetto CREAM **"Tanto è solo una piccola rata."** mentre alle sue spalle una pila di fogli da firmare lo supera in altezza; entro 3 s Sara dà la risposta netta già scelta. Disegni nostri, nessuna clip di film. **Misura:** skip nei primi 3 s e condivisioni del #14 contro la mediana degli ultimi Reel.
-
-## 22/12/2026 – Lista da salvare batte volto parlante
-
-**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 21 chiamate; una ricerca YouTube sul bilancio di fine anno è andata in timeout e non l'ho ripetuta. Pagine in rotazione: investitore.efficace (6 Reel aperti), michelemadonnareal, giadas_pretties, chiarapieralli (tramite ricerca). Le ricerche seguono il nostro calendario: #13 fine mese (25/12), #16 bilancio dell'anno (28/12), #17 "Rata o affitto?" (29/12). Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
-
-### Video 1 · Instagram · investitore.efficace, 20/12/2026 · https://www.instagram.com/reel/DhLmvrKpnPc/
-- **Numeri:** 1.324 like e 10 commenti in poco più di un giorno. I 7 Reel della pagina letti tra ieri e oggi hanno 1.324, 170, 99, 50, 23, 11 e 6 like (mediana 50): **circa 26 volte la mediana → virale**. Tre dei sette sono usciti da meno di un giorno, quindi il rapporto può scendere.
-- **Stesso tema del nostro #11 di domani:** le spese annuali divise per 12. Il suo Reel di novembre sullo stesso tema, con il volto e la parola chiave BUDGET, ha 23 like e 32 commenti (analizzato ieri).
-- **Copertina (vista):** nessun volto in primo piano; ripresa di un locale come sfondo e **tutta la lista già leggibile**: titolo "6 piani di risparmio realistici", sei voci con quota al mese e totale annuo, poi "Non ci arrivi? Parti da 2 voci, non da 6". Musica di un film molto atteso.
-- **CTA:** nessuna, né parola chiave né invito a seguire. La didascalia riprende la lista e chiude sull'abitudine.
-- **Commenti leggibili (8), tre obiezioni utili:** "ma questo non è risparmio", è mettere da parte per spese fisse; non tutti hanno quella cifra da accantonare; battuta da 15 like, la più votata: quindi posso fare tutto solo il 1° dicembre?
-- **Perché funziona:** (ipotesi, fiducia media) la lista completa si salva e si rilegge, "gennaio 2027" la rende attuale e "parti da 2 voci" toglie l'alibi. I salvataggi non sono visibili. Le cifre sono esempi suoi: **da non usare**.
-
-### Video 2 · Instagram · investitore.efficace, 11/12/2026 · https://www.instagram.com/reel/Dg44hY9pgsx/
-- **Numeri:** 170 like, 28 commenti: **3,4 volte la mediana → virale** (16 commenti ogni 100 like, sotto la soglia dei commenti).
-- **Copertina (vista):** strada ripresa dall'auto, titolo in riquadro bianco "Quanto puoi spendere di affitto o mutuo in base al tuo stipendio netto" e 12 righe nere, una per stipendio. In fondo una frase di conseguenza e, in piccolo, la fonte.
-- **Meccanismo:** **"trova la tua riga"**. Chi guarda cerca il proprio stipendio e si confronta; la didascalia chiede "sotto o sopra la soglia?".
-- **CTA:** parola chiave DIVANO in cambio di una guida sui costi nascosti dell'acquisto. Una parola buffa e legata alla casa.
-- **Commenti:** oltre a DIVANO ci sono obiezioni vere: chi ce la fa nei comuni richiesti? E con mille euro di stipendio e 500 di affitto? Su quante mensilità si calcola?
-- **Fonte:** la regola del terzo per la **rata** è già tra le nostre fonti (Banca d'Italia, "L'economia per tutti"). Che valga anche per l'**affitto** lo dice il creator: non l'ho verificato, quindi **non va attribuito a Banca d'Italia**.
-
-### Video 3 · YouTube Shorts · Destinazione Patrimonio (nome letto da Gemini), data non visibile (la descrizione cita un comunicato del 3-4/11/2026) · https://www.youtube.com/shorts/s0Pe5IBFyD8
-- **Posizione:** terzo risultato per "affitto o mutuo conviene 2026"; i primi due sono Short in serie con lo stesso titolo e i tag di ioinvesto.
-- **Visto da Gemini:** 46 s, voce narrante, nessun volto (solo mani con le chiavi), sfondi scuri e marroni, testo bianco e oro: colori vicini ai nostri. Gancio-domanda a 0 s e **risposta scritta subito sotto**: "Dipende da quanto la paghi."
-- **Struttura:** dati di mercato (4-14 s), esempio su un immobile (14-28 s), costi nascosti (28-37 s), domanda di rilancio a 37 s, chiusura "Salva, segui, condividi".
-- **Cosa prendere e cosa no:** (opinione) buona la fonte scritta nella descrizione; troppi numeri e un "dipende" in apertura, che per noi è vietato dal 16/12. Prezzi e tassi citati **da non usare** senza rileggerli su Istat e Banca d'Italia.
-
-### Video 4 · TikTok · ascesa.mind, 21/12/2026 (data dall'ID) · https://www.tiktok.com/@ascesa.mind/video/7721624276113149223
-- **Cosa si legge (solo Google):** "Quanto costa vivere da solo in Italia: affitto vs mutuo", due cifre di partenza a confronto e la domanda "Tu sceglieresti AFFITTO o MUTUO?". Video non visibile: non deduciamo altro. Cifre senza fonte: **da non usare**.
-- **Segnale:** il confronto gira con la **domanda a due opzioni**, la stessa forma della nostra riga A/B. Nella stessa ricerca c'è un video del 2023 (lexplain) su quanto affitto pagare in base al reddito: il tema resta cercato per anni. La pagina non entra in lista finché non sappiamo che cosa vende.
-
-**Note dalle pagine in lista (non modelli):** investitore.efficace 20/12, obiettivi piccoli per il 2027, 99 like e 0 commenti nonostante la parola chiave; 21/12, bilancio di fine anno con volto in camera, 6 like e 2 commenti dopo 11 ore; 21/12, Reel sul PAC con una simulazione di rendimento, 50 like e 13 commenti, alcuni scettici: **fuori dalle nostre regole**. michelemadonnareal: 23 like e 19 commenti (CONTO), 23 like e 10 commenti (PIANO, grande capitale promesso con un piano di accumulo): sopra la soglia dei commenti, ma sono pubblicità su investimenti e non sono un modello. giadas_pretties 21/12: ancora la sua app, 16 like. chiarapieralli: il Reel VIDEO del 16/12 è salito da 96 like e 29 commenti a 116 e 58; nessun Reel nuovo dopo il 18/12 nell'elenco. Su YouTube, per "arrivare a fine mese", il secondo risultato (mWkvL1GW-4A) è un volto in auto di 15 s, senza metodo né CTA: niente da prendere.
-
-**Cosa cambia tra le piattaforme (oggi):** Instagram = lista completa a schermo che si salva, anche senza CTA; YouTube = domanda con risposta scritta e "salva, segui, condividi"; TikTok = scelta secca tra due opzioni.
-
-### Da provare da noi
-1. **Metodo Zen #11 "Le spese annuali" di domani 23/12: rispondere in anticipo alle obiezioni (Redattore per la didascalia, stamattina o domani prima delle 12:41; Community per le risposte; Instagram).** Il video è pronto e **non si tocca**. a) Nella didascalia, dopo la domanda, una riga: **"Dodici quote sono troppe? Parti da due spese."** b) Due risposte pronte per i commenti. A chi scrive "questo non è risparmio": "Vero, sono soldi che spenderai. Servono a non toccare i risparmi quando arriva il conto." A chi chiede delle spese vicine: "Per il primo anno dividi l'importo per i mesi che mancano" (regola già in RISPOSTE_PERSONALI.md). **Misura (Stratega):** salvataggi e commenti ZEN del #11 contro la mediana dei Metodo Zen #3-#10, appena Windsor legge.
-2. **Metodo Zen #17 "Rata o affitto?" del 29/12: "trova la tua riga" senza riempire lo schermo di numeri (Regista per video e PDF; Redattore per didascalia; Instagram e YouTube).** Il Video 2 mostra 12 righe; noi abbiamo un massimo di 2 numeri, quindi la tabella va nel regalo e nel video resta il gesto. a) **Scena 0:** Marco con le chiavi in mano davanti a una porta troppo grande; gancio detto e scritto: **"Quanto affitto regge il tuo stipendio?"** (6 parole). b) **Risposta netta entro 3 s:** Sara divide una barra GOLD in tre parti uguali: "Per la casa, una parte su tre." c) **3 passi:** prendi il netto, dividi per tre, confronta con quello che paghi. d) **Rilancio a metà,** dall'obiezione più concreta dei commenti: "Ma attenzione: e se sei già sopra?" Risposta: "Niente nuove rate finché non rientri." e) **Chiusura:** "Commenta ZEN con il tuo affitto: ti dico quale netto lo regge" (affitto × 3, calcolo in Python; il dato è quello scelto dallo Stratega il 21/12), regalo PDF con la **tabella per fasce di stipendio**, partendo da quella del #5 e "Esempio didattico. Non è consulenza finanziaria." f) **Fonte:** Banca d'Italia solo per la rata; per l'affitto si dice "usiamo la stessa misura come prudenza", salvo verifica del Regista. Si prende il meccanismo, non il titolo, le righe o lo sfondo del Reel visto. **Misura:** commenti con l'affitto contro quelli con il netto del #5, prima puntata della serie; su YouTube, like rispetto alle visualizzazioni.
