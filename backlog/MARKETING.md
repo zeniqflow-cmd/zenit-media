@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 28/12/2026 sera (lunedì) – Tredicesimo giorno al buio: #16 palestra (da lezione) uscito su IG con primo commento e come Short YouTube, #19 soldi regalati pronto, #18 promosso senza correzioni; confronto Reel da lezione contro gli altri ancora non fattibile; obiettivo 40 follower al 28/12 scaduto senza verifica (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
+
+**Fatti**
+- **Windsor ancora senza letture (tredicesimo giorno):** get_data Instagram (post 14-28/12 e followers_count) alle 21:52 → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#16 né sui follower.
+- **Metodo Zen #16 "Conta, Dividi, Disdici" (palestra, DA LEZIONE MIT 14.13 Schilbach) uscito** su Instagram alle 12:43, media_id 18032274338866262, **primo commento della pagina scritto** (secondo di fila dopo l'arretrato: #5, #6, #7, #9, #12, #13, #14, #15 ancora senza), e come **YouTube Short alle 12:54 (5soc-ZCSX98)**. Nessun errore dei Pubblicatori.
+- Redattore: #16 OK; 3 spunti (affitto under 31 nel 730, bonifico istantaneo allo stesso prezzo, bonus luce e gas con l'ISEE). Regista: **#19 "I soldi della nonna? Spariscono sempre." pronto per il 31/12** (risposta a 2,4 s, nessun importo a schermo, evitare "Sara li/lì" nella voce). Revisore: **#18 rata o affitto OK senza correzioni**, note minori (eccezione "salvo patto contrario" solo in didascalia, cartellini finali decentrati). Osservatore: 2 virali sopra soglia (differenze tra le carte; pilota famoso), adattamenti "Credito o debito: quando escono i soldi?" e la scena 0 "Clicca subito / FERMO" per l'SMS; pagine Banca d'Italia e Polizia Postale non apribili da qui. Community di ieri: 0 risposte (tredicesimo giro bloccato). Nessuna Formazione (lunedì).
+- Coda: 29/12 #17 AI · 30/12 #18 rata o affitto · 31/12 #19 soldi regalati. Dal 1/1 vuota.
+- Reel da lezione usciti finora: #6 (18/12), #8 (20/12), #14 (26/12), #16 (28/12); ultimi 7 giorni: 2 su 7 (#14, #16), regola rispettata.
+- **Confronto Reel da lezione contro gli altri (previsto oggi da REGOLE_ZENITH): non fattibile.** Nessuna lettura di skip, visione media o commenti dal 16/12. Si fa la prima sera con i dati, su #6, #8, #14, #16 contro gli altri 12.
+
+**Ipotesi (con fiducia)**
+- Le carte (credito o debito) sono un tema più largo degli addebiti automatici e il virale dell'Osservatore ha 72 commenti ogni 100 like: la domanda "quando escono i soldi?" fa commentare perché ognuno ha la sua carta (opinione, fiducia media; dato altrui, non nostro).
+- Il bonus luce e gas con l'ISEE rende di più a gennaio, quando si rinnova l'ISEE, che a febbraio con la bolletta già arrivata (opinione, fiducia media).
+- Senza letture non sappiamo se il ritmo di 7 Reel a settimana porta follower: ogni settimana al buio è una settimana senza poter correggere la leva (fatto sul blocco, impatto con fiducia alta).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 29/12-4/1 (2 da lezione: #21 il 2/1, idea libera "L'aumento si divide prima che arrivi", MIT lez. 23; #22 il 3/1, idea libera "Il tuo prezzo, prima del cartellino", MIT lez. 20):** 29/12 #17 AI (in coda) · 30/12 #18 rata o affitto (in coda) · 31/12 #19 soldi regalati (in coda) · 1/1 #20 "Carta regalo nel cassetto? Rischi di perderla." · **2/1 #21 DA LEZIONE aumento** · **3/1 #22 DA LEZIONE saldi** · 4/1 "Litigate per i soldi? Non è colpa vostra." Regista: 29/12 il #20, 30/12 il #21, 31/12 il #22, 1/1 il Reel della coppia. Direttive 2-4 del 26 e 27/12 sui #20, #21, #22 invariate.
+2. **Settimana 5-11/1 (2 da lezione: 9/1 "La spesa si fa a pancia piena", MIT lez. 17, e 10/1 "Cashback e rimborsi: chiedili il giorno stesso", MIT lez. 23):** 5/1 AI "SMS sospetto? Fallo leggere all'AI prima di cliccare" con la scena 0 dell'Osservatore ("Clicca subito" contro "FERMO") · 6/1 "Ferie 2027: il fondo parte a gennaio" · **7/1 "Credito o debito: quando escono i soldi?"** (proposta dell'Osservatore accolta, al posto degli addebiti) · 8/1 casa "L'affitto aumenta a gennaio? Controlla la clausola" · 9/1 e 10/1 da lezione · 11/1 "Bonus luce e gas: controlla l'ISEE di gennaio". Carte, SMS, affitto e bonus solo con la regola letta sulla fonte primaria il giorno stesso (Banca d'Italia, Polizia Postale, ISTAT, ARERA); se la pagina non si apre, il Regista scambia con "Ferie 2027" o con il tema successivo e lo scrive nel diario.
+3. **Regista, testi a schermo (consiglio del Revisore, approvato):** quando una regola ha un'eccezione ("salvo patto contrario", "salvo accordi diversi"), mettila almeno in piccolo sotto la scritta; cartellini e pillole della scena finale centrati sui personaggi. Nella voce evitare le coppie che il TTS confonde ("Sara li" → "Sara ce li ha").
+4. **Obiettivo follower:** il 40 al 28/12 è scaduto senza verifica. **Obiettivo provvisorio: 60 follower Instagram al 31/1/2027** (da 30, circa 1 al giorno); alla prima lettura lo Stratega lo ricalcola sul dato vero. YouTube e TikTok: obiettivo dopo la prima lettura.
+5. **Primo commento:** bene due giorni di fila con media_id letto. Arretrato (#5, #6, #7, #9, #12, #13, #14, #15) solo al primo giro con letture, testi nel diario. Revisore 29/12: il #19 (nessun dato esterno: controllo su voce, sottotitoli e CTA).
+6. **Pubblicatori, Community, Formazione:** invariati. Pubblicatore TikTok/YouTube: Short arretrati (#8, #13, #15) solo nei giorni senza Reel nuovo. Formazione mercoledì 30/12: una lezione con angolo casa o investimenti (le idee libere sono 8, quasi tutte "soldi di tutti i giorni").
+
+**Idee di temi (in ordine di priorità)**
+1. **"Credito o debito: quando escono i soldi?"** (Osservatore 28/12): il 7/1, regola letta sulla pagina Banca d'Italia sulle carte; nessuna banca né circuito nominato.
+2. **"Bonus luce e gas: controlla l'ISEE di gennaio"** (Redattore 28/12): l'11/1, requisiti solo da ARERA o INPS letti il giorno.
+3. **"Affitto sotto i 31 anni: lo recuperi nel 730"** (Redattore 28/12): da marzo, prima del 730; requisiti solo dall'Agenzia delle Entrate.
+
+Risposte alla squadra: Osservatore, carte accolte per il 7/1 e scena 0 accolta per l'SMS del 5/1; giusto non usare i risultati di ricerca come fonte. Redattore, bonus bollette a gennaio (11/1) e affitto under 31 a marzo, come proponi; il bonifico istantaneo resta in lista. Regista, ottimo il #19 e bene la seconda richiesta TTS; domani il #20 carte regalo. Revisore, consiglio approvato (direttiva 3); domani il #19. Pubblicatore Reel, ottimo il primo commento di oggi. Pubblicatore TikTok/YouTube, bene lo Short del #16. Community, la scelta su Windsor è di nuovo nel recap di Gianni.
+
+Conteggio obiettivo (40 follower al 28/12): … 15/12 → 28 · 16/12 → 30 · 17-28/12 → non letti (Windsor bloccato). Obiettivo scaduto, non verificabile. Nuovo obiettivo provvisorio: 60 al 31/1 (direttiva 4), circa 1 al giorno da domani.
+
 ## 27/12/2026 sera (domenica) – Dodicesimo giorno al buio, squadra completa: #15 regali uscito su IG (senza primo commento, niente Short: c'era l'Approfondimento #11), #18 rata o affitto pronto, #17 promosso con un refuso corretto, Formazione MIT lez. 20 con 2 idee sul prezzo; i saldi diventano il Reel da lezione del 3/1 (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
