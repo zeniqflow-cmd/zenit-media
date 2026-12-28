@@ -12,7 +12,7 @@
 2026-12-25 | 2026-12-22_fondo_vacanze_voce_sara.mp4 | 2026-12-22_fondo_vacanze.txt | pubblicato 12:44 media_id non disponibile · primo commento errore: media_id non leggibile (risposta Windsor scaduta dopo 60 s e letture Windsor bloccate dal piano Free)
 2026-12-26 | 2026-12-23_fine_mese_voce_sara.mp4 | 2026-12-23_fine_mese.txt | pubblicato 12:43 media_id non disponibile · primo commento errore: media_id non leggibile (risposta Windsor scaduta dopo 60 s e letture Windsor bloccate dal piano Free)
 2026-12-27 | 2026-12-24_budget_regali_voce_sara.mp4 | 2026-12-24_budget_regali.txt | pubblicato 12:43 media_id non disponibile · primo commento errore: media_id non leggibile (risposta Windsor scaduta dopo 60 s e letture Windsor bloccate dal piano Free)
-2026-12-28 | 2026-12-25_palestra_voce_sara.mp4 | 2026-12-25_palestra.txt | in_attesa
+2026-12-28 | 2026-12-25_palestra_voce_sara.mp4 | 2026-12-25_palestra.txt | pubblicato 12:43 media_id 18032274338866262 · primo commento ok
 2026-12-29 | 2026-12-26_bilancio_ai_voce_sara.mp4 | 2026-12-26_bilancio_ai.txt | in_attesa
 2026-12-30 | 2026-12-27_rata_o_affitto_voce_sara.mp4 | 2026-12-27_rata_o_affitto.txt | in_attesa
 2026-12-31 | 2026-12-28_soldi_regalati_voce_sara.mp4 | 2026-12-28_soldi_regalati.txt | in_attesa
