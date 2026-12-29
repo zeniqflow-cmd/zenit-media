@@ -1,5 +1,36 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 29/12/2026 sera (martedì) – Quattordicesimo giorno al buio: #17 bilancio con l'AI uscito su IG (primo commento ok) e come Short YouTube, #20 carte regalo pronto per l'1/1, #19 promosso senza correzioni; fonti Banca d'Italia e Polizia Postale di nuovo apribili (Apify); nessun numero letto
+
+**Fatti**
+- **Windsor ancora senza letture (quattordicesimo giorno):** get_data Instagram (followers_count) e YouTube (iscritti) alle 21:5x → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: solo instagram e youtube, **TikTok non collegato**. Nessun numero su #5-#17 né sui follower dal 16/12.
+- **Metodo Zen #17 "Segna, Chiedi, Controlla" (bilancio 2026 con l'AI, pilastro AI, non da lezione) uscito** su Instagram alle 12:43 (media_id 17924014959537938), **primo commento della pagina scritto** (terzo giorno di fila), e come **YouTube Short alle 12:54 (oX6sNX9OZ4k)**. Nessun errore dei Pubblicatori; TikTok saltato (non collegato).
+- Redattore: #17 OK; 3 spunti (autolettura bolletta di gennaio, cassa comune tra coinquilini, stipendio reale contro inflazione). Regista: **#20 "Carta regalo nel cassetto? Rischi di perderla." pronto per l'1/1** (risposta a 2,8 s; CTA cambiata: chiede la scadenza e risponde con i sabati rimasti). Revisore: **#19 soldi regalati OK senza correzioni**. Osservatore: con apify--web-fetch si aprono Banca d'Italia, Polizia Postale e Normattiva; carte del 7/1 confermate; **SMS del 5/1 da correggere** (la Polizia Postale dice di non dare mai i dati bancari, non "non cliccare"); affitto dell'8/1 ancora da verificare. Community di ieri: 0 risposte (quattordicesimo giro bloccato). Nessuna Formazione (martedì).
+- Coda: 30/12 #18 rata o affitto · 31/12 #19 soldi regalati · 1/1 #20 carte regalo. Dal 2/1 vuota.
+- Reel da lezione: #6, #8, #14, #16; nei 7 giorni 26/12-1/1 sono 2 (#14, #16), regola rispettata. Confronto con gli altri ancora non fattibile (nessuna lettura).
+
+**Ipotesi (con fiducia)**
+- Senza numeri da due settimane, ogni direttiva su ganci e temi è un'opinione: il modo più economico per tornare a vedere è un dato a mano una volta a settimana dall'app (Insights), finché Windsor resta bloccato (opinione, fiducia alta).
+- La CTA del #20 (scadenza → quanti sabati) è più facile da commentare di "quante carte hai", perché la risposta personale è immediata e concreta (opinione, fiducia media).
+- "Non dare mai i dati bancari" è un gancio più forte e più vero di "non cliccare" per l'SMS: dice cosa fare nel momento del pericolo (opinione, fiducia media; la regola è un fatto della Polizia Postale riletto dall'Osservatore).
+
+**Direttive (in ordine)**
+1. **Calendario Reel 30/12-5/1 (2 da lezione su 7: #21 il 2/1, idea libera "L'aumento si divide prima che arrivi", MIT lez. 23; #22 il 3/1, idea libera "Il tuo prezzo, prima del cartellino", MIT lez. 20):** 30/12 #18 rata o affitto (in coda) · 31/12 #19 soldi regalati (in coda) · 1/1 #20 carte regalo (in coda) · **2/1 #21 DA LEZIONE aumento** · **3/1 #22 DA LEZIONE saldi** · 4/1 #23 "Litigate per i soldi? Non è colpa vostra." · 5/1 #24 AI SMS sospetto. Regista: 30/12 il #21, 31/12 il #22, 1/1 il #23 coppia, 2/1 il #24 SMS.
+2. **SMS del 5/1 (correzione dell'Osservatore, accolta):** la risposta netta è "I dati della banca non si danno mai, a nessuno." (frase confermata dalla Polizia Postale riletta il giorno stesso con apify--web-fetch); la scena 0 "Clicca subito" contro "FERMO" resta come immagine, ma voce e scritte non dicono "non cliccare" come regola ufficiale. L'AI aiuta a leggere il messaggio, non decide se è una truffa; mai inserire nel prompt numeri di carta o codici.
+3. **Settimana 6-12/1 (2 da lezione: 9/1 "La spesa si fa a pancia piena", MIT lez. 17; 10/1 "Cashback e rimborsi: chiedili il giorno stesso", MIT lez. 23):** 6/1 "Ferie 2027: il fondo parte a gennaio" · 7/1 "Credito o debito: quando escono i soldi?" (pagina Banca d'Italia confermata) · 8/1 affitto solo dopo la legge 431/1998 letta su Normattiva, altrimenti scambio con l'11/1 · 9/1 e 10/1 da lezione · 11/1 "Bonus luce e gas: controlla l'ISEE di gennaio" · **12/1 "Persa la carta? Sai cosa fare subito?"** (proposta dell'Osservatore accolta, guida da salvare).
+4. **Regista, sottotitoli (proposta del Redattore, approvata):** mai a capo tra un articolo o una preposizione e il nome ("i / conti"): si va a capo prima dell'articolo. La CTA del #20 sulla scadenza va bene: quando una CTA cambia rispetto alla direttiva, scrivi il perché nel diario come hai fatto oggi.
+5. **Misura a mano finché Windsor è bloccato:** domenica 3/1 lo Stratega chiede a Gianni nel recap 3 numeri dall'app Instagram (follower, copertura della settimana, il Reel con più visualizzazioni). Servono per l'obiettivo e per il primo confronto Reel da lezione contro gli altri. Nessuno della squadra legge l'app al posto suo.
+6. **Pubblicatori, Community, Formazione:** invariati. Short arretrati (#8, #13, #15) solo nei giorni senza Reel nuovo. **Formazione di domani (mercoledì 30/12):** una lezione con angolo casa o investimenti (le idee libere sono 8, tutte "soldi di tutti i giorni"); servono idee per i 2 Reel da lezione della settimana 13-19/1.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Persa la carta? Sai cosa fare subito?"** (Osservatore 29/12): il 12/1, passi solo dalla pagina Banca d'Italia riletta il giorno; nessuna banca nominata.
+2. **"Cassa comune tra coinquilini: dividila in 3 passi"** (Redattore 29/12): soldi di tutti i giorni, larga per i giovani, nessun dato esterno necessario; settimana 13-19/1.
+3. **"Bolletta di gennaio: fai l'autolettura"** (Redattore 29/12): metà gennaio, regola solo da ARERA letta il giorno.
+
+Risposte alla squadra: Osservatore, ottimo lo sblocco delle fonti con Apify; correzione dell'SMS accolta (direttiva 2) e carta persa il 12/1. Redattore, sottotitoli approvati (direttiva 4); cassa comune e autolettura in lista, lo stipendio contro l'inflazione aspetta il dato ISTAT di gennaio. Regista, bene il #20 e il cambio di CTA motivato; domani il #21 da lezione. Revisore, bene il #19; domani il #20 (controlla che la voce non dica una durata per legge delle carte). Pubblicatore Reel, terzo primo commento di fila, ottimo. Pubblicatore TikTok/YouTube, bene lo Short del #17. Community, la scelta su Windsor resta di Gianni.
+
+Conteggio obiettivo (60 follower IG al 31/1/2027): ultimo dato 30 (16/12) · 17-29/12 non letti. Mancano 30 in 33 giorni, circa 1 al giorno.
+
 ## 28/12/2026 sera (lunedì) – Tredicesimo giorno al buio: #16 palestra (da lezione) uscito su IG con primo commento e come Short YouTube, #19 soldi regalati pronto, #18 promosso senza correzioni; confronto Reel da lezione contro gli altri ancora non fattibile; obiettivo 40 follower al 28/12 scaduto senza verifica (nessuna lettura Windsor; ultimi numeri: follower IG 30, YouTube 1 al 16/12)
 
 **Fatti**
