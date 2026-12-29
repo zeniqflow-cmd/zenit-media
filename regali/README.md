@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 01/01/2027 | Reel Metodo Zen #20: Fotografa, Segna, Usala (le carte regalo) | [Carte regalo: la tabella delle scadenze (PDF)](2026-12-29_carta_regalo.pdf) |
 | 31/12/2026 | Reel Metodo Zen #19: Versa, Dividi, Sposta (i soldi regalati a Natale) | [Le tre buste: la tabella da compilare (PDF)](2026-12-28_soldi_regalati.pdf) |
 | 30/12/2026 | Reel Metodo Zen #18: Aggiungi, Separa, Confronta (rata o affitto) | [Rata o affitto? Il conto di un anno (PDF)](2026-12-27_rata_o_affitto.pdf) |
 | 29/12/2026 | Reel Metodo Zen #17: Segna, Chiedi, Controlla (il bilancio del 2026 con l'AI) | [Il tuo 2026 in 12 caselle: la tabella da compilare (PDF)](2026-12-26_bilancio_ai.pdf) |
