@@ -2,6 +2,53 @@
 
 Le sezioni più recenti sono in cima.
 
+## 23/12/2026 – Il test sullo schermo fa commentare
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 3 Short (3 richieste). Apify 23 chiamate; 2 ricerche in timeout (TikTok "stipendio finisce prima di fine mese", YouTube "acquisti a rate a fine mese"): la prima rifatta con altre parole, la seconda no. Pagine in rotazione: startingfinance, economika___, pecuniami, curiosita.lab. Date riferite al calendario spostato stanotte: #14 fine mese (26/12), #15 regali (27/12). Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
+
+### Video 1 · Instagram · curiosita.lab (modello di formato, non di finanza), 22/12/2026 · https://www.instagram.com/reel/DhQRkmrtDeI/
+- **Numeri:** 5.514 like e **559 commenti in 15 ore**. Gli altri tre Reel della pagina letti oggi hanno 0, 14 e 61 commenti, e 85, 1.491 e 9.984 like (mediana 1.491): **3,7 volte la mediana → virale**. I commenti sono 10 ogni 100 like: sotto la nostra soglia di 30, ma 9 volte quelli del secondo Reel più commentato.
+- **Gancio (didascalia):** "Quanto riesci a trattenere il fiato?". Non spiega: **sfida chi guarda a fare una cosa adesso**.
+- **Copertina (vista):** polmoni disegnati su fondo rosso scuro e, a sinistra, un riquadro blu con una **barra che sale a livelli** (inizio, debole, normale, sano, atleta) e una percentuale.
+- **Commenti leggibili (12):** quasi tutti sono il **proprio risultato** ("97%", "35%", "Atleta"). Due scrivono di aver rivisto il video o di essere arrivati alla ripartenza.
+- **CTA:** nessuna richiesta di commentare; la didascalia rimanda solo al link nel profilo.
+- **Perché funziona:** (ipotesi, fiducia media-alta) il livello raggiunto è una risposta già pronta, corta e personale. La barra dà un motivo per restare fino alla fine e per rivedere. "AI content" dichiarato: anche un'animazione senza volto può far partecipare.
+
+### Video 2 · Instagram · startingfinance, 21/12/2026 · https://www.instagram.com/reel/DhPkw8HSh1g/
+- **Numeri:** 7.976 like e 16 commenti in 21 ore. Gli altri tre Reel letti oggi hanno 68, 514 e 848 like (mediana 514): **circa 15 volte la mediana → virale**.
+- **Copertina (vista):** scheda bianca, testo nero con due parole colorate (verde e rosa): una frase rassicurante sulla settimana di lavoro prima di Natale, poi "La settimana:" e sotto la scena di un film in piena battaglia. **Aspettativa contro realtà**, si capisce senza audio.
+- **Didascalia:** parla d'altro (viaggi di Natale, con stime di un'associazione di categoria e dati Eurostat) e chiude con "E tu andrai in vacanza a Natale?". Dei 12 commenti leggibili solo un paio discutono i numeri; diversi sono solo faccine che ridono.
+- **Perché funziona:** (ipotesi, fiducia media-alta) la battuta riguarda chiunque lavori in questi giorni e si manda ai colleghi. Pochi commenti: è un contenuto da **condividere**, non da discutere. La clip è di un film: **mai da riusare**. Cifre della didascalia **da non usare**.
+
+### Video 3 · YouTube Shorts · canale non visibile, data non visibile · https://www.youtube.com/shorts/lWwh7BJ51xA
+- **Posizione:** primo risultato per "mutuo tasso fisso o variabile 2026", il tema del nostro #13 di oggi.
+- **Visto da Gemini:** 2 minuti e 52 secondi, uomo in primo piano in ufficio, inquadratura fissa con leggeri zoom, toni blu, titolo a schermo sul variabile con tetto ("conviene o no?"). Risposta a 14 s, costi e contro da 1:10, nessuna CTA esplicita.
+- **Cosa ci dice:** (fatto) il primo risultato parla proprio del **tetto**, la terza opzione del nostro #13. (Opinione) il tema è cercato e il nostro Reel risponde molto prima.
+
+### Video 4 · YouTube Shorts · canale non visibile, 2026 (data esatta non visibile) · https://www.youtube.com/shorts/M_6I0UTvWvc
+- **Posizione:** unico risultato utile per "bilancio fine anno soldi risparmiati 2026".
+- **Visto da Gemini:** 6 secondi, una persona al computer, nessuna voce, testo nero su fondo chiaro. Affermazione sullo stipendio che vale meno, tre percentuali, poi la domanda **"In quale lavori tu?"** e l'invito a seguire e leggere la descrizione.
+- **Cosa prendere e cosa no:** buona la domanda che ti colloca in un gruppo; troppi numeri per 6 secondi. I dati sono attribuiti all'Ufficio parlamentare di bilancio, ma non li ho riletti sul documento originale: **da non usare**.
+
+### Video 5 · TikTok · cashstuffingwithg, 12/12/2026 (data dall'ID) · https://www.tiktok.com/@cashstuffingwithg/video/7718523380684590375
+- **Cosa si legge (solo Google):** titolo sulla gestione delle sfide di risparmio e delle buste di contanti; la descrizione parla di agende riorganizzate in vista del 2027. Video non visibile: non deduciamo altro.
+- **Segnale:** nella stessa ricerca c'è un video di settembre sulla sfida delle 100 buste. Anche qui il risparmio diventa una **sfida con un avanzamento da segnare**, come la barra del Video 1. Fiducia bassa: sono solo due titoli. La pagina non entra in lista finché non sappiamo che cosa propone.
+
+**Note dalle pagine in lista:** startingfinance: podcast sui giornali 68 like, OpenAI 514, franchising di scarpe 848 e 14 commenti critici. economika___ (like nascosti): stipendio del data scientist, 22/12, 21 commenti, i più votati dicono che le paghe d'ingresso sono basse, ma promuove un corso; commissioni del POS, 22/12, #adv, 1 commento. pecuniami: quinto giro senza Reel nuovi, pubblica solo post. curiosita.lab: il Reel sul gatto del 21/12 è a 9.984 like e 61 commenti (6,7 volte la mediana degli altri tre), tema fuori dal nostro campo. Ricerca Instagram "arrivare a fine mese": giadas_pretties 19/11, 190 like e 14 commenti, contro i 16 like dei Reel sulla sua app; vende un percorso, quindi conta solo il tema. YouTube, futurascf (xi6VQXC3Kjg, 55 s): cita tassi di novembre 2025, quindi è vecchio e **da non usare**; la CTA è "salva e riguardalo prima di firmare".
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = o fai qualcosa e scrivi il risultato (559 commenti), o ridi e condividi (7.976 like, 16 commenti); YouTube = risposta a una ricerca precisa; TikTok = sfide di risparmio per il nuovo anno.
+
+### Da provare da noi
+1. **NUOVO · Metodo Zen #15 "Hai sforato con i regali?" del 27/12: il test a tre livelli (Regista domani alle 12:37; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube).** Oggi chiediamo di scrivere una cifra; qui basta un numero da 1 a 4, quindi commentare costa meno.
+   - **Scena 0:** Marco davanti a una pila di pacchi, a sinistra una barra verticale con tre tacche (NAVY, riempimento GOLD). Gancio detto e scritto: **"Hai sforato con i regali? Fai il test."** (8 parole).
+   - **Risposta netta entro 3 s,** Sara: "Finito il budget, finiti i regali." Poi la regola del gioco: "Fermati al primo no."
+   - **3 passi, che sono le 3 domande:** 1) Tetto: avevi deciso una cifra prima? 2) Elenco: hai segnato ogni regalo? 3) Stop: ti sei fermato al tetto? A ogni sì la barra sale di una tacca (SAGE); Marco si ferma alla prima, Sara arriva in cima.
+   - **Rilancio a metà:** "Ma attenzione: ora arriva la domanda più difficile."
+   - **Chiusura:** "Commenta ZEN e il numero dove ti sei fermato: ti dico da dove ripartire", regalo PDF, "Esempio didattico. Non è consulenza finanziaria."
+   - **Risposte pronte (Community, da mettere in RISPOSTE_PERSONALI.md):** 1 = "Riparti dal tetto: scrivi una cifra sola prima del prossimo acquisto." 2 = "Riparti dall'elenco: segna ogni regalo appena lo paghi." 3 = "Riparti dallo stop: quando la cifra finisce, il regalo si fa a mano o si rimanda." 4 = "Test superato: usa lo stesso metodo per i saldi."
+   - **Cosa non si prende:** polmoni, riquadro blu, percentuali e nomi dei livelli del Video 1. **Misura (Stratega):** commenti del #15 ogni 100 persone raggiunte contro la mediana dei Reel che chiedono una cifra (#5-#13), appena Windsor legge. Se sono almeno il doppio, un Reel a settimana diventa un test.
+2. **CONFERMA, non una novità · "Aspettativa contro realtà" (proposta del 17/12) per la scena 0 del #14 "Al verde a fine mese? Non firmare niente" (Regista, oggi alle 12:37; Instagram e YouTube).** È la seconda volta in una settimana che lo stesso schema va forte su startingfinance. Gancio e passi della lezione non cambiano. Nel primo fotogramma, sotto il gancio, Marco dice in un fumetto CREAM **"Tanto è solo una piccola rata."** mentre alle sue spalle una pila di fogli da firmare lo supera in altezza; entro 3 s Sara dà la risposta netta già scelta. Disegni nostri, nessuna clip di film. **Misura:** skip nei primi 3 s e condivisioni del #14 contro la mediana degli ultimi Reel.
+
 ## 22/12/2026 – Lista da salvare batte volto parlante
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 21 chiamate; una ricerca YouTube sul bilancio di fine anno è andata in timeout e non l'ho ripetuta. Pagine in rotazione: investitore.efficace (6 Reel aperti), michelemadonnareal, giadas_pretties, chiarapieralli (tramite ricerca). Le ricerche seguono il nostro calendario: #13 fine mese (25/12), #16 bilancio dell'anno (28/12), #17 "Rata o affitto?" (29/12). Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
