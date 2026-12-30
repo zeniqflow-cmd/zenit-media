@@ -1,5 +1,30 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 30/12/2026 – ANALISI DELLA DASHBOARD INSTAGRAM (screenshot di Gianni, 30/11-29/12) e strategia di gennaio – vale sopra le direttive sui temi precedenti
+
+**Fatti (dashboard dell'app, 30 giorni al 29/12; Windsor ancora bloccato)**
+- Follower **36** (26 il 14/12, 30 il 16/12): +10 in 15 giorni, contro +11 nelle 4 settimane prima. Visualizzazioni **3.716** (+286%), account raggiunti **2.231** (+814%). Il grafico sale dal 15/12, quando parte il Reel quotidiano.
+- Reel: circa **3.100 visualizzazioni, quasi tutte di non follower**. Post (caroselli): 523, quasi tutte di follower. Storie 70.
+- Interazioni: Reel 84, post 65, storie 3. **Invii (condivisioni) quasi tutti a 0**: solo il #2 ne ha 1.
+- Visite al profilo **51**, tocchi sul link 0. Circa 1 visita ogni 44 account raggiunti; circa 1 follow ogni 5 visite.
+- Classifica Reel per visualizzazioni: mutuo fisso o variabile **257** · conto davvero protetto **245** · estinguere il mutuo o investire **234** · tredicesima **223** · #2 bonifico **193** · stipendio sparisce **184** · quanto ti presta la banca **174** · risparmiare nel 2026 164 (a 24 ore) · fine mese 149 · palestra 128 · regali 127 · spese annuali 126 · vacanze 125 · bolletta **100**.
+- Mancano per Reel: tasso di salto, visione media, salvataggi (non sono negli screenshot).
+
+**Cosa vuol dire (ipotesi, con fiducia)**
+- **Vincono le DECISIONI GROSSE con una paura concreta** (mutuo, i soldi in banca al sicuro, tredicesima, quanto ti presta la banca): 174-257. I temi piccoli di budget (palestra, regali, fine mese, spese annuali, vacanze, bolletta) stanno a 100-149. Correggo la nota del 16/12: il #4 sul mutuo ha avuto più salti nei primi secondi, ma alla fine è tra i più visti. Il tema "grosso" porta più persone, anche se ne trattiene meno (fiducia media). Pesa anche Natale: i Reel del 24-28/12 sono usciti in giorni di festa (fiducia media).
+- La crescita c'è e viene dai Reel quotidiani verso non follower (fiducia alta). Il collo di bottiglia ora è **dopo**: nessuno condivide e pochi vanno sul profilo (fiducia alta sui numeri, media sulla causa).
+
+**Strategia gennaio (dal 31/12, misura il 13/1)**
+1. **Temi: 4 Reel su 7 su decisioni grosse con una paura concreta**: mutuo (fisso/variabile, quanto ti presta, rata o affitto), soldi in banca e sicurezza (conto protetto, truffe e SMS, carte), stipendio e busta paga (tredicesima, aumento, primo indeterminato, tasse), casa per i giovani. **3 su 7 sui soldi di tutti i giorni**, ma sempre con una posta in gioco ("l'errore che ti costa", "cosa rischi"), mai budget generico. Sostituisce il 5 + 2 del 14/12.
+2. **Serie sul mutuo "Mutuo senza paura" (parte 1, 2, 3)** in giorni di fila, a partire dal tema più visto: nel finale "Parte 2 domani, segui per non perderla" (scritto, piccolo) e in didascalia "Parte 1 di 3". Le serie portano le persone sul profilo, perché vogliono vedere le altre parti. Misura: visite al profilo.
+3. **Reel da mandare a qualcuno.** Ultimo cartello e seconda riga della didascalia con un invito a condividere legato a una persona precisa: "Mandalo a chi sta per firmare un mutuo", "Mandalo a chi ha appena preso la tredicesima". Gli invii sono il segnale che porta un Reel a più persone. Obiettivo: almeno 1 invio per Reel in media, 5 sul migliore.
+4. **Commenta ZEN resta**, ma la domanda A/B è sulla decisione del Reel ("Fisso o variabile? Scrivi F o V").
+5. **Profilo che converte:** il primo fotogramma di ogni Reel ha il titolo leggibile anche nella griglia del profilo (sono le "copertine" che vede chi visita). Gianni fissa in alto i 3 Reel migliori (vedi sotto).
+6. **Misura senza Windsor:** finché le letture sono bloccate, ogni lunedì Gianni manda gli stessi screenshot (Contenuti ordinati per visualizzazioni + Prestazioni). Lo Stratega li legge quando arrivano.
+
+**Obiettivi al 13/1:** follower 50 · media visualizzazioni dei Reel di gennaio sopra 200 · almeno 1 Reel sopra 400 · invii medi ≥ 1 per Reel · visite al profilo ≥ 80 nei 30 giorni.
+
+
 ## 29/12/2026 sera (martedì) – Quattordicesimo giorno al buio: #17 bilancio con l'AI uscito su IG (primo commento ok) e come Short YouTube, #20 carte regalo pronto per l'1/1, #19 promosso senza correzioni; fonti Banca d'Italia e Polizia Postale di nuovo apribili (Apify); nessun numero letto
 
 **Fatti**
