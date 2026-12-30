@@ -33,6 +33,8 @@
 3. La prima frase parla a chi guarda e nomina la sua situazione: "Stai per firmare un mutuo?", "Ti è arrivata la tredicesima?". Non "Mutuo: fisso o variabile?".
 4. Prima della fine del secondo 2 c'è una promessa concreta o una posta in gioco ("Una scelta da 30 anni. Ecco come decidere.").
 5. Prova A/B sulle aperture: per 6 Reel di fila alterna l'apertura "domanda a te" con quella "oggetto in movimento + frase choc vera". Lo Stratega confronta i salti sugli screenshot del lunedì.
+- **Confronto con il #10 bolletta (insight di Gianni, 30/12):** 100 visualizzazioni, **salti 77,8% "Superiore"** (peggio del Reel abituale), visione 5 s, 0 condivisioni/salvataggi/follow; "Mi piace" 3,7% e commenti 1,2% sopra la media. Circa un terzo resta a 2 s, meno del 20% a 5 s, quasi nessuno alla fine. Origine: 68% tab Reels, 20% feed, 12% Esplora. **Base vera di dicembre: salti 72-78%, visione 5-6 s** (il 52-62% di Windsor del 16/12 era parziale). Il #13 (72%) ha avuto 2,5 volte le visualizzazioni del #10 (78%): pochi punti di salti in meno valgono molto.
+6. **Inviti all'azione anticipati** (quasi nessuno arriva alla fine): il "Mandalo a chi..." compare come scritta piccola anche tra 4 e 8 s, subito dopo la promessa, e torna alla fine; la domanda A/B è detta a voce entro i primi 10 s (non solo in chiusura); "Commenta ZEN" resta in riga 2 della didascalia. Il passo più utile del metodo va nei primi 10 s.
 - Obiettivo corretto al 13/1: salti sotto il 65% sui Reel con apertura v2 (dal 72% del migliore di dicembre), visione media sopra 8 s. Il tema "decisioni grosse" resta 4 su 7.
 
 **Obiettivi al 13/1:** follower 50 · media visualizzazioni dei Reel di gennaio sopra 200 · almeno 1 Reel sopra 400 · invii medi ≥ 1 per Reel · visite al profilo ≥ 80 nei 30 giorni.
