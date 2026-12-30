@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.6,
+  6.9,
+  10.585,
+  14.135,
+  17.305,
+  19.945,
+  23.975,
+  29.075
+ ],
+ "subs": [
+  [
+   0.0,
+   2.37,
+   "Ti arriva l'aumento? Rischia di sparire."
+  ],
+  [
+   2.37,
+   4.6,
+   "Decidi adesso quanto metterne da parte."
+  ],
+  [
+   4.6,
+   6.9,
+   "Lo risparmi o te lo godi? Tutti e due."
+  ],
+  [
+   6.9,
+   9.04,
+   "Uno: scegli la quota prima che arrivi."
+  ],
+  [
+   9.04,
+   10.585,
+   "Per esempio, metà."
+  ],
+  [
+   10.585,
+   14.135,
+   "Due: appena lo vedi in busta paga, alza il bonifico automatico."
+  ],
+  [
+   14.135,
+   17.305,
+   "Ma attenzione: è già arrivato? Alza il bonifico oggi."
+  ],
+  [
+   17.305,
+   19.945,
+   "Tre: goditi il resto, senza sensi di colpa."
+  ],
+  [
+   19.945,
+   22.055,
+   "A dicembre Marco non sa dov'è finito."
+  ],
+  [
+   22.055,
+   23.975,
+   "Sara risparmia ed esce a cena."
+  ],
+  [
+   23.975,
+   25.885,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   25.885,
+   29.075,
+   "Commenta ZEN con il tuo aumento: ti dico come dividerlo."
+  ]
+ ],
+ "b1": [
+  2.37,
+  1.15,
+  2.14,
+  1.775,
+  1.585,
+  1.32,
+  2.11,
+  1.91
+ ],
+ "b2": [
+  3.45,
+  1.725,
+  2.764,
+  2.662,
+  2.378,
+  1.98,
+  3.023,
+  3.825
+ ],
+ "frasi": [
+  [
+   "Ti arriva l'aumento? Rischia di sparire.",
+   2.29
+  ],
+  [
+   "Decidi adesso quanto metterne da parte.",
+   2.11
+  ],
+  [
+   "Lo risparmi o te lo godi? Tutti e due.",
+   2.18
+  ],
+  [
+   "Uno: scegli la quota prima che arrivi.",
+   2.06
+  ],
+  [
+   "Per esempio, metà.",
+   1.05
+  ],
+  [
+   "Due: appena lo vedi in busta paga, alza il bonifico automatico.",
+   3.43
+  ],
+  [
+   "Ma attenzione: è già arrivato? Alza il bonifico oggi.",
+   3.05
+  ],
+  [
+   "Tre: goditi il resto, senza sensi di colpa.",
+   2.52
+  ],
+  [
+   "A dicembre Marco non sa dov'è finito.",
+   2.03
+  ],
+  [
+   "Sara risparmia ed esce a cena.",
+   1.8
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.83
+  ],
+  [
+   "Commenta ZEN con il tuo aumento: ti dico come dividerlo.",
+   3.07
+  ]
+ ]
+}

@@ -43,7 +43,8 @@ Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/re
 Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3bcbb538917567123357fa0e4a11daf0_Z0vdSf8m13k.pdf
 
 ## L'aumento si divide prima che arrivi
-stato: libera
+stato: usata
+usata: 2027-01-02 2026-12-30_aumento_stipendio_voce_sara.mp4 (Metodo Zen #21)
 gancio: Ti aumentano lo stipendio? Metà va ai risparmi
 passi: (risposta netta: decidi adesso quanto di ogni aumento metti da parte) 1) prima che arrivi l'aumento (rinnovo del contratto, scatto, nuovo lavoro) decidi la quota da risparmiare, per esempio metà; 2) il giorno in cui lo vedi in busta paga, alza della stessa cifra il bonifico automatico verso il conto dei risparmi; 3) l'altra metà spendila senza sensi di colpa: il tuo tenore di vita sale lo stesso e non senti la rinuncia.
 perché funziona (dalla lezione): in un'azienda negli Stati Uniti (programma "Save More Tomorrow" di Thaler e Benartzi) chi si è impegnato a versare una parte dei futuri aumenti è passato da un risparmio medio del 3,5% al 13,6% dello stipendio in quattro aumenti; chi non ha aderito è rimasto intorno al 6%. Funziona perché l'impegno è per il futuro, la busta paga non scende mai e poi va avanti da solo. Attenzione: i gruppi non erano scelti a caso, quindi dirlo come "in un'azienda americana", non come legge universale.

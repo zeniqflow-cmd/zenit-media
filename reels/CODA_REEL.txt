@@ -17,3 +17,4 @@
 2026-12-30 | 2026-12-27_rata_o_affitto_voce_sara.mp4 | 2026-12-27_rata_o_affitto.txt | pubblicato 12:43 media_id non disponibile · primo commento errore: media_id non leggibile (risposta Windsor scaduta dopo 60 s e letture Windsor bloccate dal piano Free)
 2026-12-31 | 2026-12-28_soldi_regalati_voce_sara.mp4 | 2026-12-28_soldi_regalati.txt | in_attesa
 2027-01-01 | 2026-12-29_carta_regalo_voce_sara.mp4 | 2026-12-29_carta_regalo.txt | in_attesa
+2027-01-02 | 2026-12-30_aumento_stipendio_voce_sara.mp4 | 2026-12-30_aumento_stipendio.txt | in_attesa
