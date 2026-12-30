@@ -2,6 +2,116 @@
 
 Le sezioni più recenti sono in cima.
 
+## 25/12/2026 – Due fazioni e battute, niente spiegazioni
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (3 richieste, una respinta per troppo traffico). Apify 28 chiamate; una ricerca TikTok sui soldi ricevuti a Natale è andata in timeout e l'ho rifatta con altre parole. Pagine in rotazione: economika___ (5 Reel letti), curiosita.lab (3), startingfinance (2), investitore.efficace (2), giadas_pretties (1), michelemadonnareal (1). Le ricerche seguono il calendario: #16 palestra (28/12, il Regista lo prepara oggi) e #19 soldi regalati (31/12). **Oggi nessun Reel nuovo supera la nostra soglia di virale (3 volte la mediana):** i due di Instagram sono i più forti trovati, non virali accertati. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
+
+### Video 1 · Instagram · cnc_media (pagina generalista, non di finanza), 23/12/2026 · https://www.instagram.com/reel/DhSn_d3KOz0/
+- **Numeri:** circa 14.400 like e 136 commenti in un giorno e mezzo. Gli unici altri due contenuti con i like visibili sono post, a 8.472 e 4.026: **circa 2,3 volte, sotto la soglia**. Primo risultato per "soldi ricevuti a Natale", il tema del nostro #19.
+- **Copertina (vista):** ragazza in primo piano per strada, cuffiette con filo, riquadro giallo con testo nero: un personaggio di una serie TV "ha ragione sui regali". **Prende posizione** invece di annunciare un argomento.
+- **Didascalia:** molti preferiscono una busta con i soldi a un pacchetto; poi difende il regalo pensato. Nessuna parola chiave e nessuna CTA.
+- **Commenti leggibili:** le persone si schierano. C'è chi chiede cibo e non oggetti e chi risponde che conta il pensiero.
+- **Perché funziona:** (ipotesi, fiducia media) busta o pacchetto è una scelta che tutti hanno fatto in questi giorni, e ognuno ha già la sua risposta.
+
+### Video 2 · Instagram · economika___, 23/12/2026 · https://www.instagram.com/reel/DhSoskzofFK/
+- **Numeri:** 2.675 like e 12 commenti in un giorno e mezzo. Mediana recente della pagina circa 1.100 like (nota del 20/12): **circa 2,4 volte, sotto la soglia**. Un altro Reel letto oggi è a 1.399; gli altri tre hanno i like nascosti.
+- **Copertina (vista):** battuta in due righe, "Azienda:" che respinge le ferie e "Io il giorno dopo" sul gruppo di lavoro; sotto, un volto famoso ritagliato davanti ai sedili di un aereo.
+- **Didascalia:** due parole, "Quanti così?". I commenti leggibili sono quasi tutti faccine che ridono.
+- **Perché funziona:** (ipotesi, fiducia media) è lo stesso schema "aspettativa contro realtà" già visto il 17/12 e il 23/12: si capisce senza audio e si manda ai colleghi. **Da non riusare:** volti di persone vere.
+
+### Video 3 · YouTube Shorts · canale non visibile, serie "Ti stanno fregando", data non visibile · https://www.youtube.com/shorts/DXWoUAv4DMA
+- **Posizione:** secondo risultato per "abbonamento palestra non ci vai quanto ti costa", il tema del nostro #16.
+- **Visto da Gemini:** 32 secondi, la durata più vicina alla nostra. Gancio a 0 s, detto e scritto: "La palestra guadagna se tu non ci vai". Fondo scuro, omini rossi e verdi, tagli veloci. Rilancio a 15 s, quando passa all'Italia.
+- **La regola arriva tardi:** solo a 21 s dice di dividere quello che paghi per le volte che ci sei andato.
+- **CTA a 28 s:** una domanda con **due risposte disegnate come pulsanti**, "ci vado" e "la pago", da scrivere nei commenti, poi l'invito a seguire.
+- **Attenzione, usa lo stesso studio del nostro #16.** Oggi ho letto il riassunto sul sito della rivista: DellaVigna e Malmendier, American Economic Review, 2006, https://www.aeaweb.org/articles?id=10.1257/aer.96.3.694. **Confermato:** tre palestre negli Stati Uniti, 7.752 iscritti; chi sceglieva il mensile da oltre 70 dollari andava in media 4,3 volte al mese e pagava più di 17 dollari a ingresso, contro i 10 del carnet. **Da non usare:** "8 su 10 ci perdono", che nel riassunto non c'è, e il costo medio italiano, che non viene da una nostra fonte primaria.
+
+### Video 4 · YouTube Shorts · TommyInveste, data non visibile · https://www.youtube.com/shorts/05DkPPovGMM
+- **Posizione:** terzo risultato per la stessa ricerca; il titolo parla di abbonamenti dimenticati.
+- **Visto da Gemini:** 79 secondi, ragazzo a cartoni con gli occhiali che cambia ambiente (salotto, cucina, palestra, strada), testo grande e sottotitoli.
+- **Struttura:** parte da una cifra piccola, 10 € al mese. A metà sposta il problema dall'abbonamento caro a quello **dimenticato**; la regola arriva solo a un minuto.
+- **CTA:** quanti abbonamenti paghi e quanti ne usi davvero, poi like e iscrizione. Due numeri facili, ma **nessuna risposta promessa** a chi commenta.
+- **Cosa non prendere:** una ventina di cifre in 79 secondi, tutte d'esempio e senza fonte.
+
+### Video 5 · TikTok · simonebrio_, 25/11/2026 (data dall'ID) · https://www.tiktok.com/@simonebrio_/video/7712223913064860967
+- **Cosa si legge (solo Google):** iscriversi in palestra a gennaio, vale la pena? Il primo consiglio è leggere le clausole: durata minima, penali di recesso, condizioni delle promozioni. Video non visibile: non deduciamo altro.
+- **Segnale:** su TikTok la domanda arriva **prima della firma**, su YouTube dopo, quando i soldi sono già usciti. Fiducia bassa: è un solo titolo. Le regole sul recesso sono **da non usare** finché non sono lette su fonte ufficiale.
+
+**Note dalle pagine in lista:** curiosita.lab: il test del fiato (analizzato il 23/12) è salito a circa 12.000 like e **1.455 commenti**, contro gli 11 di ciascuno dei due Reel del 23/12 letti oggi (656 e 2.838 like): conferma che il test fa commentare. michelemadonnareal: il Reel sulla Cassazione (analizzato ieri) è passato da 734 a 1.406 like. startingfinance: perché in Italia si beve il caffè al banco, 1.590 like e 15 commenti in 20 ore. investitore.efficace: piano di coppia per il 2027, 49 like e 1 commento, che obietta che affitto e bollette si mangiano tutto. economika___: rincari del cenone, 3 commenti; cifre **da non usare**. giadas_pretties: ancora solo la sua app, **tolta dalla lista**. TikTok, altri risultati: portafogli per il risparmio in vendita (frattolab), idee per regalare contanti e una battuta sui soldi rimasti dopo i regali (bragatoalessia, 15/12). Nessun creator di finanza trovato sui soldi ricevuti a Natale.
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = ci si schiera o si ride; YouTube = calcolo del costo per ingresso, con la regola che arriva tardi; TikTok = la domanda prima di firmare.
+
+### Da provare da noi
+1. **NUOVO · Metodo Zen #16 palestra (28/12): i due pulsanti a metà video (Regista oggi alle 12:37; Redattore per la didascalia; Instagram e YouTube).** Gancio, passi, prove gratuite e CTA restano quelli della direttiva 2 di ieri. Si aggiungono tre cose.
+   - **Rilancio a 13-16 s:** Sara guarda in camera e chiede "Ma tu ci vai, o la paghi e basta?" Compaiono due pulsanti, "A · Ci vado" in SAGE e "B · La pago" in GOLD. Un secondo di pausa, poi parte il passo 3. Stanno a metà e non alla fine, così la chiusura ha una sola richiesta: "Commenta ZEN con quanto paghi e quante volte ci vai".
+   - **Didascalia, riga 3:** la stessa domanda, "A o B?". Chi non vuole scrivere cifre può rispondere con una lettera.
+   - **Regola entro 3 s:** "Dividi il prezzo per le volte che ci vai." Nei due Short visti oggi arriva a 21 e a 60 secondi: è il nostro vantaggio.
+   - **Come dire lo studio:** "In uno studio su tre palestre americane, chi pagava il mensile più caro spendeva in media, per ogni ingresso, più del carnet." Nessuna cifra a schermo; il link alla rivista va tra le fonti della didascalia e del PDF.
+   - **Cosa non si prende:** il titolo della serie, gli omini rossi e verdi, le parole dei pulsanti così come sono disegnati lì. **Misura (Stratega):** commenti con A o B e commenti con le cifre, ogni 100 persone raggiunte, contro la mediana dei #5-#13, appena Windsor legge.
+2. **NUOVO · Metodo Zen #19 soldi regalati (31/12): prima ci si schiera, poi si divide (Regista il 28/12; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube).** Dal Video 1 prendiamo solo il principio: una scelta che tutti hanno appena fatto. Niente serie TV e niente frasi loro.
+   - **Scena 0:** Marco con una busta vuota in mano, Sara con tre bustine. Gancio detto e scritto: **"I soldi della nonna? Spariscono sempre."** (6 parole).
+   - **Risposta netta entro 3 s,** Sara: "Dividili in tre prima di spenderli."
+   - **3 passi:** 1) Versa: metti i contanti sul conto, non nel portafoglio. 2) Dividi: una parte da spendere, una per un obiettivo, una per gli imprevisti. 3) Sposta: togli subito le ultime due dal conto di tutti i giorni.
+   - **Rilancio a metà:** "Ma attenzione: una parte va spesa." Sorprende e toglie il senso di colpa.
+   - **Chiusura:** "Commenta ZEN con quanto hai ricevuto: ti divido la cifra in tre", regalo PDF con le tre bustine da compilare, "Esempio didattico. Non è consulenza finanziaria."
+   - **Didascalia, riga 3:** "A Natale meglio la busta o il pacchetto? B o P".
+   - **Risposta pronta (Community, da mettere in RISPOSTE_PERSONALI.md):** la cifra divisa in tre parti uguali, calcolata in Python e chiamata "punto di partenza", più "sposta le quote come preferisci". Nessuna percentuale presentata come giusta.
+   - **Misura (Stratega):** condivisioni e commenti B o P del #19 contro la mediana degli altri Reel, appena Windsor legge.
+- **CONFERMA, non una novità · test a livelli (proposta del 23/12, rinviata a gennaio dallo Stratega):** i commenti del modello sono passati da 559 a 1.455 in due giorni. Vale la pena dargli una data nella prima metà di gennaio.
+
+## 24/12/2026 – Una quantità da vedere batte la spiegazione
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 22 chiamate, nessun errore. Pagine in rotazione: investitore.efficace (5 Reel letti), michelemadonnareal (4), startingfinance (2), giadas_pretties (1), più chiarapieralli tramite ricerca. I Reel del 23/12 hanno 14-21 ore: i numeri possono ancora salire. Le ricerche seguono il calendario dello Stratega: #15 regali (27/12), #17 bilancio con l'AI (29/12), #18 rata o affitto (30/12). Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
+
+### Video 1 · Instagram · investitore.efficace, 23/12/2026 · https://www.instagram.com/reel/DhSolVCp6Au/
+- **Numeri:** 113 like e 21 commenti in 17 ore. Gli altri quattro Reel letti oggi hanno 10, 18, 19 e 49 like (mediana 18,5): **circa 6 volte la mediana → virale**.
+- **Copertina (vista):** fondo blu notte, cifra tonda enorme in oro, una figura umana stilizzata sotto una pioggia di puntini dorati e la legenda "1 puntino = 1 €" con un contatore. Nessun volto. È la grafica più vicina alla nostra (blu, oro, omino) vista finora. "Contenuto creato con AI" dichiarato.
+- **Didascalia:** ribalta l'idea della cifra (non serve a sembrare ricchi, serve a poter dire di no) e chiude con "a che punto sei?".
+- **Commenti:** gli 11 leggibili sono tutti la parola "Budget", che la didascalia non chiede. (Ipotesi, fiducia media) la chiede il video. Nessuno risponde alla domanda della didascalia.
+- **Perché funziona:** (ipotesi, fiducia media) il contatore che sale dà un motivo per restare, e una quantità astratta diventa qualcosa che si vede.
+
+### Video 2 · Instagram · michelemadonnareal, 23/12/2026 · https://www.instagram.com/reel/DhS76k7oNx0/
+- **Numeri:** 734 like e 10 commenti in 14 ore. Gli altri tre Reel letti oggi hanno 12, 18 e 29 like (mediana 18): **circa 40 volte la mediana → virale**.
+- **Copertina (vista):** lui in primo piano con un tablet che mostra il testo evidenziato della sentenza; in alto un riquadro bianco con "la Cassazione cambia tutto!". La **prova in mano** è nel primo fotogramma.
+- **CTA:** nessuna parola chiave. Nei commenti ci sono domande personali ("adesso che devo fa?") e un'obiezione sui termini per fare ricorso.
+- **Perché funziona:** (fatto) stesso schema del Reel del 15/12 sulla Cassazione, 850 like, analizzato il 17/12: è una conferma. (Ipotesi, fiducia media-alta) notizia ufficiale + documento visibile + pubblico preciso.
+- **Da non usare:** il contenuto della sentenza, non riletto sulla fonte, e il "cambia tutto", più forte di quello che dice la didascalia stessa.
+
+### Video 3 · YouTube Shorts · canale non visibile, data non visibile · https://www.youtube.com/shorts/zfYD_MeYDuw
+- **Posizione:** terzo risultato per "affitto o mutuo conviene", il tema del nostro #18.
+- **Visto da Gemini:** circa 2 minuti, uomo alla lavagna, sottotitoli con parole evidenziate. Gancio: **la stessa cifra al mese, in affitto o di mutuo?** Conclusione solo a 1:56, nessuna CTA.
+- **Da non usare:** la conclusione (il mutuo conviene) e i conti, che non citano fonti.
+
+### Video 4 · YouTube Shorts · metaskill (logo finale), data non visibile · https://www.youtube.com/shorts/i6r5TrzhgE4
+- **Posizione:** secondo risultato per la stessa ricerca; il titolo parla di comprare casa nel 2026.
+- **Visto da Gemini:** quasi 3 minuti, presentatore alla lavagna alternato ad animazioni, etichetta "Parte 1". Si apre con **la stessa domanda a cifre uguali** del Video 3, ma la risposta netta non arriva: "dipende".
+- **Cosa ci dice:** (fatto) due dei primi tre risultati aprono allo stesso modo e rispondono tardi o mai. (Opinione, fiducia media) una risposta entro 3 secondi è il nostro spazio.
+
+### Video 5 · TikTok · giuseppe_marcozzi, 18/12/2026 (data dall'ID) · https://www.tiktok.com/@giuseppe_marcozzi/video/7720603871071980833
+- **Cosa si legge (solo Google):** bilancio personale per il 2027 in **3 domande semplici**; la prima chiede se hai risparmiato quanto volevi. Video non visibile: non deduciamo altro.
+- **Segnale:** nella ricerca "quanto hai risparmiato nel 2026" esce anche dimmicosacerchi con il riepilogo di un anno di cashback. Il **consuntivo dell'anno** gira adesso: il #17 del 29/12 arriva nel momento giusto. Fiducia bassa: sono solo due titoli.
+
+**Note dalle pagine in lista:** investitore.efficace: il Reel DIVANO sui costi della casa ha 18 like e 11 commenti (61 ogni 100 like, sopra la soglia dei commenti: parola chiave in cambio di una checklist, meccanismo già noto); quello sui soldi in coppia 19 like e 2 commenti; il bilancio di fine anno del 21/12, con volto e parola BUDGET, solo 10 like e 4 commenti. startingfinance: Reel sull'Argentina, 3.108 like e 190 commenti, quasi tutti litigi politici: tanti commenti, ma **non è un modello per noi**. giadas_pretties: ancora l'app in arrivo, 19 like. Ricerca Instagram sui regali di Natale: quifinanza, jemib_bicocca e una banca, tra 10 e 23 like e 1 commento ciascuno. La domanda secca "quanto hai speso per i regali?" (quifinanza, 20/12) ha avuto 1 commento: utile per il #15, vedi sotto. Spese medie dei regali **da non usare**.
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = una cifra o un documento che si vede subito; YouTube = domanda da ricerca con due cifre uguali e spiegazione lunga; TikTok = consuntivo dell'anno in poche domande.
+
+### Da provare da noi
+1. **NUOVO · Metodo Zen #17, bilancio del 2026 con l'AI (29/12): l'anno in 12 caselle (Regista il 26/12 alle 12:37; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube).** Dal Video 1 prendiamo solo il principio: una quantità si vede riempirsi. Niente pioggia di puntini, niente cifra gigante.
+   - **Scena 0:** Marco davanti a un calendario NAVY con 12 caselle vuote. Gancio detto e scritto: **"Nel 2026 hai risparmiato? Conta i mesi."** (7 parole).
+   - **Risposta netta entro 3 s,** Sara: "Conta i mesi in cui il saldo è salito." Le caselle si accendono in GOLD una alla volta, fino alla fine del video.
+   - **3 passi:** 1) Segna: scrivi il saldo di fine mese, senza nome né IBAN. 2) Chiedi all'AI: "In quali mesi il saldo è salito?" 3) Controlla: riguarda il mese peggiore e cerca il perché.
+   - **Rilancio a metà:** "Ma attenzione: l'AI può sbagliare i conti."
+   - **Chiusura:** "Commenta ZEN con i tuoi mesi su 12: ti dico da dove ripartire", regalo PDF con le 12 caselle da compilare, "Esempio didattico. Non è consulenza finanziaria."
+   - **Risposte pronte (Community, da mettere in RISPOSTE_PERSONALI.md):** 0-4 = "Riparti dal mese peggiore: trova la spesa che ha pesato di più." 5-8 = "Riparti dalle spese annuali: dividile in quote mensili." 9-12 = "Tieni il metodo e rendi automatico il risparmio il giorno di paga." Se qualcuno ha spostato soldi su un conto risparmio, quel mese conta come salito.
+   - **Misura (Stratega):** commenti con un numero ogni 100 persone raggiunte e visione media del #17, contro la mediana dei #5-#13, appena Windsor legge.
+2. **NUOVO · Metodo Zen #18 "Rata o affitto?" (30/12): due cifre uguali, risposta subito (Regista; Redattore per il titolo; soprattutto YouTube).** Resta tutto quello già approvato (barra divisa in tre, "trova la tua riga" nel PDF, CTA). Cambia solo l'apertura.
+   - **Scena 0:** due cartellini identici, "Rata" su NAVY e "Affitto" su SAGE, con un segno uguale GOLD in mezzo, senza cifre. Gancio: **"Rata e affitto uguali? Non costano uguale."** (7 parole).
+   - **Risposta netta entro 3 s,** Sara: "Con la rata ci sono altre spese." Il segno uguale si spezza.
+   - **Prima di scriverlo:** il Regista legge sulla guida della Banca d'Italia al mutuo quali spese si aggiungono alla rata e nomina solo quelle. Mai dire che uno dei due conviene.
+   - **Titolo YouTube:** "Mutuo o affitto a parità di cifra: cosa cambia? | Metodo Zen #18".
+   - **Scelta per lo Stratega:** questo gancio al posto di "Quanto affitto regge il tuo stipendio?" del 22/12. Io userei il nuovo: ricalca la domanda dei risultati in alto su YouTube. **Misura:** skip nei primi 3 s su Instagram e visualizzazioni dello Short contro gli altri nostri.
+- **Per il #15 di oggi (Regista), nessuna idea nuova:** la CTA già decisa va detta per intero, con il beneficio ("ti dico quanto mettere da parte al mese"). La sola domanda sulla spesa, senza niente in cambio, a quifinanza ha portato 1 commento (un solo caso, fiducia bassa).
+
 ## 23/12/2026 – Il test sullo schermo fa commentare
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 3 Short (3 richieste). Apify 23 chiamate; 2 ricerche in timeout (TikTok "stipendio finisce prima di fine mese", YouTube "acquisti a rate a fine mese"): la prima rifatta con altre parole, la seconda no. Pagine in rotazione: startingfinance, economika___, pecuniami, curiosita.lab. Date riferite al calendario spostato stanotte: #14 fine mese (26/12), #15 regali (27/12). Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
