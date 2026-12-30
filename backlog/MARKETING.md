@@ -20,7 +20,20 @@
 3. **Reel da mandare a qualcuno.** Ultimo cartello e seconda riga della didascalia con un invito a condividere legato a una persona precisa: "Mandalo a chi sta per firmare un mutuo", "Mandalo a chi ha appena preso la tredicesima". Gli invii sono il segnale che porta un Reel a più persone. Obiettivo: almeno 1 invio per Reel in media, 5 sul migliore.
 4. **Commenta ZEN resta**, ma la domanda A/B è sulla decisione del Reel ("Fisso o variabile? Scrivi F o V").
 5. **Profilo che converte:** il primo fotogramma di ogni Reel ha il titolo leggibile anche nella griglia del profilo (sono le "copertine" che vede chi visita). Gianni fissa in alto i 3 Reel migliori (vedi sotto).
-6. **Misura senza Windsor:** finché le letture sono bloccate, ogni lunedì Gianni manda gli stessi screenshot (Contenuti ordinati per visualizzazioni + Prestazioni). Lo Stratega li legge quando arrivano.
+6. **Misura senza Windsor:** finché le letture sono bloccate, ogni lunedì Gianni manda gli stessi screenshot (Contenuti ordinati per visualizzazioni + Prestazioni) più la pagina "Insight sul reel" (visione media e percentuale di salti) del Reel più visto e di quello meno visto della settimana. Lo Stratega li legge quando arrivano.
+
+**Aggiunta del 30/12 (insight del Reel #13 mutuo fisso o variabile, screenshot di Gianni)**
+- Fatti: 257 visualizzazioni, 227 account, **visione media 6 s, salti 72,1% con l'etichetta verde "Inferiore"**, 0 follow, 0 salvataggi, 0 commenti, 0 condivisioni. La curva sale tutta il primo giorno, poi resta piatta. Il "tuo Reel abituale" si ferma intorno a 170.
+- Lettura: "Inferiore" in verde vuol dire che questo Reel ha saltato MENO del nostro Reel abituale. Quindi il Reel tipico di dicembre supera il 72% di salti. Windsor aveva letto 52-62% sui #2-#4 il 16/12, dopo poche ore; è la stessa misura (salti nei primi secondi), ma su pochi spettatori. Ipotesi (fiducia media): con più spettatori, e con l'apertura "due personaggi fermi + titolo", i salti sono tornati sopra il 70%.
+- Conseguenza: il tema conta (il #13 ha saltato meno della media e ha avuto più visualizzazioni, e Instagram mette i salti al primo posto tra le cause della copertura), ma **il problema numero 1 resta l'apertura di TUTTI i Reel**. Il copione dice "gancio subito", il primo fotogramma però è ancora una scena ferma: Marco e Sara in piedi, titolo medio, molto blu vuoto.
+
+**Apertura v2 (Regista, dal prossimo Reel; Revisore e Redattore controllano il fotogramma a 0,5 s)**
+1. Nel primo fotogramma il gancio occupa almeno un terzo dello schermo, in GOLD o CREAM su NAVY, massimo 6 parole su 2 righe. Niente titolo piccolo sopra.
+2. Movimento entro 0,3 s: zoom, oggetto che cade o compare, personaggio che reagisce. Mai due personaggi fermi uno accanto all'altro come prima immagine.
+3. La prima frase parla a chi guarda e nomina la sua situazione: "Stai per firmare un mutuo?", "Ti è arrivata la tredicesima?". Non "Mutuo: fisso o variabile?".
+4. Prima della fine del secondo 2 c'è una promessa concreta o una posta in gioco ("Una scelta da 30 anni. Ecco come decidere.").
+5. Prova A/B sulle aperture: per 6 Reel di fila alterna l'apertura "domanda a te" con quella "oggetto in movimento + frase choc vera". Lo Stratega confronta i salti sugli screenshot del lunedì.
+- Obiettivo corretto al 13/1: salti sotto il 65% sui Reel con apertura v2 (dal 72% del migliore di dicembre), visione media sopra 8 s. Il tema "decisioni grosse" resta 4 su 7.
 
 **Obiettivi al 13/1:** follower 50 · media visualizzazioni dei Reel di gennaio sopra 200 · almeno 1 Reel sopra 400 · invii medi ≥ 1 per Reel · visite al profilo ≥ 80 nei 30 giorni.
 
