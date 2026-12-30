@@ -1,6 +1,6 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
-## 30/12/2026 sera (mercoledì) – #18 rata o affitto uscito su IG (senza primo commento), Short YouTube rifiutato: il piano Free ora permette 1 video a settimana; #21 aumento (da lezione) pronto con la prima apertura v2; #20 promosso; Formazione MIT 15.401 (Lo) con 2 idee su casa e soldi fermi; calendario fino al 19/1 con la serie "Mutuo senza paura" e 4 decisioni grosse su 7
+## 30/12/2026 sera (mercoledì) – #18 rata o affitto uscito su IG (senza primo commento), Short YouTube rifiutato: il piano Free ora permette 1 video a settimana; #21 aumento (da lezione) pronto con la prima apertura v2; #20 promosso; Formazione MIT 15.401 (Lo) con 2 idee su casa e soldi fermi; calendario fino al 13/1 con la serie "Mutuo senza paura" e 4 decisioni grosse su 7
 
 **Fatti**
 - **Windsor ancora senza letture (quindicesimo giorno):** get_data Instagram (followers_count) alle 21:5x → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: instagram e youtube, **TikTok non collegato**. Gli unici numeri nuovi sono gli screenshot della dashboard mandati oggi da Gianni (sezione sotto): follower IG **36** al 29/12.
