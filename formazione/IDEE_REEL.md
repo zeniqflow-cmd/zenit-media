@@ -22,6 +22,26 @@ Trascrizione: <link>
 
 ---
 
+## Prima il cuscinetto, poi l'anticipo
+stato: libera
+gancio: Svuoti il conto per l'anticipo? Fermati
+passi: (risposta netta: prima metti da parte il cuscinetto, poi decidi l'anticipo) 1) dividi i risparmi in tre parti: anticipo, spese dell'acquisto (notaio, imposte, eventuale agenzia) e un cuscinetto per gli imprevisti che non si tocca; 2) se dopo il cuscinetto l'anticipo è troppo piccolo, non togliere il cuscinetto: cerca una casa che costa meno o aspetta qualche mese; 3) compra pensando di restarci a lungo: più piccolo è l'anticipo, più un calo dei prezzi si mangia la tua parte se devi vendere presto.
+perché funziona (dalla lezione): nell'esempio del professore (una casa americana da 500.000 dollari), se il prezzo scende del 10% chi ha messo il 20% di anticipo perde metà dei suoi soldi, chi ha messo il 5% perde più di tutto l'anticipo; la banca non perde nulla, perché ha prestato soldi e li rivuole. La leva fa paura solo quando i prezzi possono muoversi molto. In Italia pesa di più: in genere il debito resta anche se la casa vale meno (salvo patto marciano nel contratto, Banca d'Italia). Esempio americano del 2008: dirlo come "un professore del MIT", senza dollari a schermo.
+dato utilizzabile: in generale la banca presta al massimo l'80% del valore della casa stabilito dalla perizia; oltre l'80% chiede più garanzie e spesso applica condizioni meno favorevoli (Banca d'Italia, "Comprare una casa. Il mutuo ipotecario in parole semplici", edizione del 20/8/2026, https://www.bancaditalia.it/pubblicazioni/guide-bi/guida-mutuo/).
+lezione: Present Value Relations, parte III (sessione 4), Andrew Lo, 15.401 Finance Theory I, MIT OpenCourseWare, 2008
+Video: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-iii-of-present-value-relations/
+Trascrizione: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/662ee1eea050b0198db10282f6935656_hyc8h5T76BE.pdf
+
+## I soldi fermi devono battere i prezzi
+stato: libera
+gancio: Soldi fermi sul conto? Comprano sempre meno
+passi: (risposta netta: sul conto tieni solo i soldi che ti servono presto) 1) separa i soldi del mese e il fondo emergenze: restano sul conto, perché lì conta poterli usare subito, non il rendimento; 2) per il resto, metti il tasso netto che ti danno accanto all'inflazione dell'ultimo comunicato ISTAT: se è più basso, quei soldi perdono potere d'acquisto; 3) dai a quei soldi uno scopo e una data (casa tra 5 anni, un corso, la pensione) e solo allora informati su come proteggerli dai prezzi, con costi bassi e senza promesse di guadagno.
+perché funziona (dalla lezione): conta la ricchezza misurata con i prezzi di ciò che compri: se i tuoi soldi salgono del 10% e anche i prezzi salgono del 10%, "non hai fatto progressi". La regola veloce del professore: rendimento reale circa uguale al rendimento meno l'inflazione. È un ragionamento, non uno studio: nessun numero americano da citare. Nessun prodotto, banca o investimento da nominare.
+dato utilizzabile: a novembre 2026 i prezzi al consumo (NIC) sono saliti del 5,4% su base annua (ISTAT, Prezzi al consumo, novembre 2026, 16/12/2026, https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026/). Dire "a novembre", non "ogni anno"; rileggere l'ultimo comunicato il giorno del Reel (a gennaio esce dicembre).
+lezione: Present Value Relations, parte III (sessione 4), Andrew Lo, 15.401 Finance Theory I, MIT OpenCourseWare, 2008
+Video: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/part-iii-of-present-value-relations/
+Trascrizione: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/662ee1eea050b0198db10282f6935656_hyc8h5T76BE.pdf
+
 ## Il tuo prezzo, prima del cartellino
 stato: libera
 gancio: Il primo prezzo che vedi decide per te
@@ -47,7 +67,7 @@ stato: usata
 usata: 2027-01-02 2026-12-30_aumento_stipendio_voce_sara.mp4 (Metodo Zen #21)
 gancio: Ti aumentano lo stipendio? Metà va ai risparmi
 passi: (risposta netta: decidi adesso quanto di ogni aumento metti da parte) 1) prima che arrivi l'aumento (rinnovo del contratto, scatto, nuovo lavoro) decidi la quota da risparmiare, per esempio metà; 2) il giorno in cui lo vedi in busta paga, alza della stessa cifra il bonifico automatico verso il conto dei risparmi; 3) l'altra metà spendila senza sensi di colpa: il tuo tenore di vita sale lo stesso e non senti la rinuncia.
-perché funziona (dalla lezione): in un'azienda negli Stati Uniti (programma "Save More Tomorrow" di Thaler e Benartzi) chi si è impegnato a versare una parte dei futuri aumenti è passato da un risparmio medio del 3,5% al 13,6% dello stipendio in quattro aumenti; chi non ha aderito è rimasto intorno al 6%. Funziona perché l'impegno è per il futuro, la busta paga non scende mai e poi va avanti da solo. Attenzione: i gruppi non erano scelti a caso, quindi dirlo come "in un'azienda americana", non come legge universale.
+perché funziona (dalla lezione): in un'azienda negli Stati Uniti (programma "Save More Tomorrow" di Thaler e Benartzi) chi si è impegnato a versare una parte dei futuri aumenti è passato da un risparmio medio del 3,5% al 13,6% dello stipendio in quattro aumenti; chi non ha aderito è rimasto intorno al 6%. Funziona perché l'impegno è per il futuro, la busta paga non scende mai e poi va avanti da solo. Attenzione: i gruppi non erano scelti a caso, quindi dirlo come "in un'azienda americana", non come legge universale. Nota della Formazione (30/12): nella trascrizione della lezione 23 i numeri 3,5% e 13,6% NON sono detti a voce (il professore dice solo che chi ha aderito ha aumentato "drammaticamente" il risparmio); vengono dallo studio pubblicato di Thaler e Benartzi (2004). Se servono, citarli come "uno studio pubblicato", non come "la lezione".
 dato utilizzabile: nella media del 2025 le retribuzioni contrattuali orarie sono cresciute del 3,1%, contro un'inflazione dell'1,7% (ISTAT, Retribuzioni contrattuali ottobre-dicembre 2025, 29/1/2026, https://www.istat.it/wp-content/uploads/2026/01/Comunicato-OTTOBRE-DICEMBRE-2025.pdf). È una media di tutti i contratti: dire "in media", non "il tuo stipendio".
 lezione: Lecture 23 – Policy with Behavioral Agents, Frank Schilbach, 14.13 Psychology and Economics, MIT OpenCourseWare, 2020
 Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec23-policy-behavior/
