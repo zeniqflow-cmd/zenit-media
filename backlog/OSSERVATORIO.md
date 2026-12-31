@@ -5,6 +5,71 @@ Chi lo usa: il Regista (gancio, ritmo, grafica dei Reel), l'Analista e il Redatt
 Regola: si adattano le TECNICHE (struttura, ritmo, grafica, CTA), mai il testo, le immagini o le idee riconoscibili di un altro creatore.
 Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da noi" con 1-2 adattamenti concreti.
 
+## 31/12/2026 – Due scene uguali, cambia un oggetto
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 3 Short (4 richieste, una respinta per troppo traffico). Apify circa 31 chiamate: quattro ricerche andate in timeout (tre rifatte) e quattro pagine di Banca d'Italia non aperte. Pagine in rotazione: economika___, investitore.efficace, curiosita.lab, chiarapieralli. Le ricerche seguono il calendario: carta revolving e soldi fermi (14-19/1), mutuo (7-9/1). **Due Reel sopra la soglia per i like, e uno parla di soldi.** Nessun numero nuovo sui nostri contenuti: le letture di Windsor sono ferme.
+
+### Video 1 · Instagram · investitore.efficace, 30/12/2026 · https://www.instagram.com/reel/Dhk4JFAhBnW/
+- **Numeri:** 199 like e 8 commenti in 15 ore. La mediana degli altri 6 Reel usciti tra il 28 e il 30/12 è circa 28 like: **circa 7 volte, virale** per una pagina piccola. I numeri assoluti restano bassi.
+- **Copertina (vista):** schermo diviso sopra e sotto. La stessa coppia di omini sposi, due volte: sopra il matrimonio a rate con una torta a quattro piani, sotto quello semplice con una torta piccola. **Cambia un solo oggetto, e si capisce senza leggere.** Fondo blu, dettagli oro.
+- **Didascalia:** apre con il costo degli interessi, poi sposta la domanda su che cosa si vuole tra cinque anni. Parola chiave COPPIA per una guida.
+- **Commenti:** quattro dei cinque leggibili sono la parola chiave. L'unico discorsivo (2 like) contesta il confronto: chi fa il prestito non ha i 30.000 €, l'altro sì. **È un'obiezione giusta:** un confronto regge se le due persone partono uguali.
+- **Perché funziona:** (ipotesi, fiducia media) un debito astratto diventa un oggetto che cresce. Il giorno stesso il suo Reel sul "patto" di coppia, senza confronto né cifra in prima riga, è a 25 like. Il conto torna (30.000 € al 12% in 60 rate = 10.040 € di interessi, rifatto in Python), ma il 12% è un'ipotesi sua.
+- **Attenzione:** omini, blu e oro somigliano già a noi. Niente sposi e niente torta.
+
+### Video 2 · Instagram · economika___, 29/12/2026 · https://www.instagram.com/reel/DhiB19jBrba/
+- **Numeri:** 769 like e 72 commenti in un giorno, 9 ogni 100 like: **non virale**. I commenti però sono quasi quattro volte quelli del suo skipass, che ha cinque volte i suoi like (3.723 e 19).
+- **Copertina (vista):** titolo di giornale sulle coppie che restano insieme per il costo della vita, con lei ritagliata davanti che lo indica.
+- **Didascalia:** una sola domanda, se possiamo ancora permetterci di vivere da soli. Nessuna parola chiave.
+- **Commenti:** discussione vera, con esperienze di single, coppie e figli a casa dei genitori; anche qualche tono amaro.
+- **Perché funziona:** (ipotesi, fiducia media) la domanda tocca una paura concreta dei giovani e non serve sapere niente. **Da non usare:** la percentuale del titolo e le cifre nei commenti, non verificate.
+
+### Video 3 · Instagram · curiosita.lab (animazione, non di finanza), 30/12/2026 · https://www.instagram.com/reel/DhkjgtpNHRV/
+- **Numeri:** circa 31.300 like e 409 commenti in 18 ore. La mediana degli altri 9 Reel recenti è circa 3.050: **circa 10 volte, virale.** Con cautela: ieri, con un altro gruppo di Reel, la mediana era circa 17.600. Questa pagina fa o 30.000 o 2.000, quindi la soglia balla.
+- **Copertina (vista):** camera da letto blu di notte, una persona che dorme e il cane sveglio ai suoi piedi con uno scudo sopra. Sottotitolo su un lavoro "pericoloso", ultima parola in grassetto.
+- **Didascalia:** perché il cane dorme ai tuoi piedi con il muso verso la porta?
+- **Commenti:** ognuno racconta il proprio cane, spesso per smentire il video ridendo.
+- **Perché funziona:** (ipotesi, fiducia media) dà un motivo nascosto a un gesto che vedi ogni giorno, e chi guarda risponde "il mio invece…". Il Reel sulle patatine (30/12) è a 2.965 like e 16 commenti in 9 ore: curioso, ma nessuno ha una storia propria da raccontare.
+
+### Video 4 · YouTube Shorts · avvocato Angelo Greco, data non visibile · https://www.youtube.com/shorts/1XFWXqbl6ck
+- **Posizione:** secondo risultato per "carta revolving", il tema previsto per il 14-19/1. Il primo (KDEV9Wjh1eI) è di uno studio che vende aiuto a chi ha debiti: non un modello.
+- **Visto da Gemini:** circa 1 minuto e 44, sottotitoli gialli, immagini di repertorio, un cambio ogni 10-15 secondi. Copertina non guardata.
+- **Struttura:** apre con una premessa e la definizione della carta; a metà spiega l'addebito; chiude con l'invito a controllare il TAEG. Nessuna fonte a schermo.
+- **Per noi:** spiega che cos'è, non che cosa succede a chi paga poco al mese. Il nostro gancio parte da lì. (Fatto sulla struttura; che lo spazio sia libero è un'ipotesi, fiducia bassa: due soli risultati.)
+
+### Video 5 · TikTok · daniele.langella8, 19/12/2026 (data dall'ID) · https://www.tiktok.com/@daniele.langella8/video/7720988676854959399
+- **Cosa si legge (solo Google):** il titolo promette un mutuo al 100% senza anticipo fino al 2029 e parla del Fondo Consap. Video non visibile: non deduciamo altro.
+- **Segnale:** è il primo risultato per "mutuo prima casa giovani anticipo 2027", quindi il tema gira. Gli altri due sono più vecchi. Non lo aggiungiamo alla lista: non sappiamo che cosa propone.
+- **Da non usare così com'è:** vedi la nota Consap qui sotto.
+
+**Note dalle pagine in lista:** economika___: skipass da circa 2.700 a 3.723 like in due giorni; contro la mediana stimata il 25/12 (circa 1.100) **ora supera la soglia**, ma l'abbiamo già analizzato il 29/12. curiosita.lab: corvo da 18.100 a circa 28.000 like e 325 commenti. chiarapieralli: LOTTERIA da 298 e 108 a 867 like e 351 commenti; il Reel nuovo sui soldi da parte senza uno scopo (DhlLx7fHmGO, senza parola chiave) è a 157 like e 1 commento in 12 ore. **Con parola chiave centinaia di commenti, senza quasi zero** (due Reel, fiducia bassa). investitore.efficace: gli altri tra 9 e 59 like. Soldi fermi su YouTube: vqt4FUbLeLo (quasi 3 minuti, logo ioinvesto secondo Gemini) arriva al punto a 19 s e parla di prodotti; Zz040Ahzk6k è una scheda ferma di 5 secondi con una decina di cifre. **I due usano inflazioni diverse (2,4% e 5,4%):** se facciamo quel Reel, vale solo l'ultimo comunicato ISTAT riletto il giorno. Revolving su Instagram: solo una consulente americana e una banca indiana. Revolving su TikTok: solo video dal 2023 al 2025.
+
+**Fonti primarie lette oggi (con apify--web-fetch):**
+- **Banca d'Italia, credito revolving: base verificata per il Reel del 14-19/1.** Rate basse allungano la durata e aumentano il totale degli interessi. L'importo della rata concordata si può sempre modificare (l'alternativa è un piano già fissato). Spesso i tassi sono più alti che in altri finanziamenti. Il TAEG è il costo totale annuo e sta nel foglio informativo e nel modulo SECCI. Se paghi "a saldo", rimborsi senza interessi. https://economiapertutti.bancaditalia.it/aree-tematiche/prestiti/credito-revolving/index.html
+- **Consap, Fondo Prima Casa (pagina aggiornata il 23/10/2026): attenzione per "Mutuo senza paura", 7-9/1.** La garanzia più alta è indicata **fino al 31/12/2027, non al 2029**. La proroga al 2029 risulta nel disegno di legge di Bilancio 2027 (solo stampa specializzata, per esempio Ipsoa); **non ho trovato la prova dell'approvazione definitiva.** Il Regista rilegga Consap e Gazzetta Ufficiale il giorno. Da dire sempre: è una garanzia, non un regalo; decide la banca; se non paghi, il Fondo chiede i soldi a te. https://www.consap.it/fondo-prima-casa/
+
+**Cosa cambia tra le piattaforme (oggi):** su Instagram funzionano un confronto da capire in un colpo d'occhio e una domanda sulla propria vita; su YouTube, per la revolving, spiegazioni lunghe che partono dalla definizione; su TikTok la promessa sta tutta nel titolo.
+
+### Da provare da noi
+1. **NUOVO · Carta revolving (settimana 14-19/1, già nelle idee dello Stratega): il debito diventa una strada (Regista; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube se è il video della settimana).** Dal Video 1 prendiamo solo il principio: due situazioni identiche, un solo oggetto che cambia. Per evitare l'obiezione, Marco e Sara partono **con lo stesso debito e lo stesso tasso**.
+   - **Scena 0:** Marco e Sara con lo stesso zaino pesante, all'inizio di due strade: quella di Marco non finisce mai, quella di Sara ha il traguardo GOLD vicino. Gancio: **"Rata più bassa? Il debito dura di più."** (8 parole).
+   - **Risposta netta entro 3 s,** Sara: "Rata piccola, strada lunga: paghi più interessi."
+   - **3 passi:** 1) Guarda: cerca il TAEG nei documenti della carta. 2) Alza: chiedi di aumentare la rata, se il bilancio lo permette. 3) Confronta: prima di riusarla, controlla se c'è un'alternativa meno cara.
+   - **Rilancio a 13-16 s:** "Ma attenzione: ogni rata pagata ti ridà credito da spendere."
+   - **Nessun numero a schermo.** Fonte in piccolo: Banca d'Italia. Nessuna banca nominata, nessun giudizio su chi ha debiti.
+   - **Chiusura:** "Commenta ZEN con il TAEG della tua carta: ti rispondo con il costo indicativo di 1.000 € in un anno", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." Conto in Python: TAEG per 1.000 €, se il debito resta fermo un anno. **Mai chiedere quanto debito ha una persona.**
+   - **Didascalia, riga 3:** "La tua carta è A SALDO o A RATE? Se non lo sai, scrivi BOH".
+   - **Misura (Stratega):** visualizzazioni a 3 giorni contro la media dei nostri (circa 175 al 29/12), dagli screenshot della dashboard; commenti contati a parte.
+2. **NUOVO · Casa per i giovani: la prova prima di uscire di casa (Stratega per la data, io direi un giorno libero dal 14/1; Regista; Redattore per la didascalia; Instagram).** Dal Video 2 prendiamo il tema e la domanda, non la percentuale né le coppie in crisi. Non spieghiamo se si può: diamo un modo per scoprirlo.
+   - **Scena 0:** Marco sulla porta di casa con uno scatolone e un piede già fuori; Sara gli mostra un calendario. Gancio: **"Vuoi vivere da solo? Prima fai questa prova."** (8 parole).
+   - **Risposta netta entro 3 s,** Sara: "Per tre mesi, paga l'affitto a te stesso."
+   - **3 passi:** 1) Somma: l'affitto che hai in mente più le spese di casa. 2) Sposta: metti da parte quella cifra il giorno dello stipendio, togliendo quello che già dai in casa. 3) Guarda: arrivi a fine mese senza riprenderla?
+   - **Rilancio a 13-16 s:** "E se non ci arrivi? Meglio scoprirlo adesso che con un contratto firmato."
+   - **Finale:** Marco ha i mesi della prova da parte, utili per le prime spese. Unico numero a schermo: 3 mesi. È una regola nostra, non di una fonte: dirlo come "prova", mai come garanzia.
+   - **Chiusura:** "Commenta ZEN con l'affitto che hai in mente: ti rispondo con quanto avresti da parte dopo la prova", regalo PDF con il foglio dei tre mesi, "Esempio didattico. Non è consulenza finanziaria." Conto in Python: affitto per 3.
+   - **Didascalia:** riga 2 "Mandalo a chi sta cercando casa"; riga 3 "Vivi DA SOLO, IN DUE o CON I TUOI?" (niente giudizi su chi resta a casa).
+   - **Misura (Stratega):** risposte alla riga 3 e invii, dagli screenshot della dashboard, contro gli altri Reel della settimana.
+
 ## 30/12/2026 – Una domanda che divide, un'attesa da spiegare
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify circa 33 chiamate, una andata in timeout e rifatta. Pagine in rotazione: chiarapieralli, curiosita.lab, michelemadonnareal, startingfinance. Le ricerche seguono il calendario: coppia (4/1), bonus luce e gas (11/1), carta persa (12/1), coinquilini (13-19/1). **Un solo Reel nuovo utile è virale per la nostra soglia, e lo è per i commenti.** Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
@@ -261,63 +326,3 @@ Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da
    - **Didascalia, riga 3:** "Voi dividete a metà (A) o in proporzione (B)?" Nessun numero nel video.
    - **Misura (Stratega):** condivisioni e commenti A o B ogni 100 persone raggiunte, contro la mediana degli altri Reel, appena Windsor legge.
 - **CONFERMA, non una novità · "Proposito 2027 con l'AI":** il Video 4 apre con la stessa idea dello spunto del Redattore, un obiettivo senza cifra e senza data non è un piano. Il nostro spazio è il conto fatto con l'AI e la risposta personale, senza niente da vendere.
-
-## 26/12/2026 – L'errore subito, poi la risposta netta
-
-**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 25 chiamate, una andata in timeout (YouTube, "aumento di stipendio") e rifatta con altre parole. Pagine in rotazione: curiosita.lab (4 Reel letti), michelemadonnareal (3), startingfinance (2), pecuniami, investitore.efficace ed economika___ (1 ciascuna). Le ricerche seguono il calendario: #20 carte regalo (1/1) e aumento di stipendio (2/1). **Per il secondo giorno di fila nessun Reel nuovo supera la soglia di virale (3 volte la mediana o 30 commenti ogni 100 like):** a Natale le pagine pubblicano poco. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
-
-### Video 1 · Instagram · curiosita.lab (animazione, non di finanza), 24/12/2026 · https://www.instagram.com/reel/DhU6RfKtDsO/
-- **Numeri:** 6.581 like e 35 commenti in circa un giorno e mezzo. Mediana dei 7 Reel della pagina di cui abbiamo i numeri: circa 2.800 like. **Circa 2,3 volte, sotto la soglia.**
-- **Copertina (vista):** mare dall'alto, un omino che nuota verso la riva, le frecce azzurre della corrente che lo spingono al largo e una freccia rosa nella direzione in cui vuole andare. Sottotitolo: "non **nuotare**". **L'errore istintivo è disegnato, e il testo lo vieta.**
-- **Didascalia:** una domanda che mette alla prova, "Sapresti cosa fare se…?". Nessuna parola chiave.
-- **Commenti:** racconti personali di chi ci è passato; il più votato ha 118 like.
-- **Perché funziona:** (ipotesi, fiducia media) lo spettatore riconosce quello che farebbe lui, scopre che è sbagliato e resta per sapere cosa fare.
-
-### Video 2 · Instagram · curiosita.lab, 25/12/2026 · https://www.instagram.com/reel/DhXk4y0NaPT/
-- **Numeri:** 2.352 like e 26 commenti in 19 ore, nella media della pagina. Un altro Reel con la stessa formula (autostrada, chi ha più torto?, 24/12) ha solo 263 like ma 23 commenti: **circa 9 ogni 100 like, contro 1 di questo e 0,5 del Video 1**.
-- **Copertina (vista):** chi solleva pesi e chi corre sul tapis roulant, uno accanto all'altro nella stessa palestra. Nessun testo.
-- **Commenti:** quasi tutti prendono una parte o rispondono "tutti e due"; una battuta ha 36 like.
-- **Perché funziona:** (ipotesi, fiducia media) due scelte difendibili fanno rispondere anche chi non è esperto. Fa discutere più di quanto faccia mettere like.
-
-### Video 3 · Instagram · startingfinance, 25/12/2026 · https://www.instagram.com/reel/DhXsjvitsGb/
-- **Numeri:** 417 like e 15 commenti in 18 ore: **non virale** (altri cinque Reel recenti della pagina stanno tra 514 e 7.976 like). Lo teniamo per i commenti.
-- **Copertina (vista):** fondo corallo, tre schede bianche identiche con una cifra enorme e una città sotto; lui piccolo in basso con il microfono.
-- **Didascalia:** solo una domanda, "Quanto hai speso per tornare a casa questo Natale?".
-- **Commenti:** almeno quattro persone scrivono **la propria cifra**, da 30 a 500 €, senza ricevere niente in cambio. Altri danno la soluzione: comprare a settembre.
-- **Confronto:** il 24/12 la domanda sulla spesa per i regali (quifinanza) aveva 1 commento. (Ipotesi, fiducia bassa: pagine di dimensioni diverse) qui la spesa è una sola, recente e facile da ricordare, e le cifre in copertina invitano a confrontarsi.
-- **Da non usare:** i prezzi dei voli e le percentuali citate nei commenti, non verificati.
-
-### Video 4 · YouTube Shorts · Soldi Smart (canale nuovo nella lista), data non visibile · https://www.youtube.com/shorts/BW9J0cdwJCU
-- **Posizione:** primo e unico risultato per "carta regalo scadenza", il tema del nostro #20.
-- **Visto da Gemini:** 44 secondi, schede beige su fondo scuro, solo oggetti disegnati (carta, bilancia, scala graduata), un taglio ogni 2-4 secondi.
-- **Struttura, vicina alla nostra:** domanda a 0 s (carta scaduta, soldi persi?), **risposta netta a 4-5 s** ("quasi sempre sì"), rilancio a 20 s con le eccezioni, "Salva il video!" a 40 s.
-- **Cosa manca:** nessun personaggio e nessuna domanda a chi guarda. È il nostro spazio.
-- **Da non usare finché non letto sulla fonte ufficiale:** che in Italia non esista una durata minima per legge, le eccezioni, i 10 anni e gli articoli di legge che cita.
-
-### Video 5 · TikTok · larivincitadelrisparmio, 7/11/2026 (data dall'ID) · https://www.tiktok.com/@larivincitadelrisparmio/video/7705342424586997025
-- **Cosa si legge (solo Google):** una domanda aperta su come ce la passiamo con soldi e stipendio. Video non visibile: non deduciamo altro.
-- **Segnale debole:** è il primo risultato per "aumento stipendio", ma ha **49 giorni, oltre il nostro limite di 30**. Gli altri due sono del 2024 e di aprile 2026. Oggi su TikTok non ho trovato nessun creator italiano che parli di come dividere un aumento. Fiducia bassa: Google vede solo una parte di TikTok.
-
-**Note dalle pagine in lista:** pecuniami: sesto giro senza Reel nuovi, **tolta dalla lista**. michelemadonnareal: auguri 10 like, cenone 7, piano per il 2027 sponsorizzato 2 like e 2 commenti (supera la soglia dei commenti solo sulla carta: numeri troppo piccoli); il picco resta la notizia sulla Cassazione. startingfinance: il caffè al banco è salito da 1.590 a 1.991 like. investitore.efficace: il piano di coppia è passato da 49 a 83 like. economika___: like nascosti, nessun elenco di Reel. YouTube, "aumento stipendio": un video di 96 secondi sugli stipendi italiani che valgono meno (EvUhkpw068M), con la fonte (Rapporto Censis) scritta a schermo; cifre **da non usare** finché non lette sul rapporto.
-
-**Una fonte utile per il #20:** l'Autorità Garante della Concorrenza e del Mercato (AGCM) ha pubblicato il 10/12 un Reel sulle carte regalo, https://www.instagram.com/reel/Dgw9BJXk8dm/. La didascalia, letta oggi, invita a fare attenzione alle **scadenze nascoste** e alle **limitazioni d'uso**. Si può citare solo per questo. Sul sito agcm.it non ho trovato una pagina corrispondente.
-
-**Cosa cambia tra le piattaforme (oggi):** Instagram = domanda che mette alla prova o fa scegliere; YouTube = domanda da ricerca con risposta entro 5 secondi e "salva"; TikTok = nessun segnale recente sui nostri temi.
-
-### Da provare da noi
-1. **NUOVO · Metodo Zen #20 carte regalo (1/1): il gesto sbagliato nel primo fotogramma (Regista il 29/12; Redattore per la didascalia; Instagram e YouTube).** Dal Video 1 prendiamo solo il principio: si vede l'errore che farebbero tutti, e viene fermato. Niente mare, frecce o frasi loro.
-   - **Scena 0:** Marco infila una carta regalo in un cassetto già pieno; una X GOLD lo ferma. Gancio detto e scritto: **"Carta regalo nel cassetto? Rischi di perderla."** (7 parole).
-   - **Risposta netta entro 3 s,** Sara: "Segna oggi la scadenza."
-   - **3 passi (dallo spunto del Redattore del 25/12):** 1) Fotografa: carta, importo e scadenza. 2) Segna: un promemoria un mese prima. 3) Usa: per una cosa che avresti comprato comunque.
-   - **Rilancio a 13-16 s:** "E se la scadenza non c'è? Cercala nelle condizioni del negozio."
-   - **Chiusura:** "Commenta ZEN con la scadenza più vicina: ti dico quando mettere il promemoria", regalo PDF con la tabella delle carte da compilare, "Esempio didattico. Non è consulenza finanziaria."
-   - **Mai dire** che una carta scaduta è sempre persa o che la legge non fissa una durata.
-   - **Scelta per lo Stratega:** questo gancio al posto di "Carte regalo: scadono prima di quanto pensi", che afferma una cosa non dimostrata. **Misura:** skip nei primi 3 s e salvataggi contro la mediana degli altri Reel, appena Windsor legge.
-2. **NUOVO · Aumento di stipendio, da lezione MIT (2/1): una domanda a due fazioni che finisce in pareggio (Regista il 30/12; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube).** Dal Video 2 prendiamo la scelta tra due risposte difendibili. Non è l'intervista doppia già proposta il 19/12: qui c'è una sola scena.
-   - **Scena 0:** una busta paga con una fetta GOLD in più; Marco e Sara la tirano ciascuno dalla sua parte. Gancio: **"Aumento: lo risparmi o te lo godi?"** (7 parole).
-   - **Risposta netta entro 3 s,** Sara: "Tutti e due: decidi prima come dividerlo." La fetta si taglia in due, metà NAVY e metà SAGE.
-   - **3 passi (da IDEE_REEL.md):** 1) Decidi la quota prima che arrivi, per esempio metà. 2) Alza il bonifico automatico il giorno in cui lo vedi in busta paga. 3) Goditi il resto senza sensi di colpa.
-   - **Rilancio a metà:** "E se è già arrivato? Alza il bonifico adesso."
-   - **Chiusura:** "Commenta ZEN con il tuo aumento al mese: ti dico come dividerlo", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." La risposta è un calcolo a metà fatto in Python, chiamato "punto di partenza".
-   - **Didascalia, riga 3:** "A lo metti via, B te lo godi". Lo studio americano resta in didascalia, con i limiti scritti in IDEE_REEL.md.
-   - **Misura (Stratega):** commenti con A o B e commenti con una cifra, ogni 100 persone raggiunte, contro il #16, appena Windsor legge.

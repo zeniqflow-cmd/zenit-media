@@ -2,6 +2,66 @@
 
 Le sezioni più recenti sono in cima.
 
+## 26/12/2026 – L'errore subito, poi la risposta netta
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 25 chiamate, una andata in timeout (YouTube, "aumento di stipendio") e rifatta con altre parole. Pagine in rotazione: curiosita.lab (4 Reel letti), michelemadonnareal (3), startingfinance (2), pecuniami, investitore.efficace ed economika___ (1 ciascuna). Le ricerche seguono il calendario: #20 carte regalo (1/1) e aumento di stipendio (2/1). **Per il secondo giorno di fila nessun Reel nuovo supera la soglia di virale (3 volte la mediana o 30 commenti ogni 100 like):** a Natale le pagine pubblicano poco. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
+
+### Video 1 · Instagram · curiosita.lab (animazione, non di finanza), 24/12/2026 · https://www.instagram.com/reel/DhU6RfKtDsO/
+- **Numeri:** 6.581 like e 35 commenti in circa un giorno e mezzo. Mediana dei 7 Reel della pagina di cui abbiamo i numeri: circa 2.800 like. **Circa 2,3 volte, sotto la soglia.**
+- **Copertina (vista):** mare dall'alto, un omino che nuota verso la riva, le frecce azzurre della corrente che lo spingono al largo e una freccia rosa nella direzione in cui vuole andare. Sottotitolo: "non **nuotare**". **L'errore istintivo è disegnato, e il testo lo vieta.**
+- **Didascalia:** una domanda che mette alla prova, "Sapresti cosa fare se…?". Nessuna parola chiave.
+- **Commenti:** racconti personali di chi ci è passato; il più votato ha 118 like.
+- **Perché funziona:** (ipotesi, fiducia media) lo spettatore riconosce quello che farebbe lui, scopre che è sbagliato e resta per sapere cosa fare.
+
+### Video 2 · Instagram · curiosita.lab, 25/12/2026 · https://www.instagram.com/reel/DhXk4y0NaPT/
+- **Numeri:** 2.352 like e 26 commenti in 19 ore, nella media della pagina. Un altro Reel con la stessa formula (autostrada, chi ha più torto?, 24/12) ha solo 263 like ma 23 commenti: **circa 9 ogni 100 like, contro 1 di questo e 0,5 del Video 1**.
+- **Copertina (vista):** chi solleva pesi e chi corre sul tapis roulant, uno accanto all'altro nella stessa palestra. Nessun testo.
+- **Commenti:** quasi tutti prendono una parte o rispondono "tutti e due"; una battuta ha 36 like.
+- **Perché funziona:** (ipotesi, fiducia media) due scelte difendibili fanno rispondere anche chi non è esperto. Fa discutere più di quanto faccia mettere like.
+
+### Video 3 · Instagram · startingfinance, 25/12/2026 · https://www.instagram.com/reel/DhXsjvitsGb/
+- **Numeri:** 417 like e 15 commenti in 18 ore: **non virale** (altri cinque Reel recenti della pagina stanno tra 514 e 7.976 like). Lo teniamo per i commenti.
+- **Copertina (vista):** fondo corallo, tre schede bianche identiche con una cifra enorme e una città sotto; lui piccolo in basso con il microfono.
+- **Didascalia:** solo una domanda, "Quanto hai speso per tornare a casa questo Natale?".
+- **Commenti:** almeno quattro persone scrivono **la propria cifra**, da 30 a 500 €, senza ricevere niente in cambio. Altri danno la soluzione: comprare a settembre.
+- **Confronto:** il 24/12 la domanda sulla spesa per i regali (quifinanza) aveva 1 commento. (Ipotesi, fiducia bassa: pagine di dimensioni diverse) qui la spesa è una sola, recente e facile da ricordare, e le cifre in copertina invitano a confrontarsi.
+- **Da non usare:** i prezzi dei voli e le percentuali citate nei commenti, non verificati.
+
+### Video 4 · YouTube Shorts · Soldi Smart (canale nuovo nella lista), data non visibile · https://www.youtube.com/shorts/BW9J0cdwJCU
+- **Posizione:** primo e unico risultato per "carta regalo scadenza", il tema del nostro #20.
+- **Visto da Gemini:** 44 secondi, schede beige su fondo scuro, solo oggetti disegnati (carta, bilancia, scala graduata), un taglio ogni 2-4 secondi.
+- **Struttura, vicina alla nostra:** domanda a 0 s (carta scaduta, soldi persi?), **risposta netta a 4-5 s** ("quasi sempre sì"), rilancio a 20 s con le eccezioni, "Salva il video!" a 40 s.
+- **Cosa manca:** nessun personaggio e nessuna domanda a chi guarda. È il nostro spazio.
+- **Da non usare finché non letto sulla fonte ufficiale:** che in Italia non esista una durata minima per legge, le eccezioni, i 10 anni e gli articoli di legge che cita.
+
+### Video 5 · TikTok · larivincitadelrisparmio, 7/11/2026 (data dall'ID) · https://www.tiktok.com/@larivincitadelrisparmio/video/7705342424586997025
+- **Cosa si legge (solo Google):** una domanda aperta su come ce la passiamo con soldi e stipendio. Video non visibile: non deduciamo altro.
+- **Segnale debole:** è il primo risultato per "aumento stipendio", ma ha **49 giorni, oltre il nostro limite di 30**. Gli altri due sono del 2024 e di aprile 2026. Oggi su TikTok non ho trovato nessun creator italiano che parli di come dividere un aumento. Fiducia bassa: Google vede solo una parte di TikTok.
+
+**Note dalle pagine in lista:** pecuniami: sesto giro senza Reel nuovi, **tolta dalla lista**. michelemadonnareal: auguri 10 like, cenone 7, piano per il 2027 sponsorizzato 2 like e 2 commenti (supera la soglia dei commenti solo sulla carta: numeri troppo piccoli); il picco resta la notizia sulla Cassazione. startingfinance: il caffè al banco è salito da 1.590 a 1.991 like. investitore.efficace: il piano di coppia è passato da 49 a 83 like. economika___: like nascosti, nessun elenco di Reel. YouTube, "aumento stipendio": un video di 96 secondi sugli stipendi italiani che valgono meno (EvUhkpw068M), con la fonte (Rapporto Censis) scritta a schermo; cifre **da non usare** finché non lette sul rapporto.
+
+**Una fonte utile per il #20:** l'Autorità Garante della Concorrenza e del Mercato (AGCM) ha pubblicato il 10/12 un Reel sulle carte regalo, https://www.instagram.com/reel/Dgw9BJXk8dm/. La didascalia, letta oggi, invita a fare attenzione alle **scadenze nascoste** e alle **limitazioni d'uso**. Si può citare solo per questo. Sul sito agcm.it non ho trovato una pagina corrispondente.
+
+**Cosa cambia tra le piattaforme (oggi):** Instagram = domanda che mette alla prova o fa scegliere; YouTube = domanda da ricerca con risposta entro 5 secondi e "salva"; TikTok = nessun segnale recente sui nostri temi.
+
+### Da provare da noi
+1. **NUOVO · Metodo Zen #20 carte regalo (1/1): il gesto sbagliato nel primo fotogramma (Regista il 29/12; Redattore per la didascalia; Instagram e YouTube).** Dal Video 1 prendiamo solo il principio: si vede l'errore che farebbero tutti, e viene fermato. Niente mare, frecce o frasi loro.
+   - **Scena 0:** Marco infila una carta regalo in un cassetto già pieno; una X GOLD lo ferma. Gancio detto e scritto: **"Carta regalo nel cassetto? Rischi di perderla."** (7 parole).
+   - **Risposta netta entro 3 s,** Sara: "Segna oggi la scadenza."
+   - **3 passi (dallo spunto del Redattore del 25/12):** 1) Fotografa: carta, importo e scadenza. 2) Segna: un promemoria un mese prima. 3) Usa: per una cosa che avresti comprato comunque.
+   - **Rilancio a 13-16 s:** "E se la scadenza non c'è? Cercala nelle condizioni del negozio."
+   - **Chiusura:** "Commenta ZEN con la scadenza più vicina: ti dico quando mettere il promemoria", regalo PDF con la tabella delle carte da compilare, "Esempio didattico. Non è consulenza finanziaria."
+   - **Mai dire** che una carta scaduta è sempre persa o che la legge non fissa una durata.
+   - **Scelta per lo Stratega:** questo gancio al posto di "Carte regalo: scadono prima di quanto pensi", che afferma una cosa non dimostrata. **Misura:** skip nei primi 3 s e salvataggi contro la mediana degli altri Reel, appena Windsor legge.
+2. **NUOVO · Aumento di stipendio, da lezione MIT (2/1): una domanda a due fazioni che finisce in pareggio (Regista il 30/12; Redattore per la didascalia; Community per le risposte; Instagram, poi YouTube).** Dal Video 2 prendiamo la scelta tra due risposte difendibili. Non è l'intervista doppia già proposta il 19/12: qui c'è una sola scena.
+   - **Scena 0:** una busta paga con una fetta GOLD in più; Marco e Sara la tirano ciascuno dalla sua parte. Gancio: **"Aumento: lo risparmi o te lo godi?"** (7 parole).
+   - **Risposta netta entro 3 s,** Sara: "Tutti e due: decidi prima come dividerlo." La fetta si taglia in due, metà NAVY e metà SAGE.
+   - **3 passi (da IDEE_REEL.md):** 1) Decidi la quota prima che arrivi, per esempio metà. 2) Alza il bonifico automatico il giorno in cui lo vedi in busta paga. 3) Goditi il resto senza sensi di colpa.
+   - **Rilancio a metà:** "E se è già arrivato? Alza il bonifico adesso."
+   - **Chiusura:** "Commenta ZEN con il tuo aumento al mese: ti dico come dividerlo", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." La risposta è un calcolo a metà fatto in Python, chiamato "punto di partenza".
+   - **Didascalia, riga 3:** "A lo metti via, B te lo godi". Lo studio americano resta in didascalia, con i limiti scritti in IDEE_REEL.md.
+   - **Misura (Stratega):** commenti con A o B e commenti con una cifra, ogni 100 persone raggiunte, contro il #16, appena Windsor legge.
+
 ## 25/12/2026 – Due fazioni e battute, niente spiegazioni
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (3 richieste, una respinta per troppo traffico). Apify 28 chiamate; una ricerca TikTok sui soldi ricevuti a Natale è andata in timeout e l'ho rifatta con altre parole. Pagine in rotazione: economika___ (5 Reel letti), curiosita.lab (3), startingfinance (2), investitore.efficace (2), giadas_pretties (1), michelemadonnareal (1). Le ricerche seguono il calendario: #16 palestra (28/12, il Regista lo prepara oggi) e #19 soldi regalati (31/12). **Oggi nessun Reel nuovo supera la nostra soglia di virale (3 volte la mediana):** i due di Instagram sono i più forti trovati, non virali accertati. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
