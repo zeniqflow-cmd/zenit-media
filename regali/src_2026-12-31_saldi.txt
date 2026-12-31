@@ -1,0 +1,44 @@
+La lista dei saldi
+Il Metodo Zen #22 "Fotografa, Scrivi, Confronta" da compilare prima di vedere gli sconti. Ti bastano 10 minuti. @zeni_thdigital, gennaio 2027.
+
+## La regola in una riga
+- Prima dei saldi scrivi il tuo massimo: davanti al cartellino conta quel numero, non lo sconto.
+
+## Passo 1: Fotografa (oggi)
+- [ ] Ho scelto al massimo tre cose che mi servono davvero
+- [ ] Ho fotografato il cartellino, o salvato la pagina del sito, con il prezzo di oggi
+- [ ] Nella foto si leggono il modello e il prezzo
+
+## Passo 2: Scrivi (quanto vale per te, al massimo)
+
+| Cosa mi serve | Oggi | Massimo | Ai saldi |
+| Esempio: giacca | 80 € | 55 € | 60 € |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+- Nell'esempio la giacca costa 20 € in meno, ma supera ancora il massimo di 5 €: per ora aspetti.
+
+## Passo 3: Confronta (ai saldi)
+- [ ] Il prezzo scontato è uguale o più basso del mio massimo
+- [ ] È la cosa della mia lista, non una simile
+- [ ] Se voglio alzare il mio massimo, lo decido domani e non davanti al cartellino
+
+## Il prezzo barrato: che cosa controllare
+- Di regola il prezzo precedente è il più basso applicato a tutti i clienti nei 30 giorni prima, in quel negozio o su quel sito.
+- Se nella tua foto recente c'è un prezzo più basso di quello barrato, mostrala e chiedi spiegazioni con gentilezza.
+- Ci sono eccezioni: per esempio gli sconti riservati a chi ha la tessera, alcuni alimenti che scadono presto e gli sconti che aumentano durante la stessa campagna.
+- Fonte: Ministero delle Imprese e del Made in Italy, domande frequenti sugli annunci di riduzione di prezzo (lette il 31/12/2026).
+- Pagina: https://www.mimit.gov.it/it/assistenza/domande-frequenti/annunci-di-riduzione-di-prezzo-domande-frequenti-faq
+
+## Perché può funzionare
+- La lezione racconta uno studio negli Stati Uniti con studenti del MIT: pensare a un numero casuale, prima di fare un'offerta, cambiava quanto erano disposti a pagare.
+- Il primo numero che vedi può fare da metro. Se il primo è il tuo, il cartellino pesa meno.
+- Attenzione: è uno studio su un gruppo di studenti, quindi il risultato non vale per forza per tutti.
+
+## Vuoi approfondire? La lezione originale
+- Lecture 20, Malleability and Inaccessibility of Preferences, Frank Schilbach, corso 14.13 Psychology and Economics, MIT OpenCourseWare (2020).
+- Video: https://ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/resources/lec20-malleability-pref
+- Trascrizione: https://www.ocw.mit.edu/courses/14-13-psychology-and-economics-spring-2020/3bcbb538917567123357fa0e4a11daf0_Z0vdSf8m13k.pdf
+
+Metodo didattico per organizzare le spese: non indica negozi, marchi né prodotti. Esempio didattico. Non è consulenza finanziaria.

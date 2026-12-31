@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.51,
+  6.43,
+  8.74,
+  11.48,
+  17.93,
+  20.87,
+  24.65,
+  29.35
+ ],
+ "subs": [
+  [
+   0.0,
+   2.26,
+   "Il prezzo barrato decide per te."
+  ],
+  [
+   2.26,
+   4.51,
+   "Prima dei saldi, scrivi il tuo massimo."
+  ],
+  [
+   4.51,
+   6.43,
+   "Vai con la lista, o vai a vedere?"
+  ],
+  [
+   6.43,
+   8.74,
+   "Uno: fotografa oggi il prezzo pieno."
+  ],
+  [
+   8.74,
+   11.48,
+   "Due: scrivi quanto vale per te, al massimo."
+  ],
+  [
+   11.48,
+   15.95,
+   "Ma attenzione: di regola il barrato è il prezzo più basso degli ultimi trenta giorni."
+  ],
+  [
+   15.95,
+   17.93,
+   "Nella foto è più basso? Chiedi perché."
+  ],
+  [
+   17.93,
+   20.87,
+   "Tre: confronta con il tuo numero, non con lo sconto."
+  ],
+  [
+   20.87,
+   22.67,
+   "Marco torna con tre cose in più."
+  ],
+  [
+   22.67,
+   24.65,
+   "Sara prende solo quella che voleva."
+  ],
+  [
+   24.65,
+   26.35,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   26.35,
+   29.35,
+   "Commenta ZEN con i due prezzi: ti dico quanto risparmi."
+  ]
+ ],
+ "b1": [
+  2.26,
+  0.96,
+  1.155,
+  1.37,
+  4.47,
+  1.47,
+  1.8,
+  1.7
+ ],
+ "b2": [
+  3.383,
+  1.44,
+  1.732,
+  2.055,
+  4.838,
+  2.205,
+  2.835,
+  3.525
+ ],
+ "frasi": [
+  [
+   "Il prezzo barrato decide per te.",
+   2.18
+  ],
+  [
+   "Prima dei saldi, scrivi il tuo massimo.",
+   2.13
+  ],
+  [
+   "Vai con la lista, o vai a vedere?",
+   1.8
+  ],
+  [
+   "Uno: fotografa oggi il prezzo pieno.",
+   2.19
+  ],
+  [
+   "Due: scrivi quanto vale per te, al massimo.",
+   2.62
+  ],
+  [
+   "Ma attenzione: di regola il barrato è il prezzo più basso degli ultimi trenta giorni.",
+   4.39
+  ],
+  [
+   "Nella foto è più basso? Chiedi perché.",
+   1.86
+  ],
+  [
+   "Tre: confronta con il tuo numero, non con lo sconto.",
+   2.82
+  ],
+  [
+   "Marco torna con tre cose in più.",
+   1.72
+  ],
+  [
+   "Sara prende solo quella che voleva.",
+   1.86
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.62
+  ],
+  [
+   "Commenta ZEN con i due prezzi: ti dico quanto risparmi.",
+   2.88
+  ]
+ ]
+}

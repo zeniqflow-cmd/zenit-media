@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 03/01/2027 | Reel Metodo Zen #22: Fotografa, Scrivi, Confronta (i saldi) | [La lista dei saldi (PDF)](2026-12-31_saldi.pdf) |
 | 02/01/2027 | Reel Metodo Zen #21: Decidi, Alza, Goditi (l'aumento di stipendio) | [Il foglio dell'aumento (PDF)](2026-12-30_aumento_stipendio.pdf) |
 | 01/01/2027 | Reel Metodo Zen #20: Fotografa, Segna, Usala (le carte regalo) | [Carte regalo: la tabella delle scadenze (PDF)](2026-12-29_carta_regalo.pdf) |
 | 31/12/2026 | Reel Metodo Zen #19: Versa, Dividi, Sposta (i soldi regalati a Natale) | [Le tre buste: la tabella da compilare (PDF)](2026-12-28_soldi_regalati.pdf) |

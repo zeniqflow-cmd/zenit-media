@@ -43,7 +43,8 @@ Video: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/resources/p
 Trascrizione: https://ocw.mit.edu/courses/15-401-finance-theory-i-fall-2008/662ee1eea050b0198db10282f6935656_hyc8h5T76BE.pdf
 
 ## Il tuo prezzo, prima del cartellino
-stato: libera
+stato: usata
+usata: 2027-01-03 2026-12-31_saldi_voce_sara.mp4 (Metodo Zen #22)
 gancio: Il primo prezzo che vedi decide per te
 passi: (risposta netta: decidi il tuo prezzo massimo prima di guardare quello degli altri) 1) prima di aprire annunci, siti o negozi (telefono, usato, divano, regalo) scrivi sul telefono quanto vale per te al massimo; 2) quando guardi i prezzi, il primo prezzo alto o il prezzo "di listino" non è il tuo metro: lo è il numero che hai scritto; 3) se tutto supera il tuo numero, aspetta o cerca altro; se vuoi alzarlo, fallo il giorno dopo, non davanti al venditore.
 perché funziona (dalla lezione): in uno studio negli Stati Uniti su studenti del MIT (Ariely, Loewenstein e Prelec, 2003) bastava pensare alle ultime due cifre di un numero personale casuale per cambiare quanto si era disposti a pagare: per gli stessi cioccolatini, circa 10 dollari chi aveva cifre basse e circa 21 chi le aveva alte. Per le cose che non compri spesso il valore si costruisce sul momento, attorno al primo numero che vedi. Dirlo come "uno studio negli Stati Uniti", con piccole cifre.
