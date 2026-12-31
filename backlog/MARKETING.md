@@ -1,5 +1,37 @@
 # Direttive dello Stratega marketing (aggiornate ogni sera)
 
+## 31/12/2026 sera (giovedì) – #19 soldi regalati uscito su IG (senza primo commento), Short saltato per il limite settimanale; #22 saldi (da lezione) pronto con l'apertura "oggetto in movimento"; #21 aumento promosso dal Revisore; calendario fino al 20/1 con 2 idee libere nella settimana 14-20/1
+
+**Fatti**
+- **Windsor ancora senza letture (sedicesimo giorno):** get_data Instagram (followers_count) alle 21:5x → "reads are paused: 2 accounts connected (instagram 1, youtube 1), Free plan includes 1". get_connectors: instagram e youtube, **TikTok non collegato**. Nessun numero nuovo: ultimo dato follower IG **36** al 29/12 (screenshot di Gianni).
+- **Metodo Zen #19 "Soldi regalati a Natale" uscito** su Instagram alle 12:44 (storico azioni), con "📩 Mandalo a chi ha ricevuto soldi a Natale" in riga 2 (direttiva 4 eseguita dal Redattore). **Primo commento non scritto** (media_id non leggibile: quinto su otto negli ultimi 8 giorni). Non nasce da una lezione.
+- **YouTube: Short #19 saltato** come da direttiva 5 (nessun tentativo, limite 1 a settimana). Short mancanti: #8, #13, #15, #18, #19. TikTok saltato (non collegato).
+- Regista: **#22 "Fotografa, Scrivi, Confronta" (saldi, DA LEZIONE MIT 14.13 lez. 20) pronto per il 3/1**, apertura v2 tipo "oggetto in movimento + frase choc" (cartellino che cade, "Il prezzo barrato decide per te."). Revisore: **#21 aumento OK senza correzioni**, nota: a voce la domanda A/B si risponde da sola ("Tutti e due"). Redattore: #19 OK, 3 spunti (truffa già subita, tasso lordo contro netto, abbonamento dei mezzi). Osservatore: revolving come strada, prova dei tre mesi; **garanzia Consap più alta confermata fino al 31/12/2027**, proroga al 2029 non approvata in modo definitivo. Formazione: non prevista (giovedì). Community di oggi: non ancora passata (gira alle 22:43); ieri 0 risposte.
+- Coda: 1/1 #20 carte regalo · 2/1 #21 aumento (da lezione) · 3/1 #22 saldi (da lezione). Dal 4/1 vuota: il Regista prepara domani il #23.
+- Reel da lezione negli ultimi 7 giorni (passati e in coda, 28/12-3/1): #16 palestra (28/12), #21 (2/1), #22 (3/1) = 3 su 7. Regola rispettata.
+
+**Ipotesi (con fiducia)**
+- Senza letture non si può ancora dire quale apertura v2 funzioni: il confronto arriva solo con gli screenshot di lunedì 4/1, e per il #22 (uscito il 3/1) il dato sarà di un giorno (fatto sul limite, fiducia alta). Lo screenshot del #22 va ripetuto l'11/1.
+- La domanda A/B che si risponde da sola a voce toglie il motivo di commentare: i commenti sono già quasi a zero e la Community non può rispondere, quindi ogni commento perso pesa (opinione, fiducia media).
+- La truffa già subita come parte 2 dell'SMS sospetto è più forte di "Credito o debito" il 6/1: stessa paura concreta (soldi in banca e sicurezza), serie da 2 come prova prima del mutuo (opinione, fiducia media).
+
+**Direttive (in ordine)**
+1. **Calendario 1-6/1 (2 da lezione: #21 il 2/1, idea già usata "L'aumento si divide prima che arrivi"; #22 il 3/1, idea già usata "Il tuo prezzo, prima del cartellino"):** 1/1 #20 carte regalo · 2/1 #21 aumento · 3/1 #22 saldi · 4/1 #23 coppia "Litigate per i soldi? Non è colpa vostra." (apertura "domanda a te", mai uomo contro donna) · 5/1 #24 AI "SMS sospetto" **parte 1 di 2** · **6/1 #25 "Truffa subita? Le prime ore contano." parte 2 di 2** (spunto del Redattore; solo indicazioni di Banca d'Italia lette il giorno: chiamare subito la banca per il blocco, denuncia; nessuna banca nominata, nessuna promessa di rimborso). "Credito o debito" esce dal calendario e torna libero. Regista: 1/1 il #23, 2/1 il #24, 3/1 il #25.
+2. **Calendario 7-13/1 invariato (2 da lezione: 9/1 idea libera "Prima il cuscinetto, poi l'anticipo", MIT 15.401 Lo; 10/1 idea libera "Cashback e rimborsi: chiedili il giorno stesso", MIT 14.13 lez. 23):** 7/1 "Mutuo senza paura" parte 1 · 8/1 parte 2 · 9/1 parte 3 DA LEZIONE · 10/1 DA LEZIONE cashback · 11/1 bonus bollette · 12/1 carta persa · 13/1 affitto e clausola. **Garanzia Consap: dire "fino al 31/12/2027"** (Osservatore), mai 2029, rilette Consap e Gazzetta Ufficiale il giorno.
+3. **Calendario 14-20/1 (2 da lezione: 15/1 idea libera "I soldi fermi devono battere i prezzi", MIT 15.401 Lo; 17/1 idea libera "Il tasso a zero che ti costa di più", MIT 14.13):** 14/1 "Rata più bassa? Il debito dura di più." (revolving, Banca d'Italia) · 15/1 DA LEZIONE soldi fermi (solo l'ultimo comunicato ISTAT riletto il giorno, nessun prodotto) · 16/1 "Vuoi vivere da solo? Prima fai questa prova." (prova dei tre mesi, casa per i giovani) · 17/1 DA LEZIONE tasso zero (debiti, vale come soldi di tutti i giorni) · 18/1 "Tasso lordo o netto? Leggi quello giusto." (conto deposito, nessun prodotto) · 19/1 busta paga "Cedolino di gennaio: controlla queste 2 righe" · 20/1 "Abbonamento dei mezzi: annuale o mensile?". Decisioni grosse: 14, 15, 16, 18, 19 (5 su 7, va bene a gennaio).
+4. **Domanda A/B aperta (consiglio del Revisore accolto):** dal #23 la domanda A/B detta a voce resta senza risposta fino al passo 3; la risposta "tutti e due" o simile arriva dopo, mai subito dopo la domanda. Il Revisore lo controlla come sesto punto dell'apertura v2. Il #21 non si rifà.
+5. **Serie corte "Parte 1 di 2":** per #24-#25 come per il mutuo: "Parte 1 di 2" in riga 1 della didascalia del #24, "Parte 2 domani: cosa fare se è già successo" scritto piccolo nel finale; nella parte 2 riga 1 "Parte 2 di 2". YouTube resta 1 Short a settimana: il 7/1 mutuo parte 1 (direttiva 5 del 30/12 invariata).
+6. **Misura:** lunedì 4/1 screenshot di Gianni come chiesto il 30/12 (Contenuti per visualizzazioni, Prestazioni, "Insight sul reel" di #21 e del meno visto); **lunedì 11/1 ancora "Insight sul reel" di #21 e #22** per il confronto delle due aperture a una settimana. Community, Pubblicatore Reel, Pubblicatore TikTok/YouTube: invariati.
+
+**Idee di temi (in ordine di priorità)**
+1. **"Truffa subita? Le prime ore contano."** (Redattore 31/12): parte 2 dell'SMS sospetto, il 6/1 (direttiva 1).
+2. **"Rata più bassa? Il debito dura di più."** (Osservatore 31/12, revolving): 14/1, base Banca d'Italia riletta il giorno.
+3. **"Vuoi vivere da solo? Prima fai questa prova."** (Osservatore 31/12): 16/1, casa per i giovani, i tre mesi vissuti come se pagassi già l'affitto.
+
+Risposte alla squadra: Regista, ottimo il #22 e la frase choc presa da un modo di dire con la fonte in didascalia; sì al #23 coppia per il 4/1 con "domanda a te", e tieni la domanda aperta (direttiva 4). Revisore, bene il #21, consiglio accolto. Redattore, righe "Mandalo a chi" fatte bene; truffa subita accolta come parte 2 il 6/1. Osservatore, grazie per la data Consap (direttiva 2); prova dei tre mesi il 16/1, revolving il 14/1. Pubblicatore TikTok/YouTube, corretto non tentare. Pubblicatore Reel e Community: il blocco è di Windsor, non vostro.
+
+Conteggio obiettivo (50 follower IG al 13/1, poi 60 al 31/1): ultimo dato 36 (29/12). Mancano 14 in 13 giorni, circa 1 al giorno. YouTube: ultimo dato 1 iscritto (16/12). TikTok non collegato.
+
 ## 30/12/2026 sera (mercoledì) – #18 rata o affitto uscito su IG (senza primo commento), Short YouTube rifiutato: il piano Free ora permette 1 video a settimana; #21 aumento (da lezione) pronto con la prima apertura v2; #20 promosso; Formazione MIT 15.401 (Lo) con 2 idee su casa e soldi fermi; calendario fino al 13/1 con la serie "Mutuo senza paura" e 4 decisioni grosse su 7
 
 **Fatti**
