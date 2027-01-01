@@ -16,7 +16,7 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 - Attività "Regista Approfondimento YouTube" (venerdì): prepara il video e lo mette in youtube/CODA_YOUTUBE.txt come
   in_attesa per la domenica dopo (silenzio-assenso: esce salvo STOP di Jonny).
 - Attività "Pubblicatore Approfondimento YouTube" (domenica 9:12): pubblica la riga di oggi della coda.
-- Windsor gratuito: 1 solo upload YouTube al giorno (si azzera alle 9:00 italiane). La domenica lo usa l'approfondimento:
+- Windsor gratuito: dal 30/12/2026 1 solo upload YouTube A SETTIMANA (riparte il lunedì alle 9:00 italiane; prima era 1 al giorno). La domenica lo usa l'approfondimento:
   il Pubblicatore scrive una riga "youtube | saltato: approfondimento" in reels/ESITI_PIATTAFORME.txt, così lo Short
   della domenica non parte e il Pubblicatore TikTok/YouTube lo recupera lunedì.
 - La voce costa 3-4 richieste Gemini TTS (limite gratuito: 10 al giorno per modello; il Regista dei Reel ne usa 1).
@@ -38,3 +38,4 @@ video lungo che approfondisce il tema di un Metodo Zen già uscito.
 | 2026-12-15 | 2026-12-15_approfondimento_zen3.mp4 | pubblicato 20/12 09:13, id 2rltNQvtXcs (https://www.youtube.com/watch?v=2rltNQvtXcs) |
 | 2026-12-23 | 2026-12-23_approfondimento_zen13.mp4 | pubblicato 23/12 12:13, id uAtkvRlB5U4 (https://www.youtube.com/watch?v=uAtkvRlB5U4); uscita extra chiesta da Jonny, la domenica resta invariata |
 | 2026-12-25 | 2026-12-25_approfondimento_zen11.mp4 | pubblicato 27/12 09:14, id tYhUcxEQyIk (https://www.youtube.com/watch?v=tYhUcxEQyIk); Metodo Zen #11, spese annuali |
+| 2027-01-01 | 2027-01-01_approfondimento_zen16.mp4 | in_attesa per il 10/01; Metodo Zen #16, palestra e abbonamenti (il 3/1 Windsor rifiuterebbe: limite 1 upload a settimana) |
