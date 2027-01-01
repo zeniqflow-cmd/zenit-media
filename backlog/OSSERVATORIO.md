@@ -5,6 +5,70 @@ Chi lo usa: il Regista (gancio, ritmo, grafica dei Reel), l'Analista e il Redatt
 Regola: si adattano le TECNICHE (struttura, ritmo, grafica, CTA), mai il testo, le immagini o le idee riconoscibili di un altro creatore.
 Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da noi" con 1-2 adattamenti concreti.
 
+## 01/01/2027 – La cifra tonda che ferma tutti
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify circa 30 chiamate; il PDF della Gazzetta Ufficiale non si è aperto. Pagine in rotazione: michelemadonnareal, startingfinance, curiosita.lab, chiarapieralli. Le ricerche seguono il calendario: truffa subita (6/1), conto deposito (18/1), busta paga (19/1). **Un solo Reel nuovo sopra la soglia, ed è pubblicità: ne prendiamo il meccanismo, non il contenuto.** Nessun numero nuovo sui nostri contenuti: le letture di Windsor sono ferme.
+
+### Video 1 · Instagram · michelemadonnareal, 30/12/2026 · https://www.instagram.com/reel/DhlCr-rBRR3/
+- **Numeri:** 819 like e 153 commenti in un giorno. Gli altri 5 Reel letti tra il 28 e il 31/12 hanno 5, 19, 24, 35 e 66 like (mediana 24): **circa 34 volte, virale.** È segnato #adv: una spinta a pagamento è possibile e da qui non si vede, quindi il numero va preso con cautela.
+- **Copertina (vista):** lui in giacca davanti a una libreria, etichetta bianca in alto con la cifra (10.000 € sul conto) e la promessa che cambia tutto. La cifra è la prima cosa che si legge.
+- **Didascalia:** dice che quella somma è il primo traguardo importante; parola chiave CONTO per le informazioni in privato.
+- **Commenti:** dei tre leggibili, due chiedono quale banca dia il 4%, uno è la parola chiave.
+- **Perché funziona:** (ipotesi, fiducia media) una cifra tonda è un traguardo su cui tutti si misurano. Ma non basta: il suo Reel del 29/12 su 5.000 € è a 35 like, quello del 31/12 a 19. **Da non usare:** il 4%, la banca, l'idea che una cifra "cambi tutto".
+
+### Video 2 · Instagram · superguidatv (programmi TV), 30/10/2026 · https://www.instagram.com/reel/DfId4ScI3wD/
+- **Numeri:** 9.074 like e 698 commenti. **Ha due mesi** e non conosciamo la mediana della pagina: non lo chiamiamo virale. È il primo risultato per "conto svuotato", il tema del nostro 6/1.
+- **Copertina (vista):** primo piano di una persona nota, preoccupata, mano sul petto; sotto, la frase sul conto rimasto con 4 euro.
+- **Didascalia:** racconto in prima persona per evitare che succeda ad altri. Nessuna parola chiave.
+- **Perché funziona:** (ipotesi, fiducia media) si parte dal danno già avvenuto e da un saldo minuscolo, non dal consiglio. Pesa anche la notorietà, che noi non abbiamo. Per confronto, lo studio legale avvocatopenalistah24 (28/12), con un avviso generico sulla tempestività e l'invito a contattarlo, è a 13 like.
+
+### Video 3 · YouTube Shorts · "ilpunto" (tag Il Punto Economico), data non visibile · https://www.youtube.com/shorts/EDek0BlgHoE
+- **Posizione:** primo risultato per "busta paga come leggerla", il tema del nostro 19/1.
+- **Visto da Gemini:** circa 90 secondi, una ragazza alterna primo piano e busta paga su un tablet, segnata con la penna.
+- **Struttura:** apre in prima persona (le è appena arrivata la prima busta paga), a circa 10 s divide il foglio in tre sezioni, a metà passa dal lordo al netto, chiude sul netto senza invito. Non vende niente.
+- **Copertina (vista):** volto e mani in movimento, due parole di sottotitolo: da sola non dice il tema.
+- **Per noi:** buona la situazione vera e il foglio sempre in vista; 10 s per la risposta sono troppi.
+
+### Video 4 · YouTube Shorts · Giusy Di Girolamo, data non visibile · https://www.youtube.com/shorts/-D-BD2I93OU
+- **Posizione:** primo risultato per "conto deposito tasso lordo netto". Parla però di un buono postale: un prodotto preciso, **non un modello di contenuto.**
+- **Visto da Gemini:** 1 minuto e 39, volto al centro, tagli molto frequenti, una tabella di tassi a circa 48 s. Chiude chiedendo un parere nei commenti.
+- **Copertina (vista):** etichetta bianca con la domanda "Conviene?", maglione rosso, volto perplesso.
+- **Per noi:** la prima cifra utile arriva a 30 s ed è **lorda**. Per "Tasso lordo o netto?" del 18/1 lo spazio per dire subito "guarda il netto" sembra libero (ipotesi, fiducia bassa: un solo risultato).
+
+### Video 5 · TikTok · capitanodeltempo, 27/12/2026 (data dall'ID) · https://www.tiktok.com/@capitanodeltempo/video/7724039292418362638
+- **Cosa si legge (solo Google):** una lista di 5 modi per buttare soldi nel 2027; il primo sono le spese d'impulso. Video non visibile: non deduciamo altro.
+- **Segnale:** (ipotesi, fiducia bassa) a Capodanno il proposito "risparmia" viene rovesciato in "ecco come li butti". Non lo aggiungiamo alla lista: non sappiamo che cosa propone. Il primo risultato per la stessa ricerca è di un'azienda di pagamenti, il terzo è breizy.finance, già analizzato il 30/12.
+
+**Note dalle pagine in lista:** startingfinance: legge di Bilancio con un economista ospite (30/12) 828 like e 22 commenti, circa 1,3 volte la mediana; Tobin Tax (31/12) 165 e 7 in 13 ore; PIL salito a 1.027 e 12. curiosita.lab: patatine 6.630 like e 48 commenti, elefante (31/12) 1.360 e 6 in 16 ore: **nessuno dei due è virale**, e in entrambi manca una storia propria da raccontare. chiarapieralli: nessun Reel nuovo; soldi senza uno scopo a 224 e 3. Busta paga su TikTok: nundiniconsulting (già in lista) ha un video del 23/12 sulle novità 2027, https://www.tiktok.com/@nundiniconsulting/video/7722443347809275169. **Da non usare:** le aliquote del 5% e dell'1% citate lì e il nuovo tasso legale citato da un altro video, non verificati.
+
+**Fonti primarie lette oggi (con apify--web-fetch):**
+- **Legge di Bilancio 2027: approvata.** È la legge 30 dicembre 2026, n. 242, in Gazzetta Ufficiale n. 302 del 30/12/2026, in vigore da oggi. https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2026;242
+- **Garanzia Consap, per "Mutuo senza paura" (7-9/1): il 2029 è probabile, non ancora verificato.** Il disegno di legge spostava il termine dal 31/12/2027 al 31/12/2029, ma il testo finale è pubblicato in formato grafico e **non sono riuscito a leggere il comma.** L'art. 64 del D.L. 73/2021 su Normattiva riporta ancora "31 dicembre 2027". Finché non si legge il comma, dire solo "almeno fino al 31/12/2027". Il Regista ricontrolli quell'articolo e Consap il giorno del Reel. https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legge:2021-05-25;73~art64
+- **Truffa subita (6/1): perché contano le prime ore, secondo il D.Lgs. 11/2010.** L'operazione non autorizzata va comunicata **senza indugio**, in ogni caso entro 13 mesi dall'addebito (art. 9). Dopo la comunicazione, le perdite successive per uno strumento rubato o usato indebitamente non sono a carico del cliente, salvo sua frode (art. 12, comma 1). Il rimborso è dovuto entro la giornata operativa successiva, ma può essere sospeso per sospetto di frode e richiesto indietro se l'operazione risulta autorizzata (art. 11). Con dolo o colpa grave il cliente sopporta tutte le perdite (art. 12, comma 4). **Quindi mai promettere il rimborso**, e non dire che queste regole coprono un bonifico fatto di propria mano: qui si parla di operazioni non autorizzate. https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2010-01-27;11~art12
+
+**Cosa cambia tra le piattaforme (oggi):** su Instagram fermano una cifra sul conto e un danno raccontato in prima persona; su YouTube chi spiega un documento o un tasso arriva alla risposta tardi (10 e 30 s); su TikTok il titolo è una lista di errori per l'anno nuovo.
+
+### Da provare da noi
+1. **NUOVO · "Truffa subita? Le prime ore contano." (già in calendario il 6/1): si apre a danno fatto (Regista, che lo prepara il 3/1; Redattore per la didascalia; Community per le risposte; Instagram).** Dal Video 2 prendiamo solo il punto di partenza, il conto già svuotato. Niente "4 euro" e nessuna vittima riconoscibile.
+   - **Scena 0:** Marco guarda il telefono, la barra GOLD del conto scende quasi a zero; accanto parte un orologio. Gancio invariato (6 parole).
+   - **Risposta netta entro 3 s,** Sara: "Chiama subito la banca e blocca tutto."
+   - **3 passi:** 1) Blocca: chiama il numero ufficiale, mai quello dell'SMS. 2) Segnala: di' quali operazioni non hai autorizzato e chiedi una conferma scritta. 3) Denuncia: porta alle forze dell'ordine messaggi, numeri e orari.
+   - **Rilancio a 13-16 s:** "Ma attenzione: non cancellare l'SMS, è una prova."
+   - **Nessun numero a schermo.** Fonte in piccolo: D.Lgs. 11/2010. I passi 1 e 3 vanno confermati su Banca d'Italia il giorno, come chiede lo Stratega; conferma scritta e SMS come prova sono buon senso nostro, non una norma. Mai dire "ti rimborsano".
+   - **Chiusura:** "Commenta ZEN con SMS, TELEFONATA o LINK: ti rispondo con i primi passi per quel caso", regalo PDF con la scheda da tenere pronta, "Esempio didattico. Non è consulenza finanziaria." **Mai chiedere banca o importo perso.**
+   - **Didascalia:** riga 2 "Mandalo ai tuoi genitori"; riga 3 "Il numero della tua banca è già in rubrica? SÌ o NO".
+   - **Misura (Stratega):** visualizzazioni a 3 giorni contro la parte 1 del 5/1 e invii, dagli screenshot della dashboard.
+2. **NUOVO · I risparmi si contano in mesi (Stratega per la data, io direi il primo giorno libero dopo il 20/1; Regista; Redattore per la didascalia; Instagram, poi YouTube).** Dal Video 1 prendiamo il bisogno di misurarsi, e rispondiamo con una misura più utile della cifra tonda. Nessun conto, tasso o prodotto.
+   - **Scena 0:** Marco e Sara con due salvadanai uguali; sopra ognuno un calendario, quello di Marco perde i fogli più in fretta. Gancio: **"Quanto ti durano i tuoi risparmi?"** (6 parole).
+   - **Risposta netta entro 3 s,** Sara: "Contali in mesi, non in euro."
+   - **3 passi:** 1) Somma: le spese che paghi ogni mese anche senza stipendio. 2) Dividi: i soldi sul conto per quella somma. 3) Punta: a un mese in più, non a una cifra tonda.
+   - **Rilancio a 13-16 s:** "Ma attenzione: conta solo i soldi che puoi usare subito."
+   - **Finale:** stessi soldi, mesi diversi, perché cambiano le spese. Nessun numero a schermo e nessun "ne servono X": è una regola nostra, non di una fonte.
+   - **Chiusura:** "Commenta ZEN con le tue spese fisse al mese: ti rispondo con quanto vale un mese, due e tre", regalo PDF con il foglio dei mesi, "Esempio didattico. Non è consulenza finanziaria." Conto in Python: spese per 1, 2 e 3. **Mai chiedere quanto c'è sul conto.**
+   - **Didascalia:** riga 2 "Mandalo a chi dice che non risparmia mai abbastanza"; riga 3 "Tu li conti in EURO o in MESI?"
+   - **Misura (Stratega):** commenti con EURO o MESI e salvataggi, dagli screenshot della dashboard, contro gli altri Reel della settimana.
+- **CONFERMA, non una novità · Busta paga (19/1):** aprire con il foglio già in mano a Marco, in prima persona, e la riga da controllare entro 3 s. Le due righe vanno scelte e verificate su fonte primaria prima di scrivere il testo.
+
 ## 31/12/2026 – Due scene uguali, cambia un oggetto
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 3 Short (4 richieste, una respinta per troppo traffico). Apify circa 31 chiamate: quattro ricerche andate in timeout (tre rifatte) e quattro pagine di Banca d'Italia non aperte. Pagine in rotazione: economika___, investitore.efficace, curiosita.lab, chiarapieralli. Le ricerche seguono il calendario: carta revolving e soldi fermi (14-19/1), mutuo (7-9/1). **Due Reel sopra la soglia per i like, e uno parla di soldi.** Nessun numero nuovo sui nostri contenuti: le letture di Windsor sono ferme.
@@ -262,67 +326,3 @@ Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da
    - **Misura (Stratega):** condivisioni ogni 100 persone raggiunte e skip nei primi 3 s contro la mediana, appena Windsor legge.
 - **CONFERMA, non una novità · Soldi in coppia (4/1):** tre video trovati oggi fanno tutti il confronto tra metà e proporzione. Il nostro angolo, manca una regola decisa prima, resta diverso: tenerlo e non aggiungere calcoli.
 - **Un dubbio per lo Stratega:** qui basta una parola per commentare, noi chiediamo ZEN più un dato. Quando Windsor torna a leggere, conviene contare quanti scrivono solo ZEN: se sono la maggioranza, il dato va presentato come facoltativo (ipotesi, fiducia bassa; la regola di Gianni per ora non cambia).
-
-## 27/12/2026 – Il colpevole nascosto fa mettere like
-
-**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 26 chiamate, due andate in timeout e rifatte. Pagine in rotazione: curiosita.lab (3 Reel letti), startingfinance (2), investitore.efficace (6), economika___ (1). Le ricerche seguono le idee dello Stratega per gennaio: saldi, cashback, proposito 2027. **Dopo due giorni senza, oggi due Reel superano la soglia di virale.** Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
-
-### Video 1 · Instagram · curiosita.lab (animazione, non di finanza), 26/12/2026 · https://www.instagram.com/reel/Dhay0OnN03s/
-- **Numeri:** circa 17.600 like e 72 commenti in 13 ore. Mediana degli altri 8 Reel della pagina di cui abbiamo i numeri: circa 5.000 like. **Circa 3,5 volte: virale.**
-- **Copertina (vista):** mischia di formiche rosse e nere, scritte da fumetto rosse e gialle (rumori di botte), sottotitolo piccolo con il numero in grassetto. Si capisce subito che c'è una lite.
-- **Didascalia:** una domanda che sposta la colpa: forse il problema non è nessuna delle due parti, ma chi le agita. Nessuna parola chiave.
-- **Commenti:** chi scrive applica la storia alla politica e alla società. Una persona cita a memoria una frase del video.
-- **Perché funziona:** (ipotesi, fiducia media) due parti litigano e chi guarda sta per scegliere; poi il colpevole è un terzo che nessuno guardava. La sorpresa si può raccontare in una frase.
-
-### Video 2 · Instagram · investitore.efficace, 26/12/2026 · https://www.instagram.com/reel/Dhan_AXpIK2/
-- **Numeri:** 423 like e **0 commenti** in 14 ore. Gli altri cinque Reel letti oggi vanno da 7 a 116 like, mediana 24. **Circa 17 volte: virale**, ma non fa parlare.
-- **Copertina (vista):** strada bagnata sotto la pioggia, nessun volto, e sopra **7 lezioni già tutte scritte**, nero su riquadri bianchi. Musica di sottofondo.
-- **Didascalia:** racconta le abitudini semplici di un investitore famosissimo; domanda finale su quale lezione portarsi nel 2027 e invito a seguire. Nessuna parola chiave.
-- **Perché funziona:** (ipotesi, fiducia media) nome famoso più lista completa da rileggere. È la conferma della nota del 22/12: la lista a schermo batte il volto parlante. Il nome pesa di sicuro, quanto non si può dire.
-- **Da non usare:** i fatti sulla vita di questa persona, compresa la notizia della morte, non verificati; e i nomi famosi come gancio.
-
-### Video 3 · YouTube Shorts · risparmiofacile, data non visibile (parla dei saldi 2027) · https://www.youtube.com/shorts/See8m62AVck
-- **Posizione:** primo e unico risultato per "saldi invernali come non farsi fregare".
-- **Visto da Gemini:** 51 secondi, disegni in verde acqua, arancione e beige, quasi solo mani e oggetti, un taglio ogni 2-4 secondi. **Copertina (vista):** due mani fotografano un cartellino con il telefono.
-- **Struttura:** titolo e data a 0 s; il **primo consiglio arriva a 8 s**; a 25 s cambia argomento (capi difettosi); a 47 s chiede che cosa aspetti di comprare.
-- **Per noi:** la risposta può arrivare 5 secondi prima, e qui manca un personaggio.
-
-### Video 4 · YouTube Shorts · theitalianmoney (canale nuovo nella lista), data non visibile (parla del 2027) · https://www.youtube.com/shorts/5WpooyrrD_k
-- **Posizione:** primo e unico risultato per "buoni propositi 2027 risparmiare soldi".
-- **Visto da Gemini:** 25 secondi, fondo blu scuro, titoli oro, ragazzo a cartoni con la felpa verde: **è il video più simile ai nostri trovato finora**. Tagli ogni 1-3 secondi.
-- **Struttura:** perché i propositi sui soldi finiscono a febbraio (0 s), poi a 6 s la risposta: una cifra, una scadenza, una casella a settimana.
-- **Dove perde:** da 11 s il video diventa la presentazione di un kit; la CTA a 20 s chiede una parola in cambio di una tabella e del link al kit. **Da non prendere:** la vendita, e la grafica troppo vicina alla nostra. Marco e Sara devono restare riconoscibili.
-
-### Video 5 · TikTok · riccardo_senzacqua, 25/12/2026 (data dall'ID) · https://www.tiktok.com/@riccardo_senzacqua/video/7723200612032056609
-- **Cosa si legge (solo Google):** date dei saldi, regole del cartellino, cambio e garanzia. Video non visibile: non deduciamo altro.
-- **Segnale:** la stessa didascalia su Instagram (https://www.instagram.com/reel/DhXqK3jKm69/) ha 9 like e 0 commenti. Anche meridiano__24, che il 22/12 consigliava di fotografare il cartellino, è a 0 like. **Il tema saldi da solo non basta:** le date e le regole sono notizie che danno tutti (fiducia bassa: sono pagine piccole).
-
-**Note dalle pagine in lista:** curiosita.lab: serpente e topi, 26/12, 7.890 like e 139 commenti, quasi tutti litigi politici: tanti commenti, **non un modello**; pesi o corsa è salito da 2.352 a 3.348 like. startingfinance: tredicesime tra Nord e Sud, 461 like e 8 commenti in 12 ore; voli di Natale da 417 a 481. investitore.efficace: piano di coppia da 83 a 116 like; simulazione di un capitale dai 18 ai 60 anni 21 like e 8 commenti, in buona parte la parola PAC: rendimenti simulati, **mai come modello**. economika___: nessun Reel nuovo; battuta sulle ferie da 2.675 a 2.909 like. Cashback su TikTok: solo un video di dimmicosacerchi di settembre, nessun segnale utile per il 4/1.
-
-**Fonte primaria per i saldi, letta oggi:** Ministero delle Imprese e del Made in Italy (MIMIT), domande frequenti sull'articolo 17-bis del Codice del consumo, https://www.mimit.gov.it/it/assistenza/domande-frequenti/annunci-di-riduzione-di-prezzo-domande-frequenti-faq (ultima modifica della pagina 28/6/2023).
-- **Confermato:** il prezzo precedente è il **più basso applicato a tutti i clienti nei 30 giorni prima**, in quel negozio o su quel sito (domanda 3); vale anche nelle vendite straordinarie (domanda 4) e per il cartellino con il prezzo barrato (domanda 11).
-- **Eccezioni:** se lo sconto cresce durante la stessa campagna, resta il prezzo di partenza (domanda 9); non contano gli sconti riservati, per esempio con la tessera (domanda 2), né gli alimentari deperibili (domanda 13).
-- **Non confermato:** la data d'inizio, 5/1 in quasi tutta Italia e 2/1 in Valle d'Aosta, viene solo da stampa e social. **Non va detta nel Reel**; serve solo a noi per scegliere il giorno di uscita.
-
-**Cosa cambia tra le piattaforme (oggi):** Instagram = una storia con un colpevole a sorpresa, o una lista già tutta scritta; YouTube = domanda di stagione, primo consiglio tra 6 e 8 secondi; TikTok = notizia di servizio sui saldi.
-
-### Da provare da noi
-1. **NUOVO · "Saldi: fotografa il prezzo prima" (idea del Redattore del 26/12, già scelta dallo Stratega): la foto diventa una prova, con la regola verificata (Regista; Redattore per la didascalia; YouTube e Instagram).**
-   - **Data, scelta per lo Stratega:** il **3/1** e non il 5 o il 6/1. Se i saldi partono il 5/1, dopo quel giorno la foto del prezzo pieno non si può più fare. Il Regista lo prepara il 31/12.
-   - **Scena 0:** Marco davanti a un cartellino enorme con il prezzo barrato, senza cifre, e la faccia dubbiosa. Gancio: **"Saldi: come sai se lo sconto è vero?"** (8 parole).
-   - **Risposta netta entro 3 s,** Sara con il telefono in mano: "Fotografa il prezzo oggi e confrontalo dopo."
-   - **3 passi:** 1) Fotografa: il cartellino delle cose che ti servono, al massimo tre. 2) Confronta: durante i saldi metti la foto accanto al prezzo barrato. 3) Chiedi: se il barrato è più alto del prezzo in foto, chiedi spiegazioni.
-   - **Rilancio a 13-16 s:** "Ma attenzione: vale nello stesso negozio."
-   - **Unico numero a schermo:** 30 giorni, con "Fonte: MIMIT" in piccolo. **Mai dire** "truffa" o "sconto falso": le eccezioni esistono.
-   - **Chiusura:** "Commenta ZEN con la cosa che vuoi comprare: ti dico le 2 domande da farti prima", regalo PDF, "Esempio didattico. Non è consulenza finanziaria."
-   - **Didascalia, riga 3:** "Ai saldi vai con la lista (A) o vai a vedere (B)?"
-   - **Misura (Stratega):** visualizzazioni dello Short nei primi 3 giorni contro la mediana dei nostri; su Instagram i salvataggi, appena Windsor legge.
-2. **NUOVO · Soldi in coppia: il colpevole è un terzo (Stratega per la data, io direi la settimana del 10/1; Regista; Community per le risposte; Instagram, poi TikTok quando è collegato).** Dal Video 1 prendiamo solo il principio: due litigano, ma la causa è altrove. Niente formiche, barattoli o rumori da fumetto. Tema ammesso dalle regole e mai usato.
-   - **Scena 0:** Marco e Sara si indicano a vicenda con uno scontrino in mezzo. Gancio: **"Litigate per i soldi? Non è colpa vostra."** (8 parole).
-   - **Risposta netta entro 3 s:** "Vi manca una regola: decidetela prima." L'inquadratura si allarga su un foglio vuoto con scritto "Le nostre regole".
-   - **3 passi:** 1) Elencate le spese comuni. 2) Decidete quanto versa ognuno prima che inizi il mese. 3) Lasciate a ognuno una cifra libera, senza spiegazioni.
-   - **Rilancio a 13-16 s:** "A metà o in proporzione? Scegliete voi, ma adesso."
-   - **Chiusura:** Marco e Sara firmano il foglio insieme. "Commenta ZEN con la spesa su cui discutete di più: ti rispondo con una regola da provare", regalo PDF con il foglio da compilare, "Esempio didattico. Non è consulenza finanziaria."
-   - **Didascalia, riga 3:** "Voi dividete a metà (A) o in proporzione (B)?" Nessun numero nel video.
-   - **Misura (Stratega):** condivisioni e commenti A o B ogni 100 persone raggiunte, contro la mediana degli altri Reel, appena Windsor legge.
-- **CONFERMA, non una novità · "Proposito 2027 con l'AI":** il Video 4 apre con la stessa idea dello spunto del Redattore, un obiettivo senza cifra e senza data non è un piano. Il nostro spazio è il conto fatto con l'AI e la risposta personale, senza niente da vendere.
