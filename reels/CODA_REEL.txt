@@ -19,3 +19,4 @@
 2027-01-01 | 2026-12-29_carta_regalo_voce_sara.mp4 | 2026-12-29_carta_regalo.txt | in_attesa
 2027-01-02 | 2026-12-30_aumento_stipendio_voce_sara.mp4 | 2026-12-30_aumento_stipendio.txt | in_attesa
 2027-01-03 | 2026-12-31_saldi_voce_sara.mp4 | 2026-12-31_saldi.txt | in_attesa
+2027-01-04 | 2027-01-01_soldi_coppia_voce_sara.mp4 | 2027-01-01_soldi_coppia.txt | in_attesa

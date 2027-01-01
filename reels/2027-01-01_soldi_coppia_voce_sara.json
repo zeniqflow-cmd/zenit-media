@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  4.88,
+  6.9,
+  8.85,
+  11.7,
+  16.58,
+  18.79,
+  24.06,
+  29.09
+ ],
+ "subs": [
+  [
+   0.0,
+   2.55,
+   "Litigate per i soldi? Non è colpa vostra."
+  ],
+  [
+   2.55,
+   4.88,
+   "Vi manca una regola: decidetela prima."
+  ],
+  [
+   4.88,
+   6.9,
+   "Dividete a metà, o in proporzione?"
+  ],
+  [
+   6.9,
+   8.85,
+   "Uno: elencate le spese comuni."
+  ],
+  [
+   8.85,
+   11.7,
+   "Due: scegliete le quote, prima che inizi il mese."
+  ],
+  [
+   11.7,
+   14.46,
+   "Ma attenzione: a voce la regola si dimentica."
+  ],
+  [
+   14.46,
+   16.58,
+   "Scrivetela e firmatela in due."
+  ],
+  [
+   16.58,
+   18.79,
+   "Tre: tenete una cifra libera a testa."
+  ],
+  [
+   18.79,
+   21.49,
+   "Metà o proporzione? Basta scegliere insieme."
+  ],
+  [
+   21.49,
+   24.06,
+   "Ora Marco e Sara litigano solo per il film."
+  ],
+  [
+   24.06,
+   25.81,
+   "Segui: ogni giorno un metodo."
+  ],
+  [
+   25.81,
+   29.09,
+   "Commenta ZEN con la spesa che vi divide: ti do una regola."
+  ]
+ ],
+ "b1": [
+  2.55,
+  1.01,
+  0.975,
+  1.425,
+  2.76,
+  1.105,
+  2.7,
+  1.75
+ ],
+ "b2": [
+  3.66,
+  1.515,
+  1.462,
+  2.137,
+  3.66,
+  1.658,
+  3.953,
+  3.773
+ ],
+ "frasi": [
+  [
+   "Litigate per i soldi? Non è colpa vostra.",
+   2.47
+  ],
+  [
+   "Vi manca una regola: decidetela prima.",
+   2.21
+  ],
+  [
+   "Dividete a metà, o in proporzione?",
+   1.9
+  ],
+  [
+   "Uno: elencate le spese comuni.",
+   1.83
+  ],
+  [
+   "Due: scegliete le quote, prima che inizi il mese.",
+   2.73
+  ],
+  [
+   "Ma attenzione: a voce la regola si dimentica.",
+   2.68
+  ],
+  [
+   "Scrivetela e firmatela in due.",
+   2.0
+  ],
+  [
+   "Tre: tenete una cifra libera a testa.",
+   2.09
+  ],
+  [
+   "Metà o proporzione? Basta scegliere insieme.",
+   2.62
+  ],
+  [
+   "Ora Marco e Sara litigano solo per il film.",
+   2.45
+  ],
+  [
+   "Segui: ogni giorno un metodo.",
+   1.67
+  ],
+  [
+   "Commenta ZEN con la spesa che vi divide: ti do una regola.",
+   3.16
+  ]
+ ]
+}
