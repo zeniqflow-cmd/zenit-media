@@ -1,0 +1,148 @@
+{
+ "engine": "gemini",
+ "voice": "Leda",
+ "model": "gemini-3.1-flash-tts-preview",
+ "scenes": [
+  0.0,
+  5.49,
+  7.39,
+  9.62,
+  15.06,
+  19.11,
+  21.59,
+  23.91,
+  28.89
+ ],
+ "subs": [
+  [
+   0.0,
+   3.39,
+   "SMS sospetto? Fallo leggere all'AI prima di cliccare."
+  ],
+  [
+   3.39,
+   5.49,
+   "I dati della banca non si danno mai."
+  ],
+  [
+   5.49,
+   7.39,
+   "Tu cancelli, o chiami la banca?"
+  ],
+  [
+   7.39,
+   9.62,
+   "Uno: fermati, e non rispondere."
+  ],
+  [
+   9.62,
+   12.44,
+   "Due: chiedi all'AI quali segnali di truffa vede."
+  ],
+  [
+   12.44,
+   15.06,
+   "Copia solo il testo, mai nomi o codici."
+  ],
+  [
+   15.06,
+   17.33,
+   "Ma attenzione: l'AI può sbagliare."
+  ],
+  [
+   17.33,
+   19.11,
+   "L'ultima parola è della banca."
+  ],
+  [
+   19.11,
+   21.59,
+   "Tre: chiama il numero sulla carta o nell'app."
+  ],
+  [
+   21.59,
+   23.91,
+   "Era falso: i soldi di Marco sono salvi."
+  ],
+  [
+   23.91,
+   26.42,
+   "Segui: la parte due è per chi ci è cascato."
+  ],
+  [
+   26.42,
+   28.89,
+   "Commenta ZEN con la parola che ti mette fretta."
+  ]
+ ],
+ "b1": [
+  3.39,
+  0.95,
+  1.115,
+  2.82,
+  2.27,
+  1.24,
+  1.16,
+  2.51
+ ],
+ "b2": [
+  4.117,
+  1.425,
+  1.672,
+  4.08,
+  3.038,
+  1.86,
+  1.74,
+  3.735
+ ],
+ "frasi": [
+  [
+   "SMS sospetto? Fallo leggere all'AI prima di cliccare.",
+   3.31
+  ],
+  [
+   "I dati della banca non si danno mai.",
+   1.98
+  ],
+  [
+   "Tu cancelli, o chiami la banca?",
+   1.78
+  ],
+  [
+   "Uno: fermati, e non rispondere.",
+   2.11
+  ],
+  [
+   "Due: chiedi all'AI quali segnali di truffa vede.",
+   2.74
+  ],
+  [
+   "Copia solo il testo, mai nomi o codici.",
+   2.5
+  ],
+  [
+   "Ma attenzione: l'AI può sbagliare.",
+   2.19
+  ],
+  [
+   "L'ultima parola è della banca.",
+   1.66
+  ],
+  [
+   "Tre: chiama il numero sulla carta o nell'app.",
+   2.36
+  ],
+  [
+   "Era falso: i soldi di Marco sono salvi.",
+   2.2
+  ],
+  [
+   "Segui: la parte due è per chi ci è cascato.",
+   2.43
+  ],
+  [
+   "Commenta ZEN con la parola che ti mette fretta.",
+   2.35
+  ]
+ ]
+}

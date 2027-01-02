@@ -1,0 +1,43 @@
+La scheda anti-truffa
+Il Metodo Zen #24 "Fermati, Chiedi, Chiama" da tenere pronto prima che arrivi un SMS sospetto. Ti bastano 10 minuti. @zeni_thdigital, gennaio 2027.
+
+## La regola in una riga
+- I dati della banca non si danno mai: né per SMS, né per e-mail, né al telefono.
+
+## Preparati oggi (così domani non hai fretta)
+- [ ] Ho salvato in rubrica il numero ufficiale della mia banca, copiato dalla carta o dall'app
+- [ ] So dove si blocca la carta nell'app
+- [ ] Ho mandato questa scheda a una persona di famiglia: ______
+
+## Passo 1: Fermati
+- Non rispondere, non aprire il link, non chiamare il numero scritto nel messaggio.
+- Non cancellare il messaggio: può servirti per segnalarlo.
+
+## Passo 2: Chiedi (all'AI, poi ricontrolla)
+- Copia solo il testo. Mai link, nomi, numeri di carta, IBAN, codici o password.
+- Domanda pronta: "Ho ricevuto questo SMS: [testo]. Quali segnali di truffa vedi? Elencali in breve e dimmi che cosa devo verificare con la banca."
+- L'abbiamo provata il 2/1/2027 con un SMS inventato: ha indicato la fretta, la minaccia, la richiesta di dati e il link. Ma l'AI può sbagliare.
+- Se non vede segnali, il messaggio può essere falso lo stesso: vai comunque al passo 3.
+
+| Segnale | Esempio | C'è nel mio SMS? |
+| Fretta | "subito", "entro oggi" |  |
+| Minaccia | "conto bloccato" |  |
+| Chiede dati | "inserisci il codice" |  |
+| Numero da chiamare | un cellulare nel testo |  |
+| Link | "apri qui" |  |
+
+## Passo 3: Chiama
+- [ ] Ho chiamato il numero sulla carta o nell'app, non quello dell'SMS
+- [ ] Ho chiesto: "Mi avete scritto voi? C'è un blocco sul mio conto?"
+- [ ] Ho segnalato il messaggio alla Polizia Postale, sul sito ufficiale www.commissariatodips.it
+
+## Hai già cliccato o dato un codice?
+- Chiama subito la banca al numero ufficiale e chiedi di bloccare carta e accessi. Ne parliamo nella parte 2.
+
+## Fonti
+- Polizia Postale, "Alert: smishing" (24/10/2025, letto il 2/1/2027): nessun istituto di credito chiede per SMS, e-mail o telefono di inserire o comunicare i propri dati personali o bancari.
+- Pagina: https://www.commissariatodips.it/notizie/articolo/alert-smishing/index.html
+- Google, Centro per la privacy delle app Gemini (aggiornato il 14/12/2026, letto il 2/1/2027): non inserire informazioni riservate; le risposte possono essere inesatte. Vale come prudenza per qualsiasi assistente.
+- Pagina: https://support.google.com/gemini/answer/13594961?hl=it
+
+I passi sono un metodo nostro di prudenza, non una procedura ufficiale: non indica banche né assistenti AI da scegliere. Esempio didattico. Non è consulenza finanziaria.

@@ -5,6 +5,7 @@ Tocca il nome del file e poi il pulsante di download in alto a destra.
 
 | Data | Post | Regalo |
 |---|---|---|
+| 05/01/2027 | Reel Metodo Zen #24: Fermati, Chiedi, Chiama (l'SMS sospetto) | [La scheda anti-truffa (PDF)](2027-01-02_sms_sospetto.pdf) |
 | 04/01/2027 | Reel Metodo Zen #23: Elencate, Scegliete, Tenete (i soldi in coppia) | [Il foglio delle regole (PDF)](2027-01-01_soldi_coppia.pdf) |
 | 03/01/2027 | Reel Metodo Zen #22: Fotografa, Scrivi, Confronta (i saldi) | [La lista dei saldi (PDF)](2026-12-31_saldi.pdf) |
 | 02/01/2027 | Reel Metodo Zen #21: Decidi, Alza, Goditi (l'aumento di stipendio) | [Il foglio dell'aumento (PDF)](2026-12-30_aumento_stipendio.pdf) |
