@@ -5,6 +5,68 @@ Chi lo usa: il Regista (gancio, ritmo, grafica dei Reel), l'Analista e il Redatt
 Regola: si adattano le TECNICHE (struttura, ritmo, grafica, CTA), mai il testo, le immagini o le idee riconoscibili di un altro creatore.
 Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da noi" con 1-2 adattamenti concreti.
 
+## 02/01/2027 – Un simbolo caro fa litigare tutti
+
+**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify circa 25 chiamate, nessuna andata in timeout. Pagine in rotazione: economika___, investitore.efficace, curiosita.lab, chiarapieralli. Le ricerche seguono il calendario: risparmi in mesi (21/1), assicurazioni (22/1), acquisti d'impulso (25/1), prelievi al bancomat (27/1). **Due Reel sopra la soglia, tutti e due di chiarapieralli: uno per i like, uno per i commenti.** Nessun numero nuovo sui nostri contenuti: le letture di Windsor sono ferme.
+
+### Video 1 · Instagram · chiarapieralli, 01/01/2027 · https://www.instagram.com/reel/DhqRoE9gkNh/
+- **Numeri:** 1.070 like e 19 commenti in 12 ore. La mediana degli altri suoi Reel di cui abbiamo i numeri è tra 251 e 273 like: **circa 4 volte, virale.** Alcuni di quei numeri sono del 28/12, quindi la stima è prudente ma non esatta.
+- **Copertina (vista):** lei seduta in una gioielleria elegante (lo sfondo sembra aggiunto), guarda di lato come se parlasse con qualcuno. Sottotitolo bianco piccolo: qualcuno vuole stupire la compagna con un anello di diamanti. Sembra una scenetta, non una lezione.
+- **Didascalia:** invita a non comprare diamanti prima di aver visto il video. Nessuna parola chiave, nessun regalo.
+- **Commenti:** una discussione vera. Il più votato (30 like) dice che non è giusto indebitarsi per l'anello, ma nemmeno presentarsi con un surrogato. Altri difendono il simbolo o propongono il diamante di laboratorio.
+- **Perché funziona:** (ipotesi, fiducia media) mette il prezzo contro un simbolo, e sui simboli tutti hanno un'opinione. **Da non usare:** le percentuali di risparmio e il confronto fra pietre, non verificati; il consiglio di comprare un materiale al posto di un altro.
+
+### Video 2 · Instagram · chiarapieralli, 01/01/2027 · https://www.instagram.com/reel/DhqnIEgjp3O/
+- **Numeri:** 157 like e 181 commenti in 9 ore, cioè 115 ogni 100 like: **virale per i commenti** (soglia 30), con like sotto la sua mediana.
+- **Copertina (vista):** sfondo viola, dito alzato, titolo bianco grande su due righe che promette 5 passi per gestire i soldi. Si legge in un attimo.
+- **Didascalia:** una riga: parola chiave SICUREZZA in cambio di una guida per iniziare.
+- **Commenti:** i 12 leggibili sono tutti la parola chiave, nessuno racconta qualcosa di sé.
+- **Perché funziona:** (ipotesi, fiducia media) il primo dell'anno tanti vogliono ripartire, e la richiesta è una parola sola. Nello stesso giorno, sulla stessa pagina: la parola chiave porta commenti, il simbolo porta like e discussione. **Sono due obiettivi diversi.**
+
+### Video 3 · YouTube Shorts · Rich Mindset Daily, data non visibile · https://www.youtube.com/shorts/ei3FPoOgwPs
+- **Posizione:** primo risultato per "acquisti d'impulso soldi", il tema del nostro 25/1.
+- **Visto da Gemini:** 42 secondi, solo testo bianco e oro su viola, voce femminile calma, un cambio ogni 5-7 s. Apre con una domanda e la regola delle 24 ore; il primo gesto concreto arriva a circa 10 s (lasciare l'oggetto nel carrello senza pagare).
+- **Copertina (vista):** quattro parole al centro e l'etichetta "giorno 3 di 30". La serie numerata dà un motivo per tornare.
+- **Chiusura:** domanda a due risposte (subito o domani?) e invito a seguire. Non vende niente nel video, ma nome e tono promettono ricchezza: **solo modello di struttura, non lo aggiungiamo alla lista.**
+
+### Video 4 · YouTube Shorts · Tech Finance, data non visibile · https://www.youtube.com/shorts/LDrb0vIR0eI
+- **Posizione:** secondo risultato per la stessa ricerca. Copertina non guardata.
+- **Visto da Gemini:** 1 minuto, narratore più scene di repertorio, un cambio ogni 4-7 s, sottotitoli.
+- **Struttura:** promette un "trucchetto" sul telefono, ma lo dice solo a 14 s (carrello sì, acquisto no, per 48 ore); a metà spiega il perché con la dopamina; chiude con "iscriviti".
+- **Per noi:** lo stesso consiglio con due durate diverse, 24 e 48 ore: nessuno dei due cita una fonte. **Da non usare:** la spiegazione sulla dopamina e le ore presentate come regola scientifica. Nessuno dei due parla del reso: lo spazio sembra libero (ipotesi, fiducia bassa, due soli risultati).
+
+### Video 5 · TikTok · costruiscitiora, 26/12/2026 (data dall'ID) · https://www.tiktok.com/@costruiscitiora/photo/7723573505987595553
+- **Cosa si legge (solo Google):** post a foto sul fondo emergenze, da 3 a 6 mesi di spese, tenuto separato. Serve a non indebitarsi, non a guadagnare. Contenuto delle foto non visibile.
+- **Segnale:** per "fondo emergenza quanti mesi" tutti e quattro i risultati danno una formula in mesi, da 3 a 6 o 3 (gli altri: ioinvesto di giugno, investireepertutti dell'8/12, iambreizy del 15/12). Il tema gira, ma tutti dicono **quanto serve**, nessuno dal titolo chiede **quanto hai già**. Non lo aggiungiamo alla lista: non sappiamo che cosa propone.
+
+**Note dalle pagine in lista:** investitore.efficace: il matrimonio a rate del 30/12 è salito da 199 a 395 like (8 commenti), ancora virale; i quattro Reel nuovi sono a 8, 14, 19 e 38, e tre su quattro portano a un corso o a una consulenza. curiosita.lab: il Reel sull'acqua ai tempi dei nonni (1/1) è a 1.609 like e 9 commenti in 14 ore, elefante a 2.859 e 11: **non virali.** economika___: "vivere da soli" a 814 e 67; il Reel nuovo (31/12) ha i like nascosti e promuove un master. Assicurazioni su Instagram: escono un'assicurazione (giugno), imatteo_ sulla copertura del telefono (22/10, 1.184 like e 18 commenti) e marcocasario sul conto deposito (11/9, 1.086 e 31): vecchi, mediane non note, quindi non li chiamiamo virali. Prelievi al bancomat su YouTube: solo due video di banche, nessun creator.
+
+**Fonti primarie lette oggi (con apify--web-fetch):**
+- **Reso (25/1), Unione europea, "La tua Europa" (ultima verifica 28/4/2026).** Online, per telefono o a domicilio hai 14 giorni dalla consegna per annullare senza spiegazioni; se l'ultimo giorno non è lavorativo, si passa al primo lavorativo. Le spese di restituzione sono a carico tuo, salvo che le offra il venditore o che non ti abbia informato prima. Non vale per gli acquisti da privati, e ci sono eccezioni (su misura, biglietti con data, sigillati aperti). https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_it.htm
+- **Mutuo senza paura (7-9/1): niente di nuovo, resta "almeno fino al 31/12/2027".** Riletti oggi Consap (pagina ferma al 23/10/2026) e l'art. 64 del D.L. 73/2021 su Normattiva: nessuno dei due riporta ancora la legge di Bilancio 2027. La pagina Consap dice anche: meno di 36 anni, nessun'altra casa di proprietà (salvo eccezioni per l'eredità), mutuo fino a 250.000 euro, garanzia ordinaria al 50%; quella più alta chiede anche limiti di ISEE. https://www.consap.it/fondo-prima-casa/
+
+**Cosa cambia tra le piattaforme (oggi):** su Instagram un simbolo caro accende la discussione e una parola chiave riempie i commenti; su YouTube la stessa regola arriva a 10-14 s e si chiude con "segui" o "iscriviti"; su TikTok il titolo è la formula già pronta.
+
+### Da provare da noi
+1. **NUOVO · L'anello, prima del prezzo (Stratega per la data, io direi tra l'8 e il 12/2, prima di San Valentino; Regista; Redattore per la didascalia; Instagram, poi YouTube se è il video della settimana).** Dal Video 1 prendiamo solo il principio, un simbolo contro il suo prezzo. Niente gioielleria, niente confronto fra pietre, nessun materiale consigliato.
+   - **Scena 0:** Marco con una scatolina in mano che diventa sempre più pesante e lo tira giù; Sara lo guarda. Gancio: **"Anello di fidanzamento: quanto devi spendere?"** (6 parole).
+   - **Risposta netta entro 3 s,** Sara: "Solo quello che metti da parte prima."
+   - **3 passi:** 1) Ascolta: che cosa conta per chi lo riceve. 2) Fissa: un tetto, prima di entrare in negozio. 3) Dividi: il tetto per i mesi che mancano.
+   - **Rilancio a 13-16 s:** "Ma attenzione: se ti serve una rata, il tetto è troppo alto."
+   - **Nessun numero a schermo.** È una regola nostra, non di una fonte. Mai giudicare chi spende tanto o poco, mai dire chi deve fare la proposta a chi.
+   - **Chiusura:** "Commenta ZEN con la cifra che hai in mente: ti rispondo con quanto mettere via al mese in 6 e in 12 mesi", regalo PDF con il foglio del tetto, "Esempio didattico. Non è consulenza finanziaria." Conto in Python: cifra diviso 6 e diviso 12.
+   - **Didascalia:** riga 2 "Mandalo a chi sta per fare il grande passo"; riga 3 "Conta di più il SIMBOLO o il PREZZO?"
+   - **Misura (Stratega):** risposte SIMBOLO o PREZZO e invii, contati a parte dai commenti ZEN, dagli screenshot della dashboard.
+2. **NUOVO · "Compri d'impulso e poi fai il reso?" (già in calendario il 25/1, da lezione MIT): il reso diventa un conto alla rovescia (Regista; Redattore per la didascalia; Community per le risposte; Instagram).** I passi restano quelli dell'idea in formazione/IDEE_REEL.md. Gli Short 3 e 4 rispondono a 10-14 s: noi entro 3.
+   - **Scena 0:** Sara sul divano, di sera, con il dito sul tasto GOLD "Paga"; dietro di lei una pila di pacchi da restituire.
+   - **Risposta netta entro 3 s,** Marco: "Lascialo nel carrello e decidi domani."
+   - **Rilancio a 13-16 s:** "E se l'hai già comprato online? Hai 14 giorni per ripensarci." Sulla scena, un calendario che perde i fogli.
+   - **Unico numero a schermo:** 14 giorni, con "dalla consegna, da un'azienda" e la fonte in piccolo (Unione europea). Da rileggere il giorno. "Domani" è un consiglio nostro: mai "24 ore" come regola scientifica.
+   - **Chiusura:** "Commenta ZEN con i giorni passati dalla consegna: ti rispondo con quanti te ne restano", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." Conto: 14 meno i giorni scritti; nella risposta ricordare sempre eccezioni, acquisti da privati e spese di restituzione. Il modello va aggiunto a RISPOSTE_PERSONALI.md.
+   - **Didascalia, riga 3:** "Il reso lo fai SUBITO, TARDI o MAI?"
+   - **Misura (Stratega):** commenti con i giorni contro commenti con solo ZEN, per capire se un dato facilissimo fa scrivere di più.
+- **CONFERMA, non una novità · "Quanto ti durano i tuoi risparmi?" (21/1):** il Video 5 e gli altri tre risultati partono dalla formula dei mesi da raggiungere. Tenere la nostra domanda al contrario (quanti mesi hai già) e non scrivere a schermo "ne servono da 3 a 6".
+
 ## 01/01/2027 – La cifra tonda che ferma tutti
 
 **Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify circa 30 chiamate; il PDF della Gazzetta Ufficiale non si è aperto. Pagine in rotazione: michelemadonnareal, startingfinance, curiosita.lab, chiarapieralli. Le ricerche seguono il calendario: truffa subita (6/1), conto deposito (18/1), busta paga (19/1). **Un solo Reel nuovo sopra la soglia, ed è pubblicità: ne prendiamo il meccanismo, non il contenuto.** Nessun numero nuovo sui nostri contenuti: le letture di Windsor sono ferme.
@@ -260,69 +322,3 @@ Le sezioni nuove vanno in cima. Ogni sezione: massimo 5 Reel, poi "Da provare da
    - **Chiusura:** "Commenta ZEN con quanto spendi di spesa a settimana: ti rispondo con quanto fa in un anno", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." Il conto (per 52) si fa in Python ed è "indicativo".
    - **Didascalia, riga 3:** "Tu ci vai PRIMA o DOPO mangiato?"
    - **Misura (Stratega):** skip nei primi 3 s e commenti PRIMA o DOPO ogni 100 persone raggiunte contro la mediana, appena Windsor legge.
-
-## 28/12/2026 – La domanda che nessuno osa fare
-
-**Limite onesto:** su Instagram e TikTok il video non si vede (solo copertina, didascalia, numeri e commenti); su YouTube Gemini ha guardato 2 Short (2 richieste). Apify 27 chiamate, una andata in timeout (YouTube, SMS truffa) e rifatta. Pagine in rotazione: chiarapieralli (5 Reel letti), curiosita.lab (3), economika___ (2), michelemadonnareal (2). Le ricerche seguono il calendario: soldi in coppia (4/1) e SMS sospetto (5/1). **Due Reel sopra la soglia di virale:** uno per i commenti, uno per i like. Nessun numero sui nostri contenuti: ultima lettura Windsor il 16/12.
-
-### Video 1 · Instagram · chiarapieralli, 27/12/2026 · https://www.instagram.com/reel/Dhdk8gjimnP/
-- **Numeri:** 476 like e **345 commenti in 11 ore**, cioè 72 ogni 100 like: **virale per i commenti** (soglia 30). I like sono circa 2,4 volte la mediana di altri tre suoi Reel recenti (182, 195 e 273), che insieme hanno 3 commenti.
-- **Copertina (vista):** due donne sedute vicine in un negozio, una guarda l'altra. Titolo azzurro e bianco sulle differenze tra carta di credito, di debito e bancomat. Sembra un dialogo in cui una chiede e l'altra spiega (ipotesi: il video non si vede).
-- **Didascalia:** una riga sola. Parola chiave CARTA in cambio di una guida in privato.
-- **Commenti:** i quattro leggibili sono solo la parola chiave.
-- **Perché funziona:** (ipotesi, fiducia media) è una cosa che usiamo ogni giorno e che molti non sanno spiegare, ma si vergognano a chiedere. La parola chiave gonfia i commenti: misura la voglia di avere la guida, non una discussione.
-
-### Video 2 · Instagram · curiosita.lab (animazione, non di finanza), 27/12/2026 · https://www.instagram.com/reel/DhctP0bNbtJ/
-- **Numeri:** circa 20.500 like e 183 commenti in 19 ore. Mediana di altri 7 Reel recenti della pagina: circa 3.350. **Circa 6 volte: virale.**
-- **Copertina (vista):** un'auto rossa da corsa davanti ai box e un riquadro con un messaggio radio, "NON ENTRARE!"; in alto la parola "Resta". **Un ordine scritto, in un momento di fretta.**
-- **Didascalia:** chiede perché un pilota famoso resta nella sua squadra anche se sa come andrà a finire.
-- **Commenti:** battute e un'obiezione ripetuta: resta per i soldi, non per il cuore.
-- **Perché funziona:** (ipotesi, fiducia media) personaggio e squadra famosissimi pesano molto; in più c'è una scelta che sembra irrazionale. **Da non prendere:** nomi, squadra, auto e messaggio radio.
-- **Controprova:** due Reel della stessa pagina senza personaggi famosi sono a 1.810 like (gallina e peperoncino, 26/12) e 228 (tatuaggio, 27/12).
-
-### Video 3 · YouTube Shorts · canale non visibile, data non visibile · https://www.youtube.com/shorts/cG2LeisAdcI
-- **Posizione:** primo e unico risultato per "soldi in coppia dividere le spese", il tema del nostro 4/1.
-- **Visto da Gemini:** 93 secondi, volto della creator alternato a schemi su blu notte con testo bianco e oro, un taglio ogni 2-5 secondi.
-- **Struttura:** domanda a 0 s (conto cointestato o separati?), **primo modello solo a 14 s**, modello misto a 40 s, parola chiave COPPIA a 81 s in cambio di una guida.
-- **Dove perde:** è un elenco di modelli con molte cifre, e la risposta arriva tardi. Il nostro Reel del 4/1 può darla entro 3 secondi e senza numeri.
-
-### Video 4 · YouTube Shorts · Grandi Terre Reggiane (logo visibile), data non visibile · https://www.youtube.com/shorts/aDG76fyvZpA
-- **Posizione:** secondo risultato per "truffa sms banca smishing"; il primo (WalyIcw03rI) non dà informazioni sul contenuto.
-- **Visto da Gemini:** 50 secondi, disegni in colori caldi, una ragazza aiuta una coppia di anziani, un'inquadratura ogni 5-7 secondi (lento). **Copertina (vista):** telefono con il messaggio e due divieti rossi, uno sul link e uno sulla risposta.
-- **Struttura:** a 0 s **il testo del messaggio falso letto ad alta voce**, poi "Fermati!"; prima regola a 7 s; a 44 s invita ad avvisare genitori e nonni.
-- **Perché ci serve:** chi guarda vede la truffa prima della spiegazione, e la CTA dà un motivo per mandare il video a qualcuno.
-
-### Video 5 · TikTok · sai_cosa_ti_spetta, 22/12/2026 (data dall'ID) · https://www.tiktok.com/@sai_cosa_ti_spetta/video/7721988855745760545
-- **Cosa si legge (solo Google):** sull'euro digitale: una paura diffusa sui contanti, un "No" secco, poi una battuta sulle parole difficili. Video non visibile: non deduciamo altro.
-- **Tecnica:** paura, smentita in una parola, battuta. È uscito cercando "truffa sms banca", quindi il segnale sul nostro tema è debole (fiducia bassa).
-- **Da non usare:** qualsiasi fatto sull'euro digitale, non verificato.
-
-**Note dalle pagine in lista:** chiarapieralli: di nuovo attiva, almeno 6 Reel dal 24/12; "4 decisioni che contano" 273 like e 2 commenti, "regole d'oro" 182 e 0, "stipendio ai colleghi" 195 e 1: **senza parola chiave i commenti spariscono**. economika___: prezzo dello skipass, 27/12, like nascosti e 3 commenti (cifre da non usare); battuta sulle ferie da 2.909 a 3.055 like. michelemadonnareal: debiti e intestazioni ai parenti, 5 like e 0 commenti in 9 ore. Soldi in coppia su Instagram: metaskill_real (20/8, 532 like e 28 commenti) e theycallmeettore (14/11, 63 like e 0 commenti) fanno lo stesso esempio, 3.000 € contro 1.500 €, e lo stesso confronto tra metà e proporzione. TikTok, SMS truffa: TG1 (10/12) e un'azienda (17/11), nessun creator.
-
-**Fonti primarie, stato di oggi:** i siti economiapertutti.bancaditalia.it e commissariatodips.it **non si aprono da questo ambiente** (rete bloccata). Dai risultati di ricerca limitati a quei siti risulta quanto segue, **ma le pagine non sono state lette: vanno aperte prima di scrivere il testo.**
-- Banca d'Italia: debito, addebito immediato; credito, addebito dopo, in genere il mese seguente. https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/carta-di-credito/index.html e https://economiapertutti.bancaditalia.it/aree-tematiche/pagamenti/carta-di-debito/
-- Polizia Postale: non cliccare i link ricevuti per SMS e chiamare la banca a un numero che si conosce già. https://www.commissariatodips.it/notizie/articolo/alert-smishing/index.html
-
-**Cosa cambia tra le piattaforme (oggi):** Instagram = una parola chiave semplice porta centinaia di commenti; YouTube = domanda o messaggio falso a 0 s, poi elenco; TikTok = smentita secca con battuta.
-
-**Rettifica del 29/12:** queste pagine sono state lette il 29/12; carte confermate, SMS da correggere (vedi la sezione del 29/12).
-
-### Da provare da noi
-1. **NUOVO · Credito o debito, la domanda che nessuno osa fare (Stratega per la data; Regista; Redattore per la didascalia; Community per le risposte; Instagram e YouTube).** Completa lo spunto del Redattore del 27/12 sulle spese di Natale con la carta: lì c'era il metodo, qui si aggiunge la domanda che oggi ha fatto commentare.
-   - **Data, scelta per lo Stratega:** il **7/1**, al posto di "Addebiti automatici", che aspetta ancora la verifica delle 8 settimane. A inizio gennaio arrivano gli addebiti di dicembre.
-   - **Scena 0:** Marco con due carte identiche in mano, confuso; Sara accanto. Gancio: **"Credito o debito: quando escono i soldi?"** (7 parole).
-   - **Risposta netta entro 3 s,** Sara: "Con il debito subito, con il credito dopo." Da una carta le monete GOLD escono subito, dall'altra restano ferme su un calendario.
-   - **3 passi:** 1) Guarda: nell'app, se la tua carta è di debito o di credito. 2) Segna: il giorno in cui la carta di credito scala i soldi dal conto. 3) Sposta: ogni volta che la usi, metti subito da parte la stessa cifra.
-   - **Rilancio a 13-16 s:** "Ti propongono di pagare a rate? È un prestito: leggi prima il TAEG."
-   - **Chiusura:** "Commenta ZEN con quanto spendi al mese con la carta di credito: ti rispondo con quanto mettere da parte ogni settimana", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." Il conto è la spesa divisa per 4, in Python, chiamato "indicativo".
-   - **Didascalia, riga 3:** "Usi di più il debito (D) o il credito (C)?" Nessun numero nel video, nessuna banca o circuito.
-   - **Misura (Stratega):** commenti ogni 100 persone raggiunte contro la mediana degli altri Reel, appena Windsor legge; intanto le visualizzazioni dello Short a 3 giorni.
-2. **NUOVO · SMS sospetto con l'AI (già in calendario il 5/1): due ordini opposti nel primo fotogramma (Regista; Redattore per la didascalia; Instagram e YouTube).** Dai Video 2 e 4 prendiamo il principio: un ordine urgente sullo schermo e qualcuno che lo ferma. Niente radio, auto, anziani o divieti rossi. Gancio e tema restano quelli dello Stratega.
-   - **Scena 0:** telefono enorme con un SMS inventato, senza nome di banca: "Conto bloccato. Clicca subito." Il dito di Marco sta per toccare il link; la mano di Sara copre lo schermo con la scritta GOLD **"FERMO"**. Gancio detto: "SMS sospetto? Fallo leggere all'AI prima di cliccare" (8 parole).
-   - **Risposta netta entro 3 s:** "Se ti mette fretta, non cliccare."
-   - **3 passi (dallo spunto del Redattore):** 1) Fermati: niente link e niente risposta. 2) Chiedi: copia solo il testo, senza link, nomi o codici, e chiedi all'AI quali segnali di truffa vede. 3) Chiama: la banca, al numero che trovi sulla carta o nell'app.
-   - **Rilancio a 13-16 s:** "Ma attenzione: l'AI può sbagliare. L'ultima parola è della banca."
-   - **Chiusura:** "Commenta ZEN con la parola che ti ha messo fretta: ti spiego che segnale è", regalo PDF, "Esempio didattico. Non è consulenza finanziaria." In didascalia: "Mandalo a chi clicca sempre su tutto." **Mai chiedere di incollare l'SMS nei commenti.**
-   - **Misura (Stratega):** condivisioni ogni 100 persone raggiunte e skip nei primi 3 s contro la mediana, appena Windsor legge.
-- **CONFERMA, non una novità · Soldi in coppia (4/1):** tre video trovati oggi fanno tutti il confronto tra metà e proporzione. Il nostro angolo, manca una regola decisa prima, resta diverso: tenerlo e non aggiungere calcoli.
-- **Un dubbio per lo Stratega:** qui basta una parola per commentare, noi chiediamo ZEN più un dato. Quando Windsor torna a leggere, conviene contare quanti scrivono solo ZEN: se sono la maggioranza, il dato va presentato come facoltativo (ipotesi, fiducia bassa; la regola di Gianni per ora non cambia).
